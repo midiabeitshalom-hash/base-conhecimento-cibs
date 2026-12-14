@@ -290,6 +290,7 @@ A *Havdalá* envolve os cinco sentidos: provar o vinho, cheirar as especiarias, 
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — o Shabat como portal, vivido na prática da mesa.
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]] — a lavagem das mãos e as tradições.
 - [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares]] — as leis alimentares por trás da exigência de vinho *kasher* no *Kidush*.
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]] — o Sêder retoma as velas, o Kidush e a netilat yadayim do Shabat.
 
 **Mini-glossário:**
 - *Brachá* (בְּרָכָה): bênção.

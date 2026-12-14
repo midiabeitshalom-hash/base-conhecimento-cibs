@@ -40,6 +40,9 @@ A ceia celebrada com pão comum, fermentado, perde a conexão de santidade do at
 
 Mostre um pote de fermento natural: o pão de hoje leva um pouco da massa de ontem, que levou um pouco da de anteontem. A massa é nova, o fermento é antigo. Assim o pecado passou de Adão a nós. No Pessach, D'us manda jogar o pote inteiro no fogo e começar de novo, com uma massa sem nada da velha.
 
+## A busca, a queima e as kitniot
+No curso Ano Bíblico, a proibição é dupla: não comer e não possuir. Na noite anterior ao Pessach se faz a busca com vela e pena, com as crianças, e na manhã seguinte o chametz é queimado, com a declaração de que o resto "é como o pó da terra". Evitar arroz, milho e ervilha (*kitniot*) é costume asquenazita; os sefaradim não evitam ([[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]]).
+
 ## Relacionados
 
 [[Chag HaMatzot]] · [[Pessach]] · [[Corban Pessach]] · [[Sêder de Pessach]] · [[Mechirat Chametz]] · [[Adam HaRishon]] · [[Yetzer HaRá]] · [[Moedim]] · [[Levítico 23]]
@@ -48,3 +51,5 @@ Mostre um pote de fermento natural: o pão de hoje leva um pouco da massa de ont
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]
 - [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
+- [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]]
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]

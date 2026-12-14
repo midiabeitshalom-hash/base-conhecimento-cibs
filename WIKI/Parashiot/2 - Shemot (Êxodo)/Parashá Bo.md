@@ -41,6 +41,9 @@ date_captured: 2026-10-05
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]] — Torá: Êxodo 12.38
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — Torá: Êxodo 12, o sangue nos umbrais, o anjo que passa por cima e a ordem da matzá.
 - [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]] — Torá: Êxodo 12.15-20, a queima do fermento, a matzá e a pena de ser cortado do povo.
+- [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]] — Êxodo 12 (o cordeiro, a matzá, o fermento tirado das casas e o "passar por cima") é a base do estudo sobre o que é o Pessach.
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]] — Êxodo 12.14 e 12.26-27 (a festa por memória e "que culto é este?") são a base do jantar e do Maguid.
+- [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]] — Êxodo 13.8 ("contarás a teu filho") é o que o Sêder em família põe em prática, das perguntas das crianças ao canto final.
 
 ## Sequência do ciclo
 

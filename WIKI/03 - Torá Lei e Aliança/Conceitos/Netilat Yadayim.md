@@ -53,3 +53,4 @@ No curso, Rav Yosef descreve a netilat yadayim da noite de Shabat: depois da bê
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]]
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]

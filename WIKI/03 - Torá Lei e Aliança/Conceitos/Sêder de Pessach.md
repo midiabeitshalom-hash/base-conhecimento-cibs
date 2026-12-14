@@ -43,6 +43,12 @@ Numa família, o pai senta à mesa e conta a mesma história todo ano, com o mes
 ## O sêder de três horas e a ceia de vinte minutos
 Rav Yosef observa que a Beit Shalom faz o sêder todo ano, com matzá, numa cerimônia de cerca de três horas que inclui o memorial do Mashiach. A ceia cristã é o recorte de 20 minutos de uma parte dela, porque, quando o cristianismo expulsou os judeus, esse conhecimento foi embora com eles. O catolicismo conservou a hóstia sem fermento; boa parte do protestantismo usa pão fermentado ([[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]).
 
+## A Hagadá messiânica passo a passo
+No curso Ano Bíblico, o Sêder é conduzido com a Hagadá da Beit Shalom, com as medidas da Halachá (cálice de cerca de 105 ml, *karpas* de até 15 g, *matzá kasher le-Pessach* em três momentos). O *Afikoman* partido no *Yachatz* e comido no *Tzafun* é o corpo partido do Cordeiro (Lucas 22.19); o terceiro cálice, "vos resgatarei", é o cálice da nova aliança (Lucas 22.20); a porta se abre com *Baruch habá be-Shem Adonai* (Mateus 23.39). Toda a aplicação messiânica vem depois do jantar ([[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]).
+
+## O Sêder na mesa da família
+No curso Ano Bíblico, o Sêder é mostrado numa família: as três *matzot* empilhadas com a *keará* em cima, cada um faz o próprio Kidush (as crianças com suco), as mãos são lavadas três vezes começando pela direita, a criança pergunta "*Abba*, posso fazer uma pergunta?" e canta o *Má Nishtaná*, o pai entrega o *Afikoman* no *Tzafun*, e a noite termina com "o ano que vem em Jerusalém" ([[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Corban Pessach]] · Êxodo 12 · [[Chag HaMatzot]] · [[Berit Hadashah]] · [[Jeremias 31.31]] · Êxodo 24 · Mateus 26 · [[Hora Nona]] · [[Dia da Preparação]] · [[Moedim]] · [[Reino Messiânico]] · [[Sod]] · [[Peshat]]
@@ -52,3 +58,7 @@ Rav Yosef observa que a Beit Shalom faz o sêder todo ano, com matzá, numa ceri
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
 - [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
+- [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]]
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
+- [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]]

@@ -10,16 +10,16 @@ date_captured: 2026-10-05
 
 Nó central do second brain da Congregação Israelita Beit Shalom. Comece pelos [[000 - Índice Fundamentos da Beit Shalom|Fundamentos da Beit Shalom]]: eles registram o método do Rav Yosef, os pilares doutrinários e o guia de voz que toda nota segue.
 
-## Categorias (8 categorias · 73 notas · 362 conceitos)
+## Categorias (8 categorias · 77 notas · 368 conceitos)
 
 - [[000 - Índice Fundamentos da Beit Shalom|00 - Fundamentos da Beit Shalom]] — 4 notas · 9 conceitos
 - [[000 - Índice Escatologia e Profecia|01 - Escatologia e Profecia]] — 15 notas · 93 conceitos
 - [[000 - Índice Mesianologia e Natureza do Messias|02 - Mesianologia e Natureza do Messias]] — 9 notas · 34 conceitos
 - [[000 - Índice Torá Lei e Aliança|03 - Torá Lei e Aliança]] — 6 notas · 59 conceitos
 - [[000 - Índice Mística e Cosmogonia Judaica|04 - Mística e Cosmogonia Judaica]] — 9 notas · 51 conceitos
-- [[000 - Índice Festas e Ritos Bíblicos|05 - Festas e Ritos Bíblicos]] — 3 notas · 50 conceitos
+- [[000 - Índice Festas e Ritos Bíblicos|05 - Festas e Ritos Bíblicos]] — 3 notas · 56 conceitos
 - [[000 - Índice História Arqueologia e Identidade Judaica|06 - História Arqueologia e Identidade Judaica]] — 2 notas · 66 conceitos
-- [[000 - Índice Curso Judaísmo Messiânico na Prática|07 - Curso Judaísmo Messiânico na Prática]] — 25 notas · 0 conceitos
+- [[000 - Índice Curso Judaísmo Messiânico na Prática|07 - Curso Judaísmo Messiânico na Prática]] — 29 notas · 0 conceitos
 
 ## Referências
 
@@ -60,6 +60,10 @@ Nó central do second brain da Congregação Israelita Beit Shalom. Comece pelos
 - [[kb-essa-foi-a-primeira-criacao-de-deus|A primeira criação de D'us: Adam Kadmon, as sefirot e o Mashiach]] · _Mística e Cosmogonia Judaica_
 - [[kb-estamos-na-ultima-semana-de-daniel|Estamos na última semana de Daniel? Os quatro impérios e a Babilônia espiritual]] · _Escatologia e Profecia_
 - [[kb-facamos-o-homem-genesis-1-26-adam-kadmon|Façamos o homem: com quem D-us falava em Gênesis 1.26]] · _Mística e Cosmogonia Judaica_
+- [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]] · _Curso Judaísmo Messiânico na Prática_

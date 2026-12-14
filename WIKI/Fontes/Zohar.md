@@ -43,3 +43,4 @@ O Zohar entra no nível *Sod* do [[PaRDeS]], e como testemunha. O Rav Yosef o us
 - [[kb-o-messias-estava-la-or-haganuz-ein-sof|O Messias estava lá? Or HaGanuz, Ein Sof e a luz oculta da criação]]
 - [[kb-os-4-niveis-dos-mundos-espirituais-arvore-da-vida|Os 4 níveis dos mundos espirituais: a Árvore da Vida e o ser humano como microcosmo]]
 - [[kb-a-serpente-de-bronze-neusta-e-a-redencao-no-mashiach|A serpente de bronze, o Neustã e a redenção no Mashiach Yeshua]]
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]

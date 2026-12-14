@@ -45,6 +45,7 @@ date_captured: 2026-10-05
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]] — Torá: Levítico 23.10-16, a primícia, a oferta de movimento e a contagem até Shavuot.
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]] — Torá: Levítico 23.24 e 23.27-28, o *shabaton* com *teruá* e o dia das expiações.
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — Torá: Levítico 23.24-34, Yom Teruá, Yom Kippur e Sucot.
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]] — Levítico 23.10-16 (o feixe das primícias e as sete semanas) é a base da contagem do Ômer.
 
 ## Sequência do ciclo
 

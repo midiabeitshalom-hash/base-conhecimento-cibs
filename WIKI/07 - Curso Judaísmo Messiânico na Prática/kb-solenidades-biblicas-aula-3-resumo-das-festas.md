@@ -277,6 +277,8 @@ A capacitação do *Ruach HaKodesh* é para a renovação do caráter, para a tr
 - [[kb-nova-alianca-com-sangue|A Nova Aliança no sangue de Yeshua: a mesma Torá escrita no coração]] — Jeremias 31 como Torá no coração.
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua]] — a ressurreição no tempo da primícia.
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]] — as festas de primavera cumpridas na primeira vinda.
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]] — no curso Ano Bíblico, a contagem do Ômer é ensinada como a ponte do Pessach a Shavuot, com o sentido de Lag BaÔmer.
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]] — o calendário da semana do Pessach: 14, 15 e 16 de Nissan e Bikurim no primeiro dia da semana, com o Messias ressuscitado.
 
 **Mini-glossário:**
 - *Bikurim* (בִּכּוּרִים): primícias, o que amadurece primeiro.

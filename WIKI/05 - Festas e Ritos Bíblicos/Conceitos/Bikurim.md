@@ -45,6 +45,9 @@ O agricultor que leva o primeiro feixe ao Templo está dizendo: "o resto da colh
 ## Se as primícias são santas, a colheita também é
 Rav Yosef descreve a oferta no Templo: da primícia se fazia uma massa de matzá, um punhado ia ao fogo do altar e o resto era comido pelos sacerdotes. Então o sacerdote abençoava o agricultor: "se as primícias são santas, a massa também é", e a colheita ainda no campo ficava selada contra gafanhoto e geada. Yeshua, sepultado como o trigo e ressuscitado como o primeiro feixe, foi aceito como primícia, e por isso toda a colheita dos que creem tem garantia de ressurreição na sua vinda ([[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]).
 
+## Bikurim na semana do Pessach
+No curso Ano Bíblico, o calendário da semana fica assim: 14 de Nissan, o Sêder e a ceia de Yeshua; 15, a saída do Egito; 16, o maná cessa (Josué 5.11-12), Ezequias conclui a purificação do Templo (2 Crônicas 29.17) e começa a contagem do Ômer; no primeiro dia da semana depois do Sêder, *Bikurim* e o Messias ressuscitado (Mateus 28.9-10) ([[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Chag HaMatzot]] · [[Shavuot]] · [[Moedim]] · [[Bechor]] · [[Primeira Ressurreição]] · [[Fariseus]] · [[Saduceus]] · [[Sinal de Jonas]] · 1 Coríntios 15.20 · [[Levítico 23]] · Mateus 28.1
@@ -62,3 +65,4 @@ Rav Yosef descreve a oferta no Templo: da primícia se fazia uma massa de matzá
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]

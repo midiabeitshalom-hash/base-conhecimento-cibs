@@ -64,6 +64,9 @@ No Sinai, D'us escreveu numa pedra e o povo quebrou o contrato no mesmo mês. Em
 ## Evidência não é propósito
 No curso, Rav Yosef pergunta à turma o propósito do derramar do Espírito em Shavuot e separa evidência de propósito: falar em línguas é consequência. O propósito é a aliança renovada de Jeremias 31, a Torá escrita no coração e a capacidade de cumpri-la; o Espírito convence do pecado. "Somos pentecostais", diz ele, mas os dons são consequência da obediência, e sem *teshuvá* não selam ninguém (Mateus 7.22-23) ([[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]).
 
+## A contagem que leva a Shavuot
+No curso Ano Bíblico, a contagem do Ômer começa na segunda noite de Pessach e conta 49 dias, com *berachá*; o 50.º é Shavuot. O período vai da libertação do Egito à Torá no Sinai e, no Templo, do feixe de cevada às primícias do trigo ([[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]).
+
 ## Relacionados
 
 [[Moedim]] · [[Shalosh Regalim]] · [[Pessach]] · [[Bikurim]] · [[Levítico 23]] · [[Har Sinai]] · Êxodo 19 · [[Kolot]] · [[Dedo de Deus]] · [[Atos 2]] · Joel 2.28 · [[Ruach HaKodesh]] · [[Berit Hadashah]] · [[Xenoglossia]] · [[Glossolalia]] · [[Erev Rav]] · [[Menorá]]
@@ -82,3 +85,4 @@ No curso, Rav Yosef pergunta à turma o propósito do derramar do Espírito em S
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]

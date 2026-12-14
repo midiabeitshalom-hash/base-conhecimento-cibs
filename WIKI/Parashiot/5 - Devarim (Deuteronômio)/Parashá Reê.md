@@ -38,6 +38,7 @@ date_captured: 2026-10-05
 
 **Estudos da base que citam versículos destas leituras:**
 - [[kb-isso-estava-escondido-no-rio-jordao-imersao-messias|O que estava escondido no rio Jordão: a imersão do Messias e o novo nascimento]] — Torá: Deuteronômio 16.16
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]] — Deuteronômio 16.5-6 (o Pessach só no lugar que D'us escolher) explica por que hoje não há cordeiro na mesa do Sêder.
 
 ## Sequência do ciclo
 

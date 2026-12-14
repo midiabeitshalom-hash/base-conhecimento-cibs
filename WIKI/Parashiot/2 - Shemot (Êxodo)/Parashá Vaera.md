@@ -37,7 +37,7 @@ date_captured: 2026-10-05
 **Conceitos e pessoas da parashá:** [[Moshe Rabenu]] · [[Aharon HaKohen]] · [[Tetragrama]]
 
 **Estudos da base que citam versículos destas leituras:**
-- Nenhum estudo ainda.
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]] — Êxodo 6.6-7 (tirarei, livrarei, resgatarei, tomarei) dá o sentido dos quatro cálices do Sêder.
 
 ## Sequência do ciclo
 

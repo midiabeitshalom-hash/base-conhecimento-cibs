@@ -269,6 +269,9 @@ Um último detalhe, que costuma assustar: o catolicismo romano sabe que o pão n
 - [[kb-nova-alianca-com-sangue|A Nova Aliança no sangue de Yeshua: a mesma Torá escrita no coração]] — o cálice como sangue da aliança.
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia]] — a separação entre cristianismo e judaísmo que explica a perda do conhecimento.
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]] — o "fermento" como acréscimo, e a venda do *chametz*.
+- [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]] — a parte prática do mesmo tema: a regra dos 18 minutos da matzá, a busca e a queima do chametz com as crianças.
+- [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]] — o Sêder conduzido pela Hagadá messiânica: o Afikoman como corpo partido (Lucas 22.19) e o terceiro cálice como cálice da nova aliança (Lucas 22.20).
+- [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]] — o Sêder feito na mesa da família, com a matzá partida e escondida como Afikoman.
 
 **Mini-glossário:**
 - *Chametz* (חָמֵץ): massa ou alimento fermentado.

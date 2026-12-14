@@ -52,6 +52,9 @@ Rav Yosef ensina que "Páscoa" é uma tradução ruim: *pessach* é "pular, pass
 ## Quem fez o convite veio participar
 Durante 1.500 anos Israel celebrou o Pessach como convidado. Em Mateus 26, Rav Yosef mostra, o dono do convite senta à mesa: o cordeiro separado quatro dias e sacrificado no dia 14, com o sangue no madeiro da porta, aponta para o Mashiach no madeiro. A bênção está na prática, mas a prática precisa do conhecimento: o egípcio que matasse um cachorro e passasse o sangue na porta não seria protegido ([[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]).
 
+## Os quatro nomes da festa
+No curso Ano Bíblico, a festa aparece com quatro nomes: *Pessach* ("passar por cima"), *Chag HaMatzot* (os pães ázimos), *Chag HaAviv* (a primavera, sempre a de Israel) e *Zeman Cherutênu* ("o tempo da nossa liberdade"). O centro é a frase de abertura da Hagadá, "Éramos escravos do Faraó no Egito": a festa é a libertação. Antes de entrar na terra, Yehoshua circuncidou a geração do deserto, porque sem circuncisão não há Pessach (Josué 5) ([[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]]).
+
 ## Relacionados
 
 [[Moedim]] · [[Chag HaMatzot]] · [[Bikurim]] · [[Shavuot]] · [[Corban Pessach]] · [[Sêder de Pessach]] · [[Shalosh Regalim]] · [[Dia da Preparação]] · [[Hora Nona]] · [[Sinal de Jonas]] · [[Shabbaton]] · Êxodo 12 · [[Levítico 23]]
@@ -75,3 +78,6 @@ Durante 1.500 anos Israel celebrou o Pessach como convidado. Em Mateus 26, Rav Y
 - [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]]
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]
+- [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]]

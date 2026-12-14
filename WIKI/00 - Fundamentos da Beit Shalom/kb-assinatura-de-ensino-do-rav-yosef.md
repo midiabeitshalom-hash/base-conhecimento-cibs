@@ -244,6 +244,20 @@ Acrescentado a partir do módulo *Shabat* do curso Festas e celebrações ([[kb-
 - **Posição matizada com a prova pelo absurdo:** "não é pecado beber vinho… Se fosse pecado, o Mashiach fez um monte de gente pecar… Não recomendo ninguém beber" (Aula 4).
 - **Fecho prático para a semana:** "a partir dessa semana agora, você já pode fazer o Shabat na sua casa… Faça da sua casa a sua sinagoga" (Aula 4).
 
+Acrescentado a partir do módulo *Pessach* do curso Festas e celebrações ([[kb-festas-pessach-aula-1-o-que-e-o-pessach|Aula 1]], [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Aula 2]], [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Aula 3]], [[kb-festas-pessach-aula-4-o-seder-em-familia|Aula 4]]):
+- **Abertura de módulo festiva:** "Shalom, shalom! Bem-vindos a mais uma maravilhosa aula. Chag Pessach Sameach" (Aula 1); na sequência, "Dando continuidade ao nosso módulo do Pessach…" (Aula 2).
+- **A tradição como pedagogia:** a busca do *chametz* com as crianças é "uma forma didática de passar a tradição" (Aula 1).
+- **A prática amarrada no versículo:** "E isso é uma proibição da Torá. Então, Devarim 16 diz assim…" (Aula 2).
+- **Virada messiânica depois de explicar a tradição:** "É óbvio que para nós, que temos o testemunho em Yeshua como Mashiach, esse Corban Pessach tem um significado ainda mais profundo" (Aula 2).
+- **Objeção técnica antecipada:** "Aí a pessoa pode perguntar, mas o vinho não é um fermento? O vinho, embora seja um mosto, ele não deriva desses grãos" (Aula 3).
+- **Exemplo doméstico concreto:** "se você costuma comer pão no sofá, você vai precisar fazer a inspeção no sofá", e o carro, porque "tem pessoas que comem dentro do carro" (Aula 3).
+- **Margem de segurança haláquica:** "trouxemos aqui a maior medida para que, caso sobre um pouquinho, a pessoa ainda assim atende à exigência haláquica" (Aula 3).
+- **Identidade sefaradi declarada:** "O nosso costume, que é um costume das comunidades da diáspora de Portugal e Espanha" (Aula 3).
+- **Tranquiliza o iniciante:** "é só seguir o manual, não tem como errar… com uma *kavaná* sincera" (Aula 3).
+- **Instrução prática com fundo teológico:** "toda a aplicação messiânica acontece depois do jantar. Então é importante que não coma muito" (Aula 3).
+- **Fecho escatológico:** "a nossa esperança é que seja breve em nossos dias a chegada do Mashiach, Yeshua… Chag Pessach Sameach a todos vocês" (Aula 3).
+- **A aula-demonstração:** o *Sêder* filmado em família à mesa, com narração em off e legendas, sem exposição (Aula 4).
+
 ---
 
 ## Glossário e Rede de Conexões

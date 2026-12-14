@@ -271,6 +271,8 @@ Ver também [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíbl
 - [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]] — no módulo Shabat do Ano Bíblico, o Shabat dado a Adão antes de Abraão, o trabalho antes do pecado e a sexta-feira da tentação.
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]] — a preparação da casa e da mesa para o Shabat, no curso Ano Bíblico.
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]] — o roteiro completo das bênçãos do Shabat no lar: luzes, Shalom Aleichem, Kidush, bênção dos filhos, pão e Havdalá.
+- [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]] — no curso Ano Bíblico, o Pessach é apresentado do zero: os quatro nomes da festa, o chametz, a bedikat chametz e os símbolos da keará.
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]] — os costumes do Sêder: o Má Nishtaná, os quatro filhos, o Afikoman e por que não se come cordeiro sem o Templo.
 
 **Mini-glossário:**
 - *Moadim* (מוֹעֲדִים), construto *moadei* (מוֹעֲדֵי): tempos determinados, encontros marcados.

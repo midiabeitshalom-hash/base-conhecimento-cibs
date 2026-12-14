@@ -41,6 +41,9 @@ A sequência das festas forma um roteiro: Pessach na morte, [[Chag HaMatzot]] no
 
 No Egito, o sangue na porta não mudava a casa por dentro; marcava quem estava protegido quando o juízo passasse. Às três da tarde de 14 de Nissan, enquanto milhares de cordeiros eram imolados no Templo, o Cordeiro que eles anunciavam morria fora dos muros.
 
+## Por que não há cordeiro na mesa do Sêder
+No curso Ano Bíblico, a regra é dita com Deuteronômio 16.5-6: o Pessach só pode ser sacrificado no lugar que D'us escolher. Sem o Templo, não há sacrifício, e por isso não se come carne de cordeiro na noite do Sêder, para não parecer um *korban*. O lugar do cordeiro passa ao *Afikoman*, o último pedaço de *matzá* ([[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]).
+
 ## Relacionados
 
 [[Pessach]] · Êxodo 12 · Levítico 23.5 · [[Corbanot]] · [[Hora Nona]] · [[Dia da Preparação]] · [[Chag HaMatzot]] · [[Bikurim]] · [[Sêder de Pessach]] · [[Moedim]] · Mateus 26.26
@@ -52,3 +55,5 @@ No Egito, o sangue na porta não mudava a casa por dentro; marcava quem estava p
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]
 - [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]]
+- [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]
