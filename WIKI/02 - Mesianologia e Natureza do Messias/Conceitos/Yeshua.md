@@ -119,3 +119,8 @@ Pense num retrato antigo restaurado. Por séculos pintaram por cima: tiraram a b
 - [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
 - [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]]
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
+- [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]
+- [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
+- [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]

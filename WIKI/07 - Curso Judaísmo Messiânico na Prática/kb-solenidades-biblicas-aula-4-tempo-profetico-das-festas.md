@@ -247,6 +247,8 @@ Talvez você esteja pensando: "Mas eu já tenho Yeshua. Ele já é o perdão dos
 - [[kb-assim-sera-a-vinda-do-messias|Assim será a vinda do Messias]] — a volta do Mashiach e o som do *shofar*.
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram]] — Shavuot e o derramar do Ruach.
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia]] — Constantino e o afastamento do judaísmo.
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]] — no curso Ano Bíblico, a parte prática de Yom Teruá: os Yamim Noraim, os toques do shofar, a Akedá e os costumes da mesa de Rosh Hashaná.
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]] — como Israel celebra Sucot hoje, da sucá à Simchat Beit HaShoevá, contexto de João 7.37.
 
 **Mini-glossário:**
 - *Teruá* (תְּרוּעָה): o toque, o clamor do *shofar*; *Yom Teruá*, o dia do toque.

@@ -258,6 +258,25 @@ Acrescentado a partir do módulo *Pessach* do curso Festas e celebrações ([[kb
 - **Fecho escatológico:** "a nossa esperança é que seja breve em nossos dias a chegada do Mashiach, Yeshua… Chag Pessach Sameach a todos vocês" (Aula 3).
 - **A aula-demonstração:** o *Sêder* filmado em família à mesa, com narração em off e legendas, sem exposição (Aula 4).
 
+Acrescentado a partir das aulas de Shavuot, Selichot, Rosh Hashaná, Yom Kippur e Sucot do curso Festas e celebrações ([[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Shavuot]], [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Selichot]], [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Rosh Hashaná]], [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Yom Kippur]], [[kb-festas-sucot-aula-1-o-que-e-sucot|Sucot]]):
+- **Abre corrigindo o nome pelo hebraico:** "na Torá… vai estar no plural, Yom HaKipurim… o correto é o dia das expiações" (Yom Kippur).
+- **Marca a posição messiânica contra a tradição, com aviso:** "Aqui é importante eu deixar claro para vocês um posicionamento que eu tenho, como um judeu messiânico… eu particularmente acredito que a Akedá pode ter acontecido no período do Pessach… Mas aqui é só um adendo" (Rosh Hashaná).
+- **Registra o costume e se separa dele:** "eu estou dizendo isso aqui para que vocês tenham conhecimento de que existe essa cerimônia… mas nós que temos testemunho em Yeshua como Mashiach não fazemos… porque nós cremos que Yeshua é a *kapará* que nós necessitávamos" (Yom Kippur, *kaparot*).
+- **Separa Torá de *halachá* para quem está voltando:** "isso aqui é uma halachá, não é um mandamento da Torá… se a pessoa que está em teshuvá não consegue cumprir o segundo dia, isso não é uma transgressão da Torá" (Sucot).
+- **Legitima dois costumes e dá o da casa:** "existem os dois costumes e os dois costumes estão corretos"; "Nós normalmente fazemos de madrugada, 5, 5 e meia… faz Shacharit e já segue a vida" (Selichot).
+- **O mínimo e o ideal de uma *mitzvá*:** "minimamente você precisa… fazer uma refeição ao menos dentro da Sucá… quem consegue… também dormir na sucá, isso é maravilhoso" (Sucot).
+- **Explica por que ensina com contos, e tira a lição de cada um:** "a forma judaica de conduzir é sempre através de histórias e contos. E para quem lê o Brit Hadashah, vê que Yeshua fazia isso muito"; os dois irmãos ("quanto mais nós fazemos o bem, mais *parnassá* nós recebemos") e Levi Yitzchak (Yom Kippur).
+- **Atualiza o ensino tradicional para hoje:** o *lashon hará* que "hoje, com mídias sociais… torna uma proporção mundial" (Rosh Hashaná).
+- **Corrige o equívoco cultural:** "as pessoas no Brasil acham que tzedaká é só dar dinheiro para pobre, não é isso" (Rosh Hashaná).
+- **A *teshuvá* como identidade da casa:** "um assunto que nós falamos muito, inclusive faz parte do DNA da Beit Shalom" (Rosh Hashaná).
+- **Yeshua dentro da prática judaica:** "Yeshua conhecia essas tradições, praticava essas tradições" (Selichot); "Yeshua, que estava oculto na festa de Sucot, ele se manifesta" (Sucot, João 7).
+- **Declara o alcance e adia o aprofundamento:** "nós vamos nos ater aqui à tradição judaica" (Shavuot); "o intuito dessa aula é dar um panorama geral" (Rosh Hashaná); "Em outros módulos a gente aprofunda" (Sucot).
+- **Convida a família a criar tradição:** "quem sabe daqui a 100 anos uma tradição que você começa agora possa ser seguida por muitas e muitas pessoas" (Rosh Hashaná); e dá a da própria casa: o desenho do *ushpiz* do dia trocado a cada noite (Sucot).
+- **Antecipa a confusão:** os *ushpizin* "não vão estar em ordem cronológica… mas sim de sentido e significância espiritual" (Sucot).
+- **O símbolo esvaziado:** "a Arca… só é sagrada pelo que tem dentro… muitos… têm imagem da Arca da Aliança, mas não cumprem… as palavras que estão dentro" (Shavuot).
+- **Corrige-se ao vivo:** "tem um errinho aqui na apresentação… Perdão, está certo, não está errado não" (Sucot).
+- **Fecho com Jerusalém:** "Lashaná habaá biYerushaláyim" e uma oração pela reunião de Israel (Yom Kippur).
+
 ---
 
 ## Glossário e Rede de Conexões

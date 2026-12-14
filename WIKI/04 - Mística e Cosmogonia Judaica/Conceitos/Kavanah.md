@@ -45,3 +45,4 @@ No curso, Rav Yosef pede que se imagine o Mashiach combinando passar um dia inte
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]]
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
+- [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]

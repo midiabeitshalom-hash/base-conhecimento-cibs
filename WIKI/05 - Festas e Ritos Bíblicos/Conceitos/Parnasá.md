@@ -40,3 +40,4 @@ O maná não podia ser estocado: o que sobrava apodrecia, menos na sexta-feira. 
 
 ## Aparece em
 - [[kb-isso-estava-escondido-no-rio-jordao-imersao-messias|O que estava escondido no rio Jordão: a imersão do Messias e o novo nascimento]]
+- [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]

@@ -54,3 +54,5 @@ Cada *mitzvá* é um tijolo. Um tijolo sozinho parece pouca coisa, mas a casa de
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]]
 - [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]]
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]

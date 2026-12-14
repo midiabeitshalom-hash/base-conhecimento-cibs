@@ -44,6 +44,9 @@ Na imagem do código, a Torá é o sistema operacional da criação, o pecado é
 
 Uma dívida que você não pode pagar é coberta por outro. O credor rasga a nota, mas você não volta a fazer a mesma dívida no dia seguinte. *Kapará* é a cobertura; *Teshuvá* é a vida nova que ela torna possível.
 
+## Kaparot: o costume que não praticamos
+No curso Ano Bíblico se explica o *kaparot*, surgido depois da destruição do Templo (um frango ou dinheiro girado sobre a cabeça e dado aos pobres), e a posição da Beit Shalom: quem tem o testemunho de Yeshua como Mashiach não o pratica, porque Yeshua é a Kapará de que precisávamos ([[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]).
+
 ## Relacionados
 
 [[Corbanot]] · [[Asham]] · [[Yom Kippur]] · [[Mitat Tzaddikim Mechaperet]] · [[Teshuvá]] · [[Torá Cerimonial]] · [[Torá Moral]] · [[Kohen Gadol]] · [[Azazel]] · [[Graça]] · [[Gênesis 3.21]] · Isaías 53.10 · Hebreus 10.4
@@ -60,3 +63,4 @@ Uma dívida que você não pode pagar é coberta por outro. O credor rasga a not
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
+- [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]

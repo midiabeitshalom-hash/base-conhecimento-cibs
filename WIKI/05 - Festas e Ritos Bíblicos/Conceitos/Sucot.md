@@ -39,6 +39,9 @@ Uma semana numa cabana de ramos ensina o que a casa de alvenaria faz esquecer: a
 ## A terceira festa de outono
 No módulo Solenidades Bíblicas, Rav Yosef apresenta Sucot como a última das três festas do sétimo mês, cinco dias depois do Yom Kippur: quatro dias para montar as cabanas e sete dias morando nelas. As três festas de outono são o tempo da volta do Mashiach ([[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]).
 
+## Sucot na prática
+No curso Ano Bíblico, Sucot é a última das sete festas: o dia 15 é Yom Tov e os seguintes são Chol HaMoed. As quatro espécies representam quatro tipos de pessoas, completas só quando unidas; a sucá tem teto vazado para ver as estrelas; o mínimo da mitzvá é uma refeição por dia nela; e o segundo dia da diáspora é halachá, não mandamento da Torá ([[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]).
+
 ## Relacionados
 
 [[Moedim]] · [[Levítico 23]] · [[Shemini Atzeret]] · [[Yom Teruá]] · [[Yom Kippur]] · [[Shalosh Regalim]] · [[Chol HaMoed]] · [[Reino Messiânico]] · [[Shechinah]] · Zacarias 14 · João 1.14 · Deuteronômio 16.16 · [[Mashiach ben David]]
@@ -58,3 +61,4 @@ No módulo Solenidades Bíblicas, Rav Yosef apresenta Sucot como a última das t
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]

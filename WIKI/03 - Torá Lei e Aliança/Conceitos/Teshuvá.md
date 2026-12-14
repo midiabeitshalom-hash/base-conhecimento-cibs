@@ -52,6 +52,9 @@ A raiz é *Sh-V-B* (שׁוּב), voltar, retornar, dar meia-volta. A mesma raiz 
 
 O GPS não grita com o motorista que errou a saída. Ele diz "recalculando" e mostra o caminho de volta. *Teshuvá* é isso: admitir que saiu da estrada, fazer o retorno e seguir pela rota que D'us traçou na Torá. O perdão é o retorno liberado; andar na estrada certa é a parte que cabe a você.
 
+## As Selichot de Elul
+No curso Ano Bíblico, a Teshuvá tem um tempo marcado: as Selichot, preces de perdão feitas de madrugada em Elul (quarenta dias no costume sefaradita, como os quarenta dias de Moshe no Sinai de 1 de Elul a 10 de Tishrei). A confissão é no plural, e a parábola do fariseu e do publicano mostra que ela só vale com kavaná ([[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]).
+
 ## Relacionados
 
 [[Torá]] · [[Mitzvot]] · [[Anomia]] · [[Kapará]] · [[Graça]] · [[Emuná]] · [[Tevilá]] · [[Yom Kippur]] · [[Shofar]] · Lucas 15 · Mateus 3.8 · Apocalipse 18.4 · [[Efraim]] · [[Bnei Anussim]] · [[João, o Imersor]]
@@ -92,3 +95,7 @@ O GPS não grita com o motorista que errou a saída. Ele diz "recalculando" e mo
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
+- [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
+- [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]

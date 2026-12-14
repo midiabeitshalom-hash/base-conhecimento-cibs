@@ -36,6 +36,9 @@ O oito, nos Fundamentos, é número com sentido sem ser guematria em sentido est
 
 Uma semana tem sete dias. Quando ela acaba, o oitavo dia não é uma continuação da semana velha: é o primeiro dia de uma semana nova. Shemini Atzeret é o dia em que D'us diz "fiquem mais um pouco", e esse pouco é o começo de outra coisa.
 
+## A festa "só Eu e vocês"
+No curso Ano Bíblico, Shemini Atzeret é apresentado como uma festa nova, sem sucá nem quatro espécies: depois de sete dias de ofertas por todas as nações, D'us faz uma festa só com Israel. Nela começa a oração pela chuva e se celebra Simchat Torá ([[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]).
+
 ## Relacionados
 
 [[Sucot]] · [[Moedim]] · [[Levítico 23]] · [[Shabbaton]] · [[Yom Tov]] · [[Chol HaMoed]] · [[Shalosh Regalim]] · [[Yom Teruá]] · [[Yom Kippur]] · [[Yovel]] · [[Menorá]] · [[Shabat Milenar]] · [[Olam Haba]]
@@ -46,3 +49,4 @@ Uma semana tem sete dias. Quando ela acaba, o oitavo dia não é uma continuaç�
 - [[kb-metodo-e-linha-de-pensamento-rav-yosef|O método e a linha de pensamento do Rav Yosef]]
 - [[kb-quanto-tempo-ainda-temos-israel-ira-jubileu|Quanto tempo ainda temos? A guerra Israel–Irã, o jubileu e Zacarias 14]]
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]

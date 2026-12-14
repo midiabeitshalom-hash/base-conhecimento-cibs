@@ -40,6 +40,7 @@ date_captured: 2026-10-05
 - [[kb-facamos-o-homem-genesis-1-26-adam-kadmon|Façamos o homem: com quem D-us falava em Gênesis 1.26]] — Torá: Gênesis 22.1
 - [[kb-o-messias-e-a-serpente|O Messias e a serpente: Nechushtan, a guematria 358 e a expiação do justo]] — Torá: Gênesis 22.14
 - [[kb-prostrar-e-adorar|Prostrar é adorar? Proskynesis, hishtachavah e o monoteísmo bíblico]] — Torá: Gênesis 18.2
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]] — Gênesis 22, a Akedá, é lida em Rosh Hashaná; o curso Ano Bíblico registra a posição da Beit Shalom de que ela pode ter acontecido no tempo do Pessach.
 
 ## Sequência do ciclo
 

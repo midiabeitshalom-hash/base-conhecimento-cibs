@@ -38,6 +38,9 @@ A base usa Isaque em três pontos.
 
 Os poços reabertos com os nomes antigos são uma boa imagem do trabalho da Beit Shalom: desentupir o que os filisteus taparam e chamar as coisas pelos nomes que os pais lhes deram.
 
+## A data da Akedá
+No curso Ano Bíblico fica registrada a posição da Beit Shalom: a tradição põe a Akedá em Rosh Hashaná, mas a Torá não dá a data, e ela pode ter acontecido no tempo do Pessach, o que dá ao episódio conotação messiânica mais clara; a tradição posterior a Yeshua pode ter mudado a data. O carneiro preso no arbusto é figura de Yeshua, o substituto ([[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]).
+
 ## Relacionados
 
 [[Avraham Avinu]] · [[Ya'akov Avinu]] · Gênesis 22 · Gênesis 26.5 · João 8.56 · [[Mitat Tzaddikim Mechaperet]] · [[Malki-Tzedek]] · [[Zera Israel]] · [[Shofar]] · [[Targum]]
@@ -52,3 +55,5 @@ Os poços reabertos com os nomes antigos são uma boa imagem do trabalho da Beit
 - [[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas? A restauração profética das ovelhas da Casa de Israel]]
 - [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]]
 - [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]

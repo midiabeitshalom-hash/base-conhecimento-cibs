@@ -210,6 +210,7 @@ A narração responde e passa pelas três palavras que não podem faltar: ***Pes
 - [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]] — o sentido de cada símbolo da *keará*.
 - [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]] — o *Má Nishtaná*, os quatro filhos e o *Afikoman*.
 - [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]] — a *matzá* como corpo de Yeshua.
+- [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]] — a festa seguinte do ciclo, cinquenta dias depois: Shavuot, a entrega da Torá e as primícias.
 
 **Mini-glossário:**
 - *Abba* (אַבָּא): pai, papai.

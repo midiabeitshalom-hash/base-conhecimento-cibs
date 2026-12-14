@@ -39,6 +39,7 @@ date_captured: 2026-10-05
 **Estudos da base que citam versículos destas leituras:**
 - [[kb-o-fim-da-lei-em-romanos-o-que-paulo-realmente-quis-dizer|O 'fim da lei' em Romanos: o que Sha'ul realmente quis dizer]] — Berit Hadashah: Romanos 10.4, Romanos 10.9
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — Torá: Levítico 16, o serviço do Yom Kippur, os dois bodes e Azazel.
+- [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]] — Levítico 16 (o dia das expiações, "sereis purificados de todos os vossos pecados") e Levítico 18.5, base do pikuach nefesh, sustentam o estudo prático do Yom Kippur.
 
 ## Sequência do ciclo
 

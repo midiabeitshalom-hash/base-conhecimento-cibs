@@ -48,6 +48,9 @@ Rav Yosef descreve a oferta no Templo: da primícia se fazia uma massa de matzá
 ## Bikurim na semana do Pessach
 No curso Ano Bíblico, o calendário da semana fica assim: 14 de Nissan, o Sêder e a ceia de Yeshua; 15, a saída do Egito; 16, o maná cessa (Josué 5.11-12), Ezequias conclui a purificação do Templo (2 Crônicas 29.17) e começa a contagem do Ômer; no primeiro dia da semana depois do Sêder, *Bikurim* e o Messias ressuscitado (Mateus 28.9-10) ([[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]).
 
+## A procissão das primícias
+No curso Ano Bíblico, a entrega das primícias é descrita como uma procissão por cidade: carroças puxadas por bois, enfeitadas de flores e ouro, com homens, mulheres e crianças cantando, dançando e tocando flautas e tambores até o Templo. Era expressão de alegria e gratidão, e o agricultor declarava a história de Israel ao entregar o cesto (Devarim 26.5-10) ([[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Chag HaMatzot]] · [[Shavuot]] · [[Moedim]] · [[Bechor]] · [[Primeira Ressurreição]] · [[Fariseus]] · [[Saduceus]] · [[Sinal de Jonas]] · 1 Coríntios 15.20 · [[Levítico 23]] · Mateus 28.1
@@ -66,3 +69,5 @@ No curso Ano Bíblico, o calendário da semana fica assim: 14 de Nissan, o Sêde
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
+- [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]

@@ -42,6 +42,9 @@ Na síntese do curso, Rav Yosef precisa o papel da festa: "nós não acreditamos
 ## A última trombeta e o outono de Israel
 Rav Yosef ensina que Sha'ul liga sempre a volta do Mashiach à trombeta (1 Tessalonicenses 4; 1 Coríntios 15.51-52) porque conhecia as festas: a primeira vinda foi nas festas de primavera, e a volta será nas de outono, a começar por *Yom Teruá*. "Acerca dos tempos e das estações" (1 Tessalonicenses 5.1) são as festas. Quem não as celebra lê esses textos e fica perdido, e cai na superstição dos vídeos de trombetas no céu ([[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]).
 
+## Rosh Hashaná na prática
+No curso Ano Bíblico, Rosh Hashaná é explicado como o ano novo da colheita (o religioso começa em Aviv) e a abertura dos Yamim Noraim, um tribunal de dez dias. Os costumes da mesa (Kidush, chalá redonda com mel, a cabeça "e não a cauda" de Deuteronômio 28.13, a romã das mitzvot), o pedido de perdão ao próximo, o Tashlich e a tzedaká completam a festa ([[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]).
+
 ## Relacionados
 
 [[Shofar]] · [[Shofar HaGadol]] · [[Moedim]] · [[Levítico 23]] · [[Shabbaton]] · [[Yom Tov]] · [[Yom Kippur]] · [[Sucot]] · [[Shemini Atzeret]] · [[Primeira Ressurreição]] · [[Arrebatamento]] · [[Pós-Tribulacionismo]] · [[Teshuvá]]
@@ -57,3 +60,6 @@ Rav Yosef ensina que Sha'ul liga sempre a volta do Mashiach à trombeta (1 Tessa
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
+- [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]

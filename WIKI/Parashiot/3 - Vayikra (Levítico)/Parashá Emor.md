@@ -46,6 +46,10 @@ date_captured: 2026-10-05
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]] — Torá: Levítico 23.24 e 23.27-28, o *shabaton* com *teruá* e o dia das expiações.
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — Torá: Levítico 23.24-34, Yom Teruá, Yom Kippur e Sucot.
 - [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]] — Levítico 23.10-16 (o feixe das primícias e as sete semanas) é a base da contagem do Ômer.
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]] — Levítico 23.23-25, o primeiro dia do sétimo mês como Yom Teruá, é a base de Rosh Hashaná no curso Ano Bíblico.
+- [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]] — Levítico 23.15-17, a contagem das sete semanas e os dois pães de trigo novo, é a base de Shavuot no curso Ano Bíblico.
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]] — Levítico 23.33-43 (a sucá, as quatro espécies e o oitavo dia) é a base do estudo prático de Sucot no curso Ano Bíblico.
+- [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]] — Levítico 23.27-28 chama o dia de Yom HaKipurim, "dia das expiações", no plural, como mostra o curso Ano Bíblico.
 
 ## Sequência do ciclo
 

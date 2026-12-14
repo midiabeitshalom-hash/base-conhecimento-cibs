@@ -291,6 +291,9 @@ Quando a volta estiver perto, **haverá um despertar espiritual no povo de D'us*
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]] — Yeshua no jubileu e as festas por cumprir.
 - [[kb-assim-sera-a-vinda-do-messias|Assim será a vinda do Messias]] — a volta do Mashiach nas festas de outono.
 - [[kb-tempo-do-messias-beit-shalom|O tempo do Messias]] — a cronologia da volta.
+- [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]] — no curso Ano Bíblico, a preparação para o Yom Kippur: as Selichot de Elul, os treze atributos de misericórdia, o Kol Nidrei e o vidui.
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]] — a parte prática de Sucot no curso Ano Bíblico: a sucá, as quatro espécies, os ushpizin, Hoshaná Rabá e Simchat Torá.
+- [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]] — a parte prática do Yom Kippur no curso Ano Bíblico: a refeição antes do jejum, o pikuach nefesh, o kaparot que não praticamos, o vidui e a Neilá.
 
 **Mini-glossário:**
 - *Yom HaKipurim* (יוֹם הַכִּפֻּרִים): o dia das expiações.

@@ -24,7 +24,7 @@ A identidade e a natureza do Messias, Mashiach ben Yosef e ben David, o monoteí
 
 ## Conceitos desta categoria
 
-[[A Mulher Samaritana]] · [[Adonai Echad]] · [[Akadosh Baruch Hu]] · [[Aliança Davídica]] · [[Apoteose]] · [[Arianismo]] · [[Asham]] · [[Avodah Zarah]] · [[Ben Adam]] · [[Ben Elohim]] · [[Chizkiyahu HaMelech]] · [[Concílio de Niceia]] · [[Cornélio]] · [[Elohut]] · [[Hishtachavah]] · [[Homoousios]] · [[Kohen Gadol]] · [[Maria Madalena]] · [[Mashiach]] · [[Mashiach ben David]] · [[Mashiach ben Yosef]] · [[Monoteísmo Estrito]] · [[Nachash]] · [[Nechushtan]] · [[Ontologia vs. Função]] · [[Proskynesis]] · [[Ruach HaKodesh]] · [[Sadraque, Mesaque e Abede-Nego]] · [[Seraphim]] · [[Shaliah]] · [[Shemá Israel]] · [[Teofania]] · [[Trindade]] · [[Yeshua]]
+[[A Mulher Samaritana]] · [[Adonai Echad]] · [[Akadosh Baruch Hu]] · [[Akedá]] · [[Aliança Davídica]] · [[Apoteose]] · [[Arianismo]] · [[Asham]] · [[Avodah Zarah]] · [[Ben Adam]] · [[Ben Elohim]] · [[Chizkiyahu HaMelech]] · [[Concílio de Niceia]] · [[Cornélio]] · [[Elohut]] · [[Hishtachavah]] · [[Homoousios]] · [[Kohen Gadol]] · [[Maria Madalena]] · [[Mashiach]] · [[Mashiach ben David]] · [[Mashiach ben Yosef]] · [[Monoteísmo Estrito]] · [[Nachash]] · [[Nechushtan]] · [[Ontologia vs. Função]] · [[Proskynesis]] · [[Ruach HaKodesh]] · [[Sadraque, Mesaque e Abede-Nego]] · [[Seraphim]] · [[Shaliah]] · [[Shemá Israel]] · [[Teofania]] · [[Trindade]] · [[Yeshua]]
 
 ## Ver também
 - [[000 - Índice Escatologia e Profecia|Escatologia e Profecia]]

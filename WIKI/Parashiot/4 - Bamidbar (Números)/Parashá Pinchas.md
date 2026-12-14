@@ -40,6 +40,7 @@ date_captured: 2026-10-05
 - [[kb-assim-sera-a-vinda-do-messias|Assim será a vinda do Messias: as festas de outono e o cumprimento profético]] — Berit Hadashah: Atos 2.1, Mateus 26.19
 - [[kb-nova-alianca-com-sangue|A Nova Aliança no sangue de Yeshua: a mesma Torá escrita no coração]] — Berit Hadashah: Atos 2.1, Mateus 26.27
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]] — Berit Hadashah: Atos 2.1, Mateus 26.26
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]] — Números 29.12-34, os setenta novilhos de Sucot, são lidos como ofertas por todas as nações no curso Ano Bíblico.
 
 ## Sequência do ciclo
 

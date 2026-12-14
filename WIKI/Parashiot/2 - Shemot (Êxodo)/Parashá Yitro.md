@@ -47,6 +47,7 @@ date_captured: 2026-10-05
 - [[kb-o-que-foi-perdido-no-eden-e-como-restaurar|O que foi perdido no Éden e como restaurar: a Torá como código da criação]] — Torá: Êxodo 19.20
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]] — Torá: Êxodo 20.18
 - [[kb-prostrar-e-adorar|Prostrar é adorar? Proskynesis, hishtachavah e o monoteísmo bíblico]] — Torá: Êxodo 18.7
+- [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]] — Êxodo 19-20, a chegada ao Sinai e as Dez Palavras, é o centro de Shavuot, a festa da entrega da Torá.
 
 ## Sequência do ciclo
 

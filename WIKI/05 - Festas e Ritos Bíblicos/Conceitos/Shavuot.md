@@ -67,6 +67,9 @@ No curso, Rav Yosef pergunta à turma o propósito do derramar do Espírito em S
 ## A contagem que leva a Shavuot
 No curso Ano Bíblico, a contagem do Ômer começa na segunda noite de Pessach e conta 49 dias, com *berachá*; o 50.º é Shavuot. O período vai da libertação do Egito à Torá no Sinai e, no Templo, do feixe de cevada às primícias do trigo ([[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]).
 
+## Os costumes de Shavuot
+No curso Ano Bíblico, Shavuot aparece como a festa em que a liberdade do Pessach ganha uma "constituição": ser livre é carregar compromissos. Depois da destruição do Templo, a ênfase passou das primícias para a entrega da Torá, e daí vêm os costumes: laticínios (o verão de Israel e as leis da carne ainda não dadas), o estudo da noite inteira para reparar o sono de Israel na véspera do Sinai (*Tikun Leil Shavuot*), as flores em memória do Sinai florido e a leitura de Rute, a moabita que aceitou a Torá e entrou na linhagem de David ([[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]]).
+
 ## Relacionados
 
 [[Moedim]] · [[Shalosh Regalim]] · [[Pessach]] · [[Bikurim]] · [[Levítico 23]] · [[Har Sinai]] · Êxodo 19 · [[Kolot]] · [[Dedo de Deus]] · [[Atos 2]] · Joel 2.28 · [[Ruach HaKodesh]] · [[Berit Hadashah]] · [[Xenoglossia]] · [[Glossolalia]] · [[Erev Rav]] · [[Menorá]]
@@ -86,3 +89,5 @@ No curso Ano Bíblico, a contagem do Ômer começa na segunda noite de Pessach e
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
 - [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]
+- [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]

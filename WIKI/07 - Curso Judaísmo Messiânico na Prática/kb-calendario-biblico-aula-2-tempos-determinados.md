@@ -255,6 +255,7 @@ Para quem conhece um pouco do calendário profético, isso não é só curiosida
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]] — Shavuot e a contagem das sete semanas.
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — o começo do módulo Solenidades Bíblicas: as festas são de Hashem e Israel é o convidado.
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — a Shemitá e o jubileu no módulo Solenidades, com o devedor que volta à herança.
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]] — como Israel celebra o primeiro de Tishrei: Rosh Hashaná, o ano novo da colheita, distinto do ano religioso que começa em Aviv.
 
 **Mini-glossário:**
 - *Moadai* (מוֹעֲדַי): "minhas solenidades", as festas que pertencem ao Eterno.

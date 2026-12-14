@@ -48,6 +48,12 @@ Rav Yosef lê o fim dos tempos pelas festas de outono: depois dos shofarot de Yo
 ## Prisão preventiva e liberdade condicional
 Rav Yosef lê Apocalipse 20 como um grande Yom Kippur para a humanidade: o dragão preso no abismo é o bode de Azazel levado ao deserto, e os que têm parte na primeira ressurreição são os inocentados. A morte é uma prisão preventiva, e quem é declarado inocente sai dela. Até lá, quem recebeu o sacrifício do Mashiach está em liberdade condicional: o decreto de perdão ou condenação vem no Yom Kippur, e quem volta à prática do pecado reincide ([[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]).
 
+## O Kol Nidrei e o vidui
+No curso Ano Bíblico, o Kol Nidrei aparece como a abertura do Yom Kippur, uma fórmula legal que anula os votos feitos diante de D'us e não cumpridos, e o vidui como o centro do dia, a confissão no plural repetida em cada serviço ([[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]).
+
+## Yom Kippur na prática
+No curso Ano Bíblico o dia é apresentado pelo nome da Torá, *Yom HaKipurim*, no plural, e vivido em ordem: a refeição de separação, o jejum de cerca de 25 horas (com isenção pelo *pikuach nefesh*), sem banho, perfume nem couro, o Kol Nidrei, o vidui batendo no peito, a Neilá com o Aron aberto e o encerramento "No ano que vem, em Jerusalém" ([[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]).
+
 ## Relacionados
 
 [[Kapará]] · [[Moedim]] · [[Yom Teruá]] · [[Sucot]] · [[Shemini Atzeret]] · [[Yovel]] · [[Shemitá]] · [[Shofar]] · [[Shofar HaGadol]] · [[Kohen Gadol]] · [[Azazel]] · [[Lashon shel Zehorit]] · [[Yoma 39b]] · [[Goel]] · Levítico 25.9
@@ -70,3 +76,7 @@ Rav Yosef lê Apocalipse 20 como um grande Yom Kippur para a humanidade: o drag�
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
+- [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
+- [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]
+- [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
+- [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]

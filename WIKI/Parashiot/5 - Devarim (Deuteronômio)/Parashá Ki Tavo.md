@@ -38,6 +38,7 @@ date_captured: 2026-10-05
 
 **Estudos da base que citam versículos destas leituras:**
 - [[kb-o-fim-da-lei-em-romanos-o-que-paulo-realmente-quis-dizer|O 'fim da lei' em Romanos: o que Sha'ul realmente quis dizer]] — Berit Hadashah: Romanos 11.1, Romanos 11.2
+- [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]] — Devarim 26 (o cesto das primícias e a declaração "Arameu prestes a perecer foi meu pai") é o texto de abertura de Shavuot no curso Ano Bíblico.
 
 ## Sequência do ciclo
 
