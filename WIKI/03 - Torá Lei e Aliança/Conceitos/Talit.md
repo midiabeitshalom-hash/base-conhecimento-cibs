@@ -50,3 +50,4 @@ Pense no pai que, na sinagoga, abre o talit e põe os filhos debaixo dele para a
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]

@@ -320,6 +320,7 @@ Com as duas aulas, o aluno tem a síntese do Sidur: o *Shacharit*, o *Minchá* e
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura]] — a parashá da semana lida no serviço da Torá, com a *Haftará*, e estudada no *shiur*.
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin e as quatro parashiot]] — os *tefilin*, que não se colocam no Shabat nem no Iom Tov.
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: resumo das festas]] — os *Yamim Tovim* que usam as mesmas páginas do Sidur.
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]] — a leitura no hebraico das bênçãos da mesa: *Kidush*, *Hamotzi* e a bênção dos filhos.
 
 **Mini-glossário:**
 - *Ner shel Shabat* (נֵר שֶׁל שַׁבָּת): a vela do Shabat.

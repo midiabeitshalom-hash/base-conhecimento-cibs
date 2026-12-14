@@ -39,6 +39,9 @@ Uma vez por semana, antes do jantar, cada filho passa pelas mãos do pai e ouve,
 ## A bênção sacerdotal nas orações da manhã
 No curso, Rav Yosef mostra que, depois das bênçãos da Torá (Sidur Completo, p. 17-18), lê-se todas as manhãs Números 6, a bênção sacerdotal, como primeiro texto da Torá do dia ([[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]).
 
+## Lida no hebraico, sobre os filhos
+No módulo Hebraico do curso, a *Birkat Kohanim* é o texto de leitura mais longo: *Yevarechecha Adonai veyishmerecha…*, precedida da linha do menino (*Yesimcha Elohim ke-Efraim ve-chi-Menashe*) ou da menina (*Yesimech Elohim ke-Sarah, Rivkah, Rachel ve-Leah*). É a bênção dita sobre os filhos no acolhimento de todo Shabat, posta ali também para o aluno ouvir o som gutural do hebraico ([[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]).
+
 ## Relacionados
 
 [[Aharon HaKohen]] · [[Kohen Gadol]] · [[Efraim]] · [[Menashe]] · [[Kidush]] · [[Shalom Aleichem]] · [[Shabat]] · [[Talmud Bavli]]
@@ -48,3 +51,4 @@ No curso, Rav Yosef mostra que, depois das bênçãos da Torá (Sidur Completo, 
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]

@@ -40,3 +40,4 @@ Quando alguém diz "judeu não é assim", lembre: esse é o judeu do leste europ
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]
 - [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]

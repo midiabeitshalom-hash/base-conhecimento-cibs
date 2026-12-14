@@ -127,3 +127,4 @@ No curso, Rav Yosef lê a parábola de Lucas 15.8-9 pelo costume do dote: as dez
 - [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]

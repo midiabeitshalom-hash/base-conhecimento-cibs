@@ -45,3 +45,4 @@ Antes de construir um programa, o programador escolhe a linguagem em que vai esc
 
 ## Aparece em
 - [[kb-o-que-foi-perdido-no-eden-e-como-restaurar|O que foi perdido no Éden e como restaurar: a Torá como código da criação]]
+- [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]]

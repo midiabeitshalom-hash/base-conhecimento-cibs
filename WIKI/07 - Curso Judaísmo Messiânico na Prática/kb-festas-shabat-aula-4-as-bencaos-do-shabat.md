@@ -294,6 +294,7 @@ A *Havdalá* envolve os cinco sentidos: provar o vinho, cheirar as especiarias, 
 - [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]] — a mulher na vida judaica: o kissui como mitzvá de modéstia da mulher casada.
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — as orações diárias do Sidur Completo (Shacharit, Minchá e Arvit), base das preces de Shabat.
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — o roteiro do Sidur para o Shabat e o Iom Tov, das luzes (p. 244) à Havdalá (p. 216).
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]] — a leitura, sílaba por sílaba no hebraico, da fórmula das bênçãos, do *Hamotzi*, do *borei pri hagafen* e da *Birkat Kohanim* sobre os filhos.
 
 **Mini-glossário:**
 - *Brachá* (בְּרָכָה): bênção.

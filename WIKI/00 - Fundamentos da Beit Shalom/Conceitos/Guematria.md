@@ -37,6 +37,9 @@ Dois desvios opostos. Um despreza a guematria como superstição e perde a camad
 
 Um prédio tem a planta do arquiteto e tem a assinatura dele no canto da folha. A guematria é a assinatura: não substitui a planta, mas mostra quem desenhou. Quando a serpente e o Messias dão o mesmo número, a assinatura confirma o que João 3 já dizia.
 
+## O valor das letras na alfabetização
+No curso, o valor numérico é ensinado junto com o som e a imagem de cada letra: de *Alef* a *Yud*, 1 a 10; de *Kaf* a *Tsadi*, de 10 em 10 até 90; de *Kuf* a *Tav*, de 100 em 100 até 400. Para escrever "1" em hebraico escreve-se *Alef*. *Bet* e *Vet*, *Kaf* e *Chaf*, *Pê* e *Fê*, *Shin* e *Sin* mudam de som com o ponto, mas não de valor; e as letras finais valem o mesmo que a forma comum ([[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]]).
+
 ## Relacionados
 
 [[PaRDeS]] · [[Peshat]] · [[Remez]] · [[Derash]] · [[Sod]] · [[Nachash]] · [[Nechushtan]] · [[Mashiach]] · [[Tetragrama]] · [[Alef-Tav]] · [[Talmud Bavli]]
@@ -50,3 +53,4 @@ Um prédio tem a planta do arquiteto e tem a assinatura dele no canto da folha. 
 - [[kb-assinatura-de-ensino-do-rav-yosef|A assinatura de ensino do Rav Yosef: como ele fala, conduz o raciocínio e fecha uma aula]]
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
+- [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]]

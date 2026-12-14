@@ -93,3 +93,5 @@ Rav Yosef usa a serra elétrica. A placa que avisa "não ponha a mão na serra" 
 - [[kb-bencaos-kipa-aula-2-conhecendo-a-kipa|Bênçãos e tradições, Kipá, aula 2: conhecendo a kipá, o arco sobre a cabeça]]
 - [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
+- [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]]
+- [[kb-bencaos-hebraico-aula-2-os-sinais-massoreticos|Bênçãos e tradições, Hebraico, aula 2: os sinais massoréticos, as vogais que dão voz às letras]]

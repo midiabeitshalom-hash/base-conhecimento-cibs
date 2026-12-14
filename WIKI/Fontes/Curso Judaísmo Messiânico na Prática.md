@@ -96,6 +96,11 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 **Bênçãos e Tradições · Módulo Kissui**
 - [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]] — a cobertura dos cabelos da mulher casada e a dracma perdida.
 
+**Bênçãos e Tradições · Módulo Hebraico**
+- [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]] — as 22 letras, sons, valores e imagens.
+- [[kb-bencaos-hebraico-aula-2-os-sinais-massoreticos|Bênçãos e tradições, Hebraico, aula 2: os sinais massoréticos, as vogais que dão voz às letras]] — os sinais vocálicos que dão voz às letras.
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]] — as sílabas e as primeiras bênçãos lidas em hebraico.
+
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]
 

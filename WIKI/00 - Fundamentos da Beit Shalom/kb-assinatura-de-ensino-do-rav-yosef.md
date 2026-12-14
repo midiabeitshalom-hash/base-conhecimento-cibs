@@ -301,6 +301,17 @@ Acrescentado a partir dos módulos *Sidur*, *Kipá* e *Kissui* do curso Bênçã
 - **Expõe a incoerência pelo próprio texto do outro:** "Uma coisa que a gente não entende dentro do cristianismo é por que as mulheres não cobrem a cabeça. Sendo que isso é um preceito no Brit Hadashá, inclusive" (Kissui).
 - **Posição da casa com respeito ao diferente:** "Nós não achamos adequado o uso de perucas, mas respeitamos as comunidades que assim fazem" (Kissui).
 
+Acrescentado a partir do módulo *Hebraico* do curso Bênçãos e Tradições ([[kb-bencaos-hebraico-aula-1-o-alef-bet|Aula 1]], [[kb-bencaos-hebraico-aula-2-os-sinais-massoreticos|Aula 2]], [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Aula 3]]):
+- **Uma analogia do português para cada som estranho:** "O S, dependendo de onde ele aparece na palavra, ele muda o som… sapo… casa" (*Bet*/*Vet*); "você pode ter CARRO e CARO" (*Kaf*/*Chaf*); "farmácia, antigamente, se escrevia com PH" (*Pê*/*Fê*); "o G na palavra gato… não é igual geladeira" (*Guímel*); "é mais ou menos como o nosso A com crase. O nosso A com til" (os sinais de A).
+- **O método da criança:** "Assim como uma criança aprende de uma forma, nós precisamos aprender dessa mesma forma… ela vai juntando o som do C com A."
+- **Simplificação em degraus, adiando o detalhe:** "Importante, nesse momento, é vocês gravarem somente isso"; "se você não souber que ela se chama Tav, mas você souber que ela tem o som do T, isso é suficiente."
+- **Encorajamento com prazo:** "Na primeira semana, segunda, vai ter uma dificuldade. Um mês, dois meses depois, vocês vão conseguir ler"; "Não desanime… em três semanas você vai ler qualquer texto em hebraico."
+- **Repetição em coro:** "Diga comigo. Alef. Alef. Alef… Repita comigo três vezes para você gravar a pronúncia e a forma da letra."
+- **Desfaz a objeção antes que ela chegue:** "ah, os judeus escondem o verdadeiro nome do Eterno. Não é que o nome fique escondido. Nós acreditamos que o nome é extremamente santo."
+- **Autoexemplo e humor regional antes da prova bíblica:** "Quem é de São Paulo… leite, eu ponho o i no final… Eu, às vezes, me corrijo para falar Shabat… E você não vê ninguém criticando o Yiddish", fechando com Juízes 12: "um falava Sibolet e o outro falava Shibolet."
+- **Adia o difícil para não assustar:** "Eu vou pular para mais facinha, eu vou deixar a longa para o final, para não assustar ninguém"; "Não se assustem, é normal. Vamos treinar lá no B, A."
+- **Corrige-se em voz alta:** "Ele significa cabeça ou nuca. Não, perdão, cabeça mesmo, nuca é o anterior, que é o Kuf."
+
 ---
 
 ## Glossário e Rede de Conexões

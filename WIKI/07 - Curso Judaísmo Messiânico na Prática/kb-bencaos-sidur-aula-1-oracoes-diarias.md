@@ -296,6 +296,8 @@ O Shabat é um dia sagrado e especial, e por isso todas as *tefilot* que fazemos
 - [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1]] — as preces de perdão que se somam às orações diárias no mês de Elul.
 - [[kb-diasporas-judaicas-aula-4-etnias-judaicas-pelo-mundo|Diásporas judaicas, aula 4: etnias judaicas pelo mundo]] — asquenazitas e sefaraditas, os dois ritos dos Sidurim.
 - [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]] — o Shiviti (Salmo 16.8) como fundamento da kipá.
+- [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]] — as letras hebraicas, seus sons e valores, para ler o texto do Sidur no original.
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]] — a fórmula *Baruch Atá Adonai Eloheinu Melech HaOlam*, lida sílaba por sílaba, e as bênçãos dos alimentos.
 
 **Mini-glossário:**
 - *Sidur* (סִדּוּר): ordem; livro de orações.

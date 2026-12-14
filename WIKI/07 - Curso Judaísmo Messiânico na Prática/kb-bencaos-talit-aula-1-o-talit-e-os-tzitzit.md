@@ -373,6 +373,7 @@ O ideal para o homem médio, de 1,70 m a 1,80 m, fica entre o 60 e o 70; acima d
 - [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]] — a separação entre puro e impuro, sem a qual o talit perde o sentido.
 - [[kb-diasporas-judaicas-aula-4-etnias-judaicas-pelo-mundo|Diásporas judaicas, aula 4: diferentes etnias judaicas espalhadas pelo mundo, em imagens]] — o talit que se repete em comunidades judaicas de todo o mundo.
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — o lugar do tsitsit e do talit gadol na sequência das orações da manhã (Sidur, p. 18-19).
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]] — a fórmula inicial de toda bênção, a mesma da bênção do talit, lida no hebraico.
 
 **Mini-glossário:**
 - *Talit gadol* (טַלִּית גָּדוֹל): o talit grande, manto da oração da manhã.

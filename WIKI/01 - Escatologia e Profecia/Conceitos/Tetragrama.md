@@ -38,6 +38,9 @@ A base não entra nas brigas sobre a pronúncia exata do Nome. Disputas sobre a 
 
 Um artista assina a obra num canto da tela. D'us assinou a sua em cada célula. A pergunta do fim dos tempos é se o homem vai deixar alguém raspar essa assinatura.
 
+## Os sinais de Adonai sobre o Nome
+Na alfabetização em hebraico, o aluno aprende que o Nome aparece impresso com os sinais massoréticos de *Adonai* (אֲדֹנָי), "meu Senhor", e não com a sua vocalização própria, de forma intencional: para que quem lê não tente pronunciá-lo e diga *Adonai* em seu lugar. Não é esconder o Nome, mas guardá-lo como santo, por causa de Êxodo 20.7. O costume ensinado: nas orações se diz *Adonai*; nas canções, que podem ser cantadas fora do ambiente sagrado, *Hashem*, "o Nome" ([[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]).
+
 ## Relacionados
 
 [[Guematria]] · [[Shemá Israel]] · [[Adonai Echad]] · [[Monoteísmo Estrito]] · [[Akadosh Baruch Hu]] · [[Yom Kippur]] · [[Kohen Gadol]] · [[Yoma 39b]] · [[Marca da Besta]] · [[Tzelem Elohim]] · [[Arba'ah Olamot]] · [[Olam HaSheker]]
@@ -47,3 +50,5 @@ Um artista assina a obra num canto da tela. D'us assinou a sua em cada célula. 
 - [[kb-metodo-e-linha-de-pensamento-rav-yosef|O método e a linha de pensamento do Rav Yosef]]
 - [[kb-a-marca-da-besta-genetica-nefilim-dna|A marca da besta: genética, Nefilim e a assinatura de D'us no DNA]]
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
+- [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]]
+- [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
