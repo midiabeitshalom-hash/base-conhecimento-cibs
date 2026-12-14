@@ -61,3 +61,4 @@ A Torá é a estrada; a *Halachá* é a sinalização que os engenheiros puseram
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
 - [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]]
+- [[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá, paredes de qualquer material e cobertura de ramos naturais]]

@@ -57,3 +57,4 @@ Rav Yosef lembra que Jeroboão, primeiro rei do Norte, era descendente de Yosef 
 - [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo, dos teimanim aos Bnei Menashe]]
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]

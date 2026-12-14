@@ -42,6 +42,9 @@ A "orla" das vestes nos Evangelhos não é uma barra de roupa qualquer: é a fra
 
 Pense no pai que, na sinagoga, abre o talit e põe os filhos debaixo dele para abençoá-los. É isso que D'us faz com quem anda nos mandamentos: abre as asas e cobre.
 
+## O passo a passo do talit gadol
+No quadro Vida Judaica da Beit Shalom, o talit gadol é posto assim: sobre o ombro, conferindo se os fios estão separados; diz-se o Salmo 104.1-2; estende-se o manto e diz-se a bênção lehit'atef betsitsit; beijam-se as duas pontas; cobre-se a cabeça e as costas, envolvendo-se, enquanto se diz o Salmo 36.7-10; por fim ajusta-se o talit com dois tzitzit à frente e dois atrás ([[kb-tutoriais-como-colocar-o-talit-gadol|Tutoriais Vida Judaica: como colocar o talit gadol, do Salmo 104 ao envolvimento]]).
+
 ## Relacionados
 
 [[Tzitzit]] · [[Tefilin]] · [[Mitzvot]] · [[Kavanah]] · [[Adonai Echad]] · [[Yeshua]] · [[Mashiach]] · [[Profeta Elias]] · [[Profeta Eliseu]]
@@ -51,3 +54,7 @@ Pense no pai que, na sinagoga, abre o talit e põe os filhos debaixo dele para a
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
+- [[kb-tutoriais-como-colocar-o-talit-gadol|Tutoriais Vida Judaica: como colocar o talit gadol, do Salmo 104 ao envolvimento]]
+- [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]]
+- [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]]
+- [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]

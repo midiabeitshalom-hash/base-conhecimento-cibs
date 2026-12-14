@@ -296,6 +296,7 @@ Na prática, a celebração tem estes elementos:
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: resumo das festas]] — Shavuot no conjunto das sete festas de Levítico 23.
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim]] — Shavuot cumprido em Atos 2.
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram]] — a raiz judaica de Pentecostes.
+- [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]] — a arca que guardava as tábuas do Sinai e o Aron HaKodesh que hoje guarda a Torá na sinagoga.
 
 **Mini-glossário:**
 - *Shavuot* (שָׁבוּעוֹת): "semanas".

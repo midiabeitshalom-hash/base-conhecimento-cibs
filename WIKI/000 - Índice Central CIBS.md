@@ -10,16 +10,16 @@ date_captured: 2026-10-05
 
 Nó central do second brain da Congregação Israelita Beit Shalom. Comece pelos [[000 - Índice Fundamentos da Beit Shalom|Fundamentos da Beit Shalom]]: eles registram o método do Rav Yosef, os pilares doutrinários e o guia de voz que toda nota segue.
 
-## Categorias (8 categorias · 94 notas · 398 conceitos)
+## Categorias (8 categorias · 109 notas · 407 conceitos)
 
 - [[000 - Índice Fundamentos da Beit Shalom|00 - Fundamentos da Beit Shalom]] — 4 notas · 9 conceitos
 - [[000 - Índice Escatologia e Profecia|01 - Escatologia e Profecia]] — 15 notas · 93 conceitos
 - [[000 - Índice Mesianologia e Natureza do Messias|02 - Mesianologia e Natureza do Messias]] — 9 notas · 35 conceitos
-- [[000 - Índice Torá Lei e Aliança|03 - Torá Lei e Aliança]] — 6 notas · 72 conceitos
+- [[000 - Índice Torá Lei e Aliança|03 - Torá Lei e Aliança]] — 6 notas · 75 conceitos
 - [[000 - Índice Mística e Cosmogonia Judaica|04 - Mística e Cosmogonia Judaica]] — 9 notas · 51 conceitos
-- [[000 - Índice Festas e Ritos Bíblicos|05 - Festas e Ritos Bíblicos]] — 3 notas · 72 conceitos
+- [[000 - Índice Festas e Ritos Bíblicos|05 - Festas e Ritos Bíblicos]] — 3 notas · 78 conceitos
 - [[000 - Índice História Arqueologia e Identidade Judaica|06 - História Arqueologia e Identidade Judaica]] — 2 notas · 66 conceitos
-- [[000 - Índice Curso Judaísmo Messiânico na Prática|07 - Curso Judaísmo Messiânico na Prática]] — 46 notas · 0 conceitos
+- [[000 - Índice Curso Judaísmo Messiânico na Prática|07 - Curso Judaísmo Messiânico na Prática]] — 61 notas · 0 conceitos
 
 ## Referências
 
@@ -123,4 +123,19 @@ Nó central do second brain da Congregação Israelita Beit Shalom. Comece pelos
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-tempo-do-messias-beit-shalom|O tempo do Messias: o profeta como Moisés e as 70 semanas de Daniel]] · _Escatologia e Profecia_
+- [[kb-tutoriais-a-mesa-posta-de-shabat|Tutoriais Vida Judaica: a mesa posta de Shabat, montada como para receber um rei]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-colocar-o-talit-gadol|Tutoriais Vida Judaica: como colocar o talit gadol, do Salmo 104 ao envolvimento]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-fazer-a-chala|Tutoriais Vida Judaica: como fazer a chalá de Shabat, o pão trançado da mesa]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-fazer-a-chala-de-rosh-hashana|Tutoriais Vida Judaica: como fazer a chalá redonda de Rosh Hashaná, com mel e maçã]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá, paredes de qualquer material e cobertura de ramos naturais]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-como-montar-o-lulav|Tutoriais Vida Judaica: como montar o lulav, o conjunto das quatro espécies para o agito de Sucot]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]] · _Curso Judaísmo Messiânico na Prática_
 

@@ -52,3 +52,4 @@ A Hagadá é o roteiro de uma peça em que toda a família atua: a criança perg
 - [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]]
 - [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]

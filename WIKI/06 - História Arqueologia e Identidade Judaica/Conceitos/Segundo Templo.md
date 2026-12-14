@@ -59,3 +59,4 @@ Na aula 1 de Denominações, Rav Yosef separa as funções: os saduceus administ
 - [[kb-denominacoes-judaicas-aula-2-essenios-e-zelotes|Denominações judaicas, aula 2: essênios e zelotes nos tempos de Yeshua]]
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
+- [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]]

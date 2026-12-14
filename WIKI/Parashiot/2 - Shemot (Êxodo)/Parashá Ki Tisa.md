@@ -41,6 +41,7 @@ date_captured: 2026-10-05
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]] — Torá: Êxodo 32.28; Berit Hadashah: Lucas 11.20
 - [[kb-quem-ve-a-mim-ve-o-pai-as-midot-reveladas-em-yeshua|Quem vê a mim vê o Pai: as 13 Midot do Eterno reveladas em Yeshua]] — Torá: Êxodo 32.10 (o teste de Moisés) e Êxodo 34.6-7 (as 13 Midot)
 - [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]] — Êxodo 33.18 a 34.8 (Moshe sobe ao Sinai em 1 de Elul e ouve os treze atributos de misericórdia) é a origem das Selichot e de Elul como mês de perdão.
+- [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]] — Torá: Êxodo 30.19-21, a pia de bronze onde os sacerdotes lavavam mãos e pés (base remota da lavagem ritual).
 
 ## Sequência do ciclo
 

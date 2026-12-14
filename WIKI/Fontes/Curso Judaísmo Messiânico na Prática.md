@@ -101,6 +101,23 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 - [[kb-bencaos-hebraico-aula-2-os-sinais-massoreticos|Bênçãos e tradições, Hebraico, aula 2: os sinais massoréticos, as vogais que dão voz às letras]] — os sinais vocálicos que dão voz às letras.
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]] — as sílabas e as primeiras bênçãos lidas em hebraico.
 
+**Tutoriais Vida Judaica** (os vídeos práticos; vários também aparecem dentro dos módulos de Festas e de Bênçãos)
+- [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]]
+- [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]]
+- [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]
+- [[kb-tutoriais-como-colocar-o-talit-gadol|Tutoriais Vida Judaica: como colocar o talit gadol, do Salmo 104 ao envolvimento]]
+- [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]]
+- [[kb-tutoriais-como-fazer-a-chala|Tutoriais Vida Judaica: como fazer a chalá de Shabat, o pão trançado da mesa]]
+- [[kb-tutoriais-a-mesa-posta-de-shabat|Tutoriais Vida Judaica: a mesa posta de Shabat, montada como para receber um rei]]
+- [[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]]
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]
+- [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]]
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]
+- [[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá, paredes de qualquer material e cobertura de ramos naturais]]
+- [[kb-tutoriais-como-montar-o-lulav|Tutoriais Vida Judaica: como montar o lulav, o conjunto das quatro espécies para o agito de Sucot]]
+- [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]]
+- [[kb-tutoriais-como-fazer-a-chala-de-rosh-hashana|Tutoriais Vida Judaica: como fazer a chalá redonda de Rosh Hashaná, com mel e maçã]]
+
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]
 

@@ -298,6 +298,9 @@ O Shabat é um dia sagrado e especial, e por isso todas as *tefilot* que fazemos
 - [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]] — o Shiviti (Salmo 16.8) como fundamento da kipá.
 - [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]] — as letras hebraicas, seus sons e valores, para ler o texto do Sidur no original.
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]] — a fórmula *Baruch Atá Adonai Eloheinu Melech HaOlam*, lida sílaba por sílaba, e as bênçãos dos alimentos.
+- [[kb-tutoriais-como-colocar-o-talit-gadol|Tutoriais Vida Judaica: como colocar o talit gadol, do Salmo 104 ao envolvimento]] — como colocar o talit gadol antes do Shacharit, com as bênçãos e os salmos na ordem.
+- [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]] — como colocar o tefilin, do braço à cabeça e de volta à mão, para o Shacharit.
+- [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]] — o gesto da netilat yadayim ao despertar e antes do pão, com a bênção al netilat iadáyim.
 
 **Mini-glossário:**
 - *Sidur* (סִדּוּר): ordem; livro de orações.

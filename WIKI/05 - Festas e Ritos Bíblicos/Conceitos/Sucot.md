@@ -42,6 +42,9 @@ No módulo Solenidades Bíblicas, Rav Yosef apresenta Sucot como a última das t
 ## Sucot na prática
 No curso Ano Bíblico, Sucot é a última das sete festas: o dia 15 é Yom Tov e os seguintes são Chol HaMoed. As quatro espécies representam quatro tipos de pessoas, completas só quando unidas; a sucá tem teto vazado para ver as estrelas; o mínimo da mitzvá é uma refeição por dia nela; e o segundo dia da diáspora é halachá, não mandamento da Torá ([[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]).
 
+## O agito das quatro espécies
+No quadro Vida Judaica da Beit Shalom, o agito é feito dentro da sucá: lulav na mão direita, etrog na esquerda, a bênção al netilat lulav (e o Shehecheyanu no primeiro dia), o etrog junto ao feixe e três agitos em cada uma das seis direções, frente, direita, trás, esquerda, para cima e para baixo, porque toda a terra pertence a Hashem ([[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]]).
+
 ## Relacionados
 
 [[Moedim]] · [[Levítico 23]] · [[Shemini Atzeret]] · [[Yom Teruá]] · [[Yom Kippur]] · [[Shalosh Regalim]] · [[Chol HaMoed]] · [[Reino Messiânico]] · [[Shechinah]] · Zacarias 14 · João 1.14 · Deuteronômio 16.16 · [[Mashiach ben David]]
@@ -63,3 +66,7 @@ No curso Ano Bíblico, Sucot é a última das sete festas: o dia 15 é Yom Tov e
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]
+- [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]]
+- [[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá, paredes de qualquer material e cobertura de ramos naturais]]
+- [[kb-tutoriais-como-montar-o-lulav|Tutoriais Vida Judaica: como montar o lulav, o conjunto das quatro espécies para o agito de Sucot]]
+- [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]

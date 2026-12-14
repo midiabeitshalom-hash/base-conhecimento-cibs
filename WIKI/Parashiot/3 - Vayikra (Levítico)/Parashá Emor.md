@@ -50,6 +50,9 @@ date_captured: 2026-10-05
 - [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]] — Levítico 23.15-17, a contagem das sete semanas e os dois pães de trigo novo, é a base de Shavuot no curso Ano Bíblico.
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]] — Levítico 23.33-43 (a sucá, as quatro espécies e o oitavo dia) é a base do estudo prático de Sucot no curso Ano Bíblico.
 - [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]] — Levítico 23.27-28 chama o dia de Yom HaKipurim, "dia das expiações", no plural, como mostra o curso Ano Bíblico.
+- [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]] — Torá: Levítico 23.40, "vos alegrareis perante o Senhor", com as quatro espécies na mão.
+- [[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá, paredes de qualquer material e cobertura de ramos naturais]] — Torá: Levítico 23.42-43, habitar em tendas sete dias, a mitzvá da sucá.
+- [[kb-tutoriais-como-montar-o-lulav|Tutoriais Vida Judaica: como montar o lulav, o conjunto das quatro espécies para o agito de Sucot]] — Torá: Levítico 23.40, as quatro espécies que se montam no lulav.
 
 ## Sequência do ciclo
 

@@ -38,6 +38,7 @@ date_captured: 2026-10-05
 
 **Estudos da base que citam versículos destas leituras:**
 - [[kb-o-messias-e-a-serpente|O Messias e a serpente: Nechushtan, a guematria 358 e a expiação do justo]] — Torá: Êxodo 15.25
+- [[kb-tutoriais-como-fazer-a-chala|Tutoriais Vida Judaica: como fazer a chalá de Shabat, o pão trançado da mesa]] — Torá: Êxodo 16.22, a porção dobrada de maná na sexta-feira, lembrada pelas duas chalot.
 
 ## Sequência do ciclo
 

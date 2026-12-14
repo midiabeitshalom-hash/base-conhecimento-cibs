@@ -77,3 +77,4 @@ A base cita sempre tratado e fólio ([[kb-guia-de-voz-e-linguagem-beit-shalom|Gu
 - [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
 - [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]
+- [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]]

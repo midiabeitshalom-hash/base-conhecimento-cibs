@@ -83,6 +83,9 @@ No curso, Rav Yosef dá o roteiro completo: as duas luzes acesas pela mulher ant
 ## A dracma perdida
 No curso, Rav Yosef lê a parábola de Lucas 15.8-9 pelo costume do dote: as dez dracmas do colar de noivado são os dez mandamentos (Deuteronômio 4.13), a luz acesa é a Torá (Salmo 119.105), e a dracma perdida é o Shabat, o mandamento que os religiosos de hoje deixaram de lado. Quem se diz povo de D'us deve acender a luz, procurar e restaurar o mandamento perdido ([[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]]).
 
+## A mesa posta como hidur mitzvá
+No quadro Vida Judaica da Beit Shalom, preparar a mesa do Shabat é um grande hidur mitzvá, o embelezamento do mandamento: como quem espera um rei, lustram-se taças e talheres, delimita-se cada lugar com jogo americano e sousplat, põe-se um prato menor para a chalá sobre o prato do jantar e a taça do Kidush à direita ([[kb-tutoriais-a-mesa-posta-de-shabat|Tutoriais Vida Judaica: a mesa posta de Shabat, montada como para receber um rei]]).
+
 ## Relacionados
 
 [[Zachor e Shamor]] · [[Shabbaton]] · [[Shabat Milenar]] · [[Havdalá]] · [[Dia da Preparação]] · [[Moedim]] · [[Levítico 23]] · Êxodo 20.8 · [[Daniel 7.25]] · [[Mudar os Tempos e a Lei]] · [[Sinal de Jonas]] · [[Torá]] · [[Mitzvot]] · [[Kavanah]] · [[Cristãos-Novos]]
@@ -128,3 +131,9 @@ No curso, Rav Yosef lê a parábola de Lucas 15.8-9 pelo costume do dote: as dez
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
+- [[kb-tutoriais-a-mesa-posta-de-shabat|Tutoriais Vida Judaica: a mesa posta de Shabat, montada como para receber um rei]]
+- [[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]]
+- [[kb-tutoriais-como-fazer-a-chala|Tutoriais Vida Judaica: como fazer a chalá de Shabat, o pão trançado da mesa]]
+- [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]]
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]
+- [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]]

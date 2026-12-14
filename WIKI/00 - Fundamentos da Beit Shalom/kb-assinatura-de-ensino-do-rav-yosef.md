@@ -312,6 +312,13 @@ Acrescentado a partir do módulo *Hebraico* do curso Bênçãos e Tradições ([
 - **Adia o difícil para não assustar:** "Eu vou pular para mais facinha, eu vou deixar a longa para o final, para não assustar ninguém"; "Não se assustem, é normal. Vamos treinar lá no B, A."
 - **Corrige-se em voz alta:** "Ele significa cabeça ou nuca. Não, perdão, cabeça mesmo, nuca é o anterior, que é o Kuf."
 
+Acrescentado a partir dos tutoriais conduzidos pelo Rav Yosef na seção Tutoriais Vida Judaica ([[kb-tutoriais-como-montar-a-suca|Como montar a sucá]], [[kb-tutoriais-como-montar-o-lulav|Como montar o lulav]], [[kb-tutoriais-como-fazer-o-agito-do-lulav|O agito do lulav]]):
+- **Ensina no canteiro de obras:** grava dentro da sucá ainda em construção, com gente trabalhando atrás, e promete mostrar depois as imagens dela pronta.
+- **Abertura do tutorial:** "Shalom, bem-vindos a uma maravilhosa aula do curso Judaísmo Messiânico na Prática."
+- **Separa o pedagógico da mitzvá:** "Embora algumas pessoas façam de forma pedagógica, mas não é o modelo correto para se cumprir a mitzvá."
+- **Concede a isenção e puxa de volta para a prática:** "Sempre que possível, é importante ir para a sucá para cumprir a mitzvá."
+- **Proibição em lista curta, seguida da regra positiva:** "Você não pode amarrar com tecido, com fita plástica, com arame, nada disso. Então tem que ser ramo natural."
+
 ---
 
 ## Glossário e Rede de Conexões

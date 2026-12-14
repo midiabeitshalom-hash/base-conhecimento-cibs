@@ -43,3 +43,10 @@ A bênção é como a assinatura do dono numa obra. Antes de usar o que é dele,
 
 ## Aparece em
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
+- [[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]]
+- [[kb-tutoriais-como-colocar-o-talit-gadol|Tutoriais Vida Judaica: como colocar o talit gadol, do Salmo 104 ao envolvimento]]
+- [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]]
+- [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]]
+- [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]]
+- [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]]
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]

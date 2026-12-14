@@ -41,6 +41,9 @@ No curso, Rav Yosef ensina a Havdalá como a terceira cerimônia do Shabat, depo
 ## A Havdalá no Sidur
 No curso, Rav Yosef dá os passos da Havdalá pelo Sidur Completo (p. 216-217): acende-se a luz e canta-se o Hinê, seguem as bênçãos do vinho, das especiarias, do fogo e da separação, a vela é apagada no vinho e deseja-se Shavua tov. O Arvit que vem depois já é o da semana, com 19 bênçãos ([[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]).
 
+## As unhas à luz da vela
+No quadro Vida Judaica da Beit Shalom, ensina-se que a vela da Havdalá lembra o fogo que Adam produziu ao fim do primeiro Shabat (Talmud) e que olhar as unhas à luz dela significa continuidade e renovação (Bereshit Rabá); a vela tem ao menos dois pavios, o líder bebe a maior parte do vinho, mas não tudo, e a vela é apagada no vinho derramado ([[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]]).
+
 ## Relacionados
 
 [[Shabat]] · [[Shabbaton]] · [[Kedushá]] · [[Zachor e Shamor]] · [[Dia da Preparação]] · Mateus 28.1 · Levítico 23.32 · [[Esdras]] · [[Kashrut]] · [[Adam HaRishon]]
@@ -51,3 +54,4 @@ No curso, Rav Yosef dá os passos da Havdalá pelo Sidur Completo (p. 216-217): 
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
+- [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]]

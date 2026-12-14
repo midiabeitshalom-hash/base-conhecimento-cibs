@@ -45,6 +45,9 @@ Rav Yosef ensina que Sha'ul liga sempre a volta do Mashiach à trombeta (1 Tessa
 ## Rosh Hashaná na prática
 No curso Ano Bíblico, Rosh Hashaná é explicado como o ano novo da colheita (o religioso começa em Aviv) e a abertura dos Yamim Noraim, um tribunal de dez dias. Os costumes da mesa (Kidush, chalá redonda com mel, a cabeça "e não a cauda" de Deuteronômio 28.13, a romã das mitzvot), o pedido de perdão ao próximo, o Tashlich e a tzedaká completam a festa ([[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]).
 
+## A chalá redonda
+No quadro Vida Judaica da Beit Shalom, a chalá de Rosh Hashaná é feita com mel no lugar do açúcar, em quatro tiras cruzadas e fechadas num círculo, coberta de maçã marinada em açúcar, mel e limão; o círculo é o ciclo do ano e o mel, o desejo de um ano doce ([[kb-tutoriais-como-fazer-a-chala-de-rosh-hashana|Tutoriais Vida Judaica: como fazer a chalá redonda de Rosh Hashaná, com mel e maçã]]).
+
 ## Relacionados
 
 [[Shofar]] · [[Shofar HaGadol]] · [[Moedim]] · [[Levítico 23]] · [[Shabbaton]] · [[Yom Tov]] · [[Yom Kippur]] · [[Sucot]] · [[Shemini Atzeret]] · [[Primeira Ressurreição]] · [[Arrebatamento]] · [[Pós-Tribulacionismo]] · [[Teshuvá]]
@@ -64,3 +67,4 @@ No curso Ano Bíblico, Rosh Hashaná é explicado como o ano novo da colheita (o
 - [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]
+- [[kb-tutoriais-como-fazer-a-chala-de-rosh-hashana|Tutoriais Vida Judaica: como fazer a chalá redonda de Rosh Hashaná, com mel e maçã]]

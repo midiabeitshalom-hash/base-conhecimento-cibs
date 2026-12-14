@@ -260,6 +260,7 @@ Os costumes mais conhecidos são as **fogueiras**, que simbolizam a luz da Torá
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]] — a aula seguinte, com os quinze passos em detalhe.
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — o Pessach em Levítico 23.
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]] — as primícias e Shavuot, o destino da contagem do Ômer.
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]] — os quinze passos do Sêder em roteiro prático, com a keará montada sobre as três matzot.
 
 **Mini-glossário:**
 - *Má Nishtaná* (מַה נִּשְׁתַּנָּה): "por que é diferente?".

@@ -37,7 +37,7 @@ date_captured: 2026-10-05
 **Conceitos e pessoas da parashá:** [[Shabat]]
 
 **Estudos da base que citam versículos destas leituras:**
-- Nenhum estudo ainda.
+- [[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]] — Torá: Êxodo 35.3, não acender fogo no Shabat, razão de acender as velas antes do pôr do sol.
 
 ## Sequência do ciclo
 

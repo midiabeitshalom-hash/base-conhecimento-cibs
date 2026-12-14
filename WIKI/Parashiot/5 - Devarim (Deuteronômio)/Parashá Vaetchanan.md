@@ -48,6 +48,7 @@ date_captured: 2026-10-05
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — Torá: Deuteronômio 5.15, o Shabat em memória da saída da escravidão
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]] — Deuteronômio 6.4-9, o *Shemá*, é a terceira passagem dos tefilin e o primeiro parágrafo da mezuzá.
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]] — Deuteronômio 6.9, "e as escreverás nos umbrais de tua casa", é o mandamento da mezuzá, e 6.4-9 é o primeiro parágrafo do pergaminho.
+- [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]] — Torá: Deuteronômio 6.8, "atá-las-ás por sinal na tua mão", o tefilin do braço e o da cabeça.
 
 ## Sequência do ciclo
 

@@ -268,6 +268,7 @@ Há muitas explicações sobre o *tefilin* e o porquê do seu uso, mas, em resum
 - [[kb-diasporas-judaicas-aula-4-etnias-judaicas-pelo-mundo|Diásporas judaicas, aula 4: diferentes etnias judaicas espalhadas pelo mundo, em imagens]] — os *tefilin* que se repetem em comunidades judaicas de todo o mundo.
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — o lugar dos tefilin na sequência das orações da manhã (Sidur, p. 21).
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — a exceção do Shabat e do Iom Tov, em que o homem não coloca os tefilin.
+- [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]] — o passo a passo da colocação: braço com a bênção antes de apertar, três e sete voltas, a cabeça na linha do cabelo e as três voltas no dedo com Oseias 2.19-20.
 
 **Mini-glossário:**
 - *Tefilin* (תְּפִלִּין), singular *tefilá*: filactérios.

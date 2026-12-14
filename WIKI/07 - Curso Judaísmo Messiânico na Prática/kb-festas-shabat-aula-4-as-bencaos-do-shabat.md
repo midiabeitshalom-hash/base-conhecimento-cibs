@@ -295,6 +295,12 @@ A *Havdalá* envolve os cinco sentidos: provar o vinho, cheirar as especiarias, 
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — as orações diárias do Sidur Completo (Shacharit, Minchá e Arvit), base das preces de Shabat.
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — o roteiro do Sidur para o Shabat e o Iom Tov, das luzes (p. 244) à Havdalá (p. 216).
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]] — a leitura, sílaba por sílaba no hebraico, da fórmula das bênçãos, do *Hamotzi*, do *borei pri hagafen* e da *Birkat Kohanim* sobre os filhos.
+- [[kb-tutoriais-a-mesa-posta-de-shabat|Tutoriais Vida Judaica: a mesa posta de Shabat, montada como para receber um rei]] — a mesa onde acontecem as bênçãos: o prato da chalá e a taça do Kidush à direita.
+- [[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]] — o passo a passo do acendimento: 18 minutos antes do pôr do sol, três movimentos das mãos, olhos cobertos, bênção e prece pela família.
+- [[kb-tutoriais-como-fazer-a-chala|Tutoriais Vida Judaica: como fazer a chalá de Shabat, o pão trançado da mesa]] — a receita e a trança de seis tiras das duas chalot que vão para a mesa.
+- [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]] — a Havdalá passo a passo: Hinê, vinho, especiarias, olhar as unhas à luz da vela, hamavdil e a vela apagada no vinho.
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]] — a noite de sexta-feira em casa, na ordem: Shalom Aleichem, Eshet Chayil, Kidush, bênção dos filhos, netilat yadayim e HaMotzi, com os textos das bênçãos.
+- [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]] — o passo a passo da netilat yadayim: copo de duas alças, três vezes alternando as mãos, a bênção e só então secar.
 
 **Mini-glossário:**
 - *Brachá* (בְּרָכָה): bênção.

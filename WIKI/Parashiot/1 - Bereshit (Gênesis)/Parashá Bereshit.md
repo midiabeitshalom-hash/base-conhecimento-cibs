@@ -69,6 +69,7 @@ date_captured: 2026-10-05
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — Torá: Gênesis 1.14 (os luzeiros para *moadim*) e Gênesis 2.1-3 (o Shabat dado a Adão).
 - [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]] — Torá: Gênesis 2.16-17 e 3.8, o teste alimentar do Éden e a queda
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]] — Gênesis 1.1-6.8 é o exemplo de como ler uma linha da folha das porções (Torá, Haftará e Berit Hadashah) e de como o nome do livro e da porção vem da primeira palavra.
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]] — Torá: Gênesis 2.1-3, o Yom hashishi recitado no Kidush da noite de Shabat.
 
 ## Sequência do ciclo
 

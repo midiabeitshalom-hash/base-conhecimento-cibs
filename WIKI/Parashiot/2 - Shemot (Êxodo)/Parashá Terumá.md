@@ -37,7 +37,7 @@ date_captured: 2026-10-05
 **Conceitos e pessoas da parashá:** [[Menorá]]
 
 **Estudos da base que citam versículos destas leituras:**
-- Nenhum estudo ainda.
+- [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]] — Torá: Êxodo 25.10-22, a arca de acácia revestida de ouro, origem do Aron HaKodesh da sinagoga.
 
 ## Sequência do ciclo
 

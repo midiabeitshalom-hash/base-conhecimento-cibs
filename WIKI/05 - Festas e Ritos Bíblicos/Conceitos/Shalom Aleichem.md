@@ -32,6 +32,9 @@ No curso Judaísmo Messiânico na Prática, Rav Yosef ensina que, assim que o so
 
 Quando a campainha toca e chega alguém importante, a primeira coisa é abrir a porta e dizer "seja bem-vindo, a paz esteja com você". O *Shalom Aleichem* é a família abrindo a porta e cumprimentando, cantando, os mensageiros que D'us manda para passar o Shabat com ela.
 
+## Ao voltar da sinagoga
+No quadro Vida Judaica da Beit Shalom, o Shalom Aleichem é cantado ao voltar para casa, depois do Cabalat Shabat e do Arvit na sinagoga; em seguida o marido recita o Eshet Chayil (Provérbios 31) para a esposa e começa o Kidush ([[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]).
+
 ## Relacionados
 
 [[Shabat]] · [[Kidush]] · [[Birkat Kohanim]] · [[Havdalá]] · [[Seudá Shelishit]] · [[Shechinah]] · [[Talmud Bavli]] · [[Avraham Avinu]]
@@ -40,3 +43,4 @@ Quando a campainha toca e chega alguém importante, a primeira coisa é abrir a 
 
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]

@@ -321,6 +321,9 @@ Com as duas aulas, o aluno tem a síntese do Sidur: o *Shacharit*, o *Minchá* e
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin e as quatro parashiot]] — os *tefilin*, que não se colocam no Shabat nem no Iom Tov.
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: resumo das festas]] — os *Yamim Tovim* que usam as mesmas páginas do Sidur.
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]] — a leitura no hebraico das bênçãos da mesa: *Kidush*, *Hamotzi* e a bênção dos filhos.
+- [[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]] — o acendimento na prática, com as variações shel Yom Tov e shel Shabat veshel Yom Tov.
+- [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]] — a Havdalá feita na prática, com as páginas do Sidur Completo.
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]] — o Cabalat Shabat em casa: os seis salmos e o Lechá Dodi, e depois o Kidush e as bênçãos da mesa.
 
 **Mini-glossário:**
 - *Ner shel Shabat* (נֵר שֶׁל שַׁבָּת): a vela do Shabat.

@@ -32,6 +32,12 @@ A Beit Shalom parte do objeto para explicar o método de leitura: como a Torá �
 
 O Sefer Torá não é um livro que se folheia, é um caminho que se desenrola. Cada semana o povo inteiro anda um trecho, e no fim do ano volta ao começo para andar de novo.
 
+## Guardado no Aron HaKodesh
+No quadro Vida Judaica da Beit Shalom, o Sefer Torá fica guardado no Aron HaKodesh, o armário ou nicho atrás do parochet, na parede voltada para Jerusalém; quando a arca é aberta para retirar a Torá, a congregação fica de pé ([[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]]).
+
+## A retirada e a aliyá
+No quadro Vida Judaica da Beit Shalom, quando o Sefer Torá sai do Aron HaKodesh todos se levantam, e quem quiser toca o rolo com a ponta do talit e leva o talit aos lábios; depois, um homem é chamado à aliyá, sobe à bimá e diz uma bênção antes e outra depois da leitura do trecho ([[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]).
+
 ## Relacionados
 
 [[Torá]] · [[Parashá]] · [[Haftará]] · [[Simchat Torá]] · [[Tefilin]] · [[Mezuzá]] · [[Moshe Rabenu]]
@@ -43,3 +49,5 @@ O Sefer Torá não é um livro que se folheia, é um caminho que se desenrola. C
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
 - [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]]
 - [[kb-bencaos-hebraico-aula-2-os-sinais-massoreticos|Bênçãos e tradições, Hebraico, aula 2: os sinais massoréticos, as vogais que dão voz às letras]]
+- [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]]
+- [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]

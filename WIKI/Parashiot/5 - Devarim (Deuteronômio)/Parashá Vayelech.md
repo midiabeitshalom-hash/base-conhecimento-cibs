@@ -37,7 +37,7 @@ date_captured: 2026-10-05
 **Conceitos e pessoas da parashá:** [[Yehoshua bin Nun]]
 
 **Estudos da base que citam versículos destas leituras:**
-- Nenhum estudo ainda.
+- [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]] — Torá: Deuteronômio 31.9-12, Moshe escreve a Torá e manda lê-la diante de todo o povo, base da leitura pública do Sefer Torá.
 
 ## Sequência do ciclo
 

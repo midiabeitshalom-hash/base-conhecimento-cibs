@@ -39,6 +39,9 @@ Sobre o vinho, a posição é equilibrada. Beber vinho não é pecado, ao contr�
 
 Quando chega um convidado muito querido, a família se levanta, ergue as taças e faz um brinde de boas-vindas dizendo por que aquele momento é especial. O *Kidush* é isso: a família ergue a taça e declara, com as palavras de Gênesis 2, que começou o dia que D'us santificou.
 
+## O Kidush passo a passo
+No quadro Vida Judaica da Beit Shalom, o Kidush da noite de Shabat segue esta ordem: enche-se a taça de vinho ou suco de uva; recita-se o Yom hashishi (Gênesis 2.1-3); o oficiante diz Savri maranan e todos respondem Lechaim; bênção do vinho; bênção da santificação do dia, que lembra a Criação e a saída do Egito; o oficiante bebe e distribui ([[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]).
+
 ## Relacionados
 
 [[Shabat]] · [[Zachor e Shamor]] · [[Shalom Aleichem]] · [[Havdalá]] · [[Birkat Kohanim]] · [[Netilat Yadayim]] · [[Seudá Shelishit]] · [[Sêder de Pessach]] · [[Talmud Bavli]] · [[Kedushá]]
@@ -54,3 +57,7 @@ Quando chega um convidado muito querido, a família se levanta, ergue as taças 
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
+- [[kb-tutoriais-a-mesa-posta-de-shabat|Tutoriais Vida Judaica: a mesa posta de Shabat, montada como para receber um rei]]
+- [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]]
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]

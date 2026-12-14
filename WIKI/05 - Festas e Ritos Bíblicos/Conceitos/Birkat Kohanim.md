@@ -42,6 +42,9 @@ No curso, Rav Yosef mostra que, depois das bênçãos da Torá (Sidur Completo, 
 ## Lida no hebraico, sobre os filhos
 No módulo Hebraico do curso, a *Birkat Kohanim* é o texto de leitura mais longo: *Yevarechecha Adonai veyishmerecha…*, precedida da linha do menino (*Yesimcha Elohim ke-Efraim ve-chi-Menashe*) ou da menina (*Yesimech Elohim ke-Sarah, Rivkah, Rachel ve-Leah*). É a bênção dita sobre os filhos no acolhimento de todo Shabat, posta ali também para o aluno ouvir o som gutural do hebraico ([[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]).
 
+## A bênção dos filhos, passo a passo
+No quadro Vida Judaica da Beit Shalom, pais e avós põem as mãos sobre a cabeça dos filhos e netos: para os meninos, "Que D'us te faça como Efraim e como Menashe"; para as meninas, "como Sara, Rebeca, Raquel e Lea"; e o restante, igual para os dois, é a bênção sacerdotal ([[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]).
+
 ## Relacionados
 
 [[Aharon HaKohen]] · [[Kohen Gadol]] · [[Efraim]] · [[Menashe]] · [[Kidush]] · [[Shalom Aleichem]] · [[Shabat]] · [[Talmud Bavli]]
@@ -52,3 +55,4 @@ No módulo Hebraico do curso, a *Birkat Kohanim* é o texto de leitura mais long
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]

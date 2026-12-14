@@ -45,6 +45,12 @@ No curso, Rav Yosef descreve a netilat yadayim da noite de Shabat: depois da bê
 ## A lavagem das mãos ao despertar
 No curso, Rav Yosef ensina que, logo depois do Shiviti e do Modé Ani, ainda no quarto, faz-se a netilat yadayim com a bênção al netilat yadayim (Sidur Completo, p. 16); o costume é deixar uma bacia com água perto do quarto. Só depois vêm o toalete e o Asher Yatzar ([[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]).
 
+## Antes do HaMotzi
+No quadro Vida Judaica da Beit Shalom, na noite de sexta-feira a netilat yadayim vem depois da bênção dos filhos: todos lavam as mãos segundo o ritual, e o chefe da família descobre as chalot, levanta-as e diz o HaMotzi ([[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]).
+
+## O gesto passo a passo
+No quadro Vida Judaica da Beit Shalom, a netilat yadayim é ensinada assim: o copo cheio, de duas alças; tiram-se os anéis; a mão esquerda segura o copo e derrama sobre a direita, depois a direita derrama sobre a esquerda, três vezes em cada mão, alternando; levantam-se as mãos, diz-se a bênção al netilat iadáyim e só então se secam as mãos ([[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]]).
+
 ## Relacionados
 
 [[Kashrut]] · [[Halachá]] · [[Tum'ah]] · [[Taharah]] · [[Fariseus]] · [[Mitzvot]] · [[Corbanot]] · [[Shimon Kefa]] · Atos 10
@@ -59,3 +65,6 @@ No curso, Rav Yosef ensina que, logo depois do Shiviti e do Modé Ani, ainda no 
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]
+- [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]]
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]

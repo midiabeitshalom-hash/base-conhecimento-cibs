@@ -37,7 +37,7 @@ date_captured: 2026-10-05
 **Conceitos e pessoas da parashá:** [[Kohen Gadol]]
 
 **Estudos da base que citam versículos destas leituras:**
-- Nenhum estudo ainda.
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]] — Torá: Números 6.24-26, a bênção sacerdotal que completa a bênção dos filhos na mesa de Shabat.
 
 ## Sequência do ciclo
 

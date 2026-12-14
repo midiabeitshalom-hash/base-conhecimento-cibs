@@ -254,6 +254,9 @@ A mesa do jantar de Pessach segue o mesmo molde, com um elemento a mais no centr
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — o Shabat como janela e ponte com o mundo espiritual.
 - [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: alimentação espiritual]] — a mesa e a comida como lugar de conexão.
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — as páginas do Sidur para o recebimento do Shabat e para a mesa no lar (p. 244-277).
+- [[kb-tutoriais-a-mesa-posta-de-shabat|Tutoriais Vida Judaica: a mesa posta de Shabat, montada como para receber um rei]] — a mesa posta passo a passo, como hidur mitzvá: pratos, taças, talheres de fora para dentro e guardanapo.
+- [[kb-tutoriais-como-fazer-a-chala|Tutoriais Vida Judaica: como fazer a chalá de Shabat, o pão trançado da mesa]] — o preparo da chalá, parte da preparação da casa na sexta-feira.
+- [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]] — o recebimento do Shabat na prática, das luzes ao pão.
 
 **Mini-glossário:**
 - *Cabalat Shabat* (קַבָּלַת שַׁבָּת): o recebimento do Shabat.

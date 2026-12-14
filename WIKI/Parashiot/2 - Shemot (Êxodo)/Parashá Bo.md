@@ -45,6 +45,8 @@ date_captured: 2026-10-05
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]] — Êxodo 12.14 e 12.26-27 (a festa por memória e "que culto é este?") são a base do jantar e do Maguid.
 - [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]] — Êxodo 13.8 ("contarás a teu filho") é o que o Sêder em família põe em prática, das perguntas das crianças ao canto final.
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]] — Êxodo 13.1-16 (*Kadesh li* e *Vehayá ki yeviachá*) são as duas primeiras das quatro passagens escritas dentro dos tefilin.
+- [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]] — Torá: Êxodo 13.9 e 13.16, o sinal na mão e os frontais entre os olhos, dois dos quatro trechos do tefilin.
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]] — Torá: Êxodo 12 e 13.8, a noite da saída e o "contarás a teu filho", roteiro do Sêder.
 
 ## Sequência do ciclo
 

@@ -49,6 +49,9 @@ No curso Ano Bíblico, o Sêder é conduzido com a Hagadá da Beit Shalom, com a
 ## O Sêder na mesa da família
 No curso Ano Bíblico, o Sêder é mostrado numa família: as três *matzot* empilhadas com a *keará* em cima, cada um faz o próprio Kidush (as crianças com suco), as mãos são lavadas três vezes começando pela direita, a criança pergunta "*Abba*, posso fazer uma pergunta?" e canta o *Má Nishtaná*, o pai entrega o *Afikoman* no *Tzafun*, e a noite termina com "o ano que vem em Jerusalém" ([[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]]).
 
+## As bênçãos de cada passo
+No quadro Vida Judaica da Beit Shalom, o Sêder é ensinado como roteiro de quinze passos com a bênção de cada um: borê peri hagafen no Kadesh, borê peri haadamá no Karpas, al netilat yadáyim no Rachtzá (e nenhuma no Urchatz), hamotzi lechem min haárets e al achilat matzá no Motzi e Matzá, al achilat maror no Maror ([[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Corban Pessach]] · Êxodo 12 · [[Chag HaMatzot]] · [[Berit Hadashah]] · [[Jeremias 31.31]] · Êxodo 24 · Mateus 26 · [[Hora Nona]] · [[Dia da Preparação]] · [[Moedim]] · [[Reino Messiânico]] · [[Sod]] · [[Peshat]]
@@ -62,3 +65,4 @@ No curso Ano Bíblico, o Sêder é mostrado numa família: as três *matzot* emp
 - [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]]
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
 - [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]]
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]

@@ -211,6 +211,7 @@ A narração responde e passa pelas três palavras que não podem faltar: ***Pes
 - [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]] — o *Má Nishtaná*, os quatro filhos e o *Afikoman*.
 - [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]] — a *matzá* como corpo de Yeshua.
 - [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá, as primícias e o livro de Rute]] — a festa seguinte do ciclo, cinquenta dias depois: Shavuot, a entrega da Torá e as primícias.
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]] — o mesmo Sêder como roteiro prático: a tabela dos quinze passos e as bênçãos de cada um em hebraico.
 
 **Mini-glossário:**
 - *Abba* (אַבָּא): pai, papai.

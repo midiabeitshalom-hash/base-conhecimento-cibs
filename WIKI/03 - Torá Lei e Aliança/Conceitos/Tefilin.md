@@ -42,6 +42,9 @@ O *tefilin* de cabeça na testa está errado: vai no alto da cabeça. A caixinha
 
 O *tefilin* põe o *Shemá* onde o homem age e onde ele pensa: no braço, ao lado do coração, e na cabeça. A mão, o coração e a mente ficam amarrados à palavra.
 
+## A ordem da colocação
+No quadro Vida Judaica da Beit Shalom, o tefilin é posto nesta ordem: o do braço no bíceps, inclinado para o coração, com o nó em yud voltado para o peito; a bênção lehaniach tefilin antes de apertar; três voltas no alto do braço e sete no antebraço (três e quatro); o da cabeça na linha do cabelo, com o dalet e o nó na base do crânio; e só então a mão, com três voltas no dedo médio recitando Oseias 2.19-20 e o shin na palma. Neste costume, a segunda bênção só se diz se houve conversa ou distração depois da primeira ([[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]]).
+
 ## Relacionados
 
 [[Shemá Israel]] · [[Talit]] · [[Mezuzá]] · [[Sefer Torá]] · [[Parashá]] · [[Mitzvot]] · [[Deuteronômio 6.4]]
@@ -52,3 +55,4 @@ O *tefilin* põe o *Shemá* onde o homem age e onde ele pensa: no braço, ao lad
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
+- [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]]

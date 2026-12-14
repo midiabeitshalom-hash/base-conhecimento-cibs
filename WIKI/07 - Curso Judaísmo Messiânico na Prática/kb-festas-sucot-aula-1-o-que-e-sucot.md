@@ -392,6 +392,9 @@ Assim se fecha o período de festas que começou em Rosh Hashaná, passou pelo Y
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim]] — Sucot no cumprimento profético.
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]] — o método de leitura das 54 porções semanais, cujo ciclo termina e recomeça em Simchat Torá.
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]] — o talit e os tzitzit: o manto de oração sob o qual as crianças sobem à Torá em Simchat Torá, e o propósito das franjas.
+- [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]] — a bênção al netilat lulav e o agito nas seis direções, passo a passo.
+- [[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá, paredes de qualquer material e cobertura de ramos naturais]] — a sucá na prática: paredes de qualquer material, cobertura de ramos naturais, ao ar livre, e a isenção na chuva.
+- [[kb-tutoriais-como-montar-o-lulav|Tutoriais Vida Judaica: como montar o lulav, o conjunto das quatro espécies para o agito de Sucot]] — como montar o lulav com as quatro espécies: a presilha da folha, os três anéis e o porta-lulav trançado.
 
 **Mini-glossário:**
 - *Chag Sucot sameach* (חַג סֻכּוֹת שָׂמֵחַ): feliz festa das cabanas.

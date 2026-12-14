@@ -35,9 +35,15 @@ Construir e enfeitar a sucá une a família num propósito comum: os filhos leva
 
 Durante sete dias, trocamos a casa firme pela cabana para lembrar que a nossa segurança nunca esteve nas paredes. Quem olha as estrelas pelo teto entende de onde vem a proteção.
 
+## O que torna a sucá kasher
+No quadro Vida Judaica da Beit Shalom, as paredes da sucá podem ser de qualquer material (madeira, MDF, tecido); o rigor está na cobertura, que precisa ser de ramos naturais (palmas, bambu, esteira de palha), com mais sombra do que sol, nunca telha, telhado ou plástico; e a sucá tem de ficar ao ar livre, não embaixo de edificação. No mínimo fazem-se ali as refeições; na chuva fica-se isento ([[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá, paredes de qualquer material e cobertura de ramos naturais]]).
+
 ## Relacionados
 
 [[Sucot]] · [[Ushpizin]] · [[Chol HaMoed]] · [[Hoshaná Rabá]] · [[Shemini Atzeret]] · [[Moshe Rabenu]] · [[Levítico 23]]
 
 ## Aparece em
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
+- [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]]
+- [[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá, paredes de qualquer material e cobertura de ramos naturais]]
+- [[kb-tutoriais-como-montar-o-lulav|Tutoriais Vida Judaica: como montar o lulav, o conjunto das quatro espécies para o agito de Sucot]]

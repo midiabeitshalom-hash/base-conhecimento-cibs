@@ -239,6 +239,8 @@ Essa é a forma judaica de ler e estudar a sagrada Torá, com o texto dos Profet
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]] — o calendário onde se acompanha a porção de cada semana.
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — o serviço da Torá na manhã de Shabat: aliyot, Haftará e o shiur sobre a parashá da semana.
 - [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]] — o módulo Hebraico do curso ensina as 22 letras com que se lê a porção semanal no original.
+- [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]] — o Aron HaKodesh, a arca de onde o rolo é retirado para a leitura semanal.
+- [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]] — o Sefer Torá escrito à mão por um sofer, a retirada da arca, a aliyá e a bimá.
 
 **Mini-glossário:**
 - *Parashá* (פָּרָשָׁה), plural *parashiot*: porção semanal da Torá.

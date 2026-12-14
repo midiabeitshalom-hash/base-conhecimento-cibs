@@ -50,6 +50,9 @@ O feriado de 7 de setembro e o fim de semana são coisas diferentes: um cai numa
 ## O Iom Tov no Sidur
 No curso, Rav Yosef ensina que tudo o que o Sidur Completo traz para o Shabat, a partir da p. 244, vale também para o Iom Tov, com pequenas diferenças (no Minchá de Iom Tov não se abre o Aron HaKodesh). Nas luzes há a bênção de Iom Tov e a de Shabat e Iom Tov juntos, e só no Iom Tov se acrescenta o Shehecheyanu. A Amidá é a de sete bênçãos, e no Shabat e no Iom Tov não se colocam os tefilin ([[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]).
 
+## A bênção das velas no Yom Tov
+No quadro Vida Judaica da Beit Shalom, ensina-se que na véspera da festa a bênção das velas termina com shel Yom Tov, e quando a festa cai na sexta-feira, com shel Shabat veshel Yom Tov ([[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]]).
+
 ## Relacionados
 
 [[Shabbaton]] · [[Shabat]] · [[Moedim]] · [[Levítico 23]] · [[Chag HaMatzot]] · [[Pessach]] · [[Shavuot]] · [[Yom Teruá]] · [[Yom Kippur]] · [[Sucot]] · [[Shemini Atzeret]] · [[Chol HaMoed]] · [[Shalosh Regalim]] · [[Dia da Preparação]] · [[Sinal de Jonas]] · [[Cômputo Inclusivo]]
@@ -61,3 +64,4 @@ No curso, Rav Yosef ensina que tudo o que o Sidur Completo traz para o Shabat, a
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
+- [[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]]

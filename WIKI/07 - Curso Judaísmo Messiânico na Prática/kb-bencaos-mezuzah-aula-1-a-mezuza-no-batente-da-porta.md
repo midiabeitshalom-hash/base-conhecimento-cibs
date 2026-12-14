@@ -213,6 +213,7 @@ O que muda de uma *mezuzá* para outra é **o desenho da letra**, o estilo da gr
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]] — outro sinal visível que lembra os mandamentos.
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]] — o primeiro módulo do curso Bênçãos e Tradições.
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — o sangue do cordeiro posto nas *mezuzot*, os umbrais da porta.
+- [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]] — o Sefer Torá, o outro pergaminho escrito à mão por um sofer, e a sua leitura na sinagoga.
 
 **Mini-glossário:**
 - *Mezuzá* (מְזוּזָה), plural *mezuzot*: batente da porta; o pergaminho afixado nele.

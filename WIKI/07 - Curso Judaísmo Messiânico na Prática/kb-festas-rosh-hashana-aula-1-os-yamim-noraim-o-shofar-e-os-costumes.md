@@ -366,6 +366,7 @@ Rosh Hashaná e Yom Teruá são a mesma celebração. Com o shofar, a mesa, o pe
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas]] — Yom Teruá e as festas de outono por cumprir.
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim]] — o shofar e a última trombeta na leitura profética.
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados]] — Aviv e Tishrei no calendário.
+- [[kb-tutoriais-como-fazer-a-chala-de-rosh-hashana|Tutoriais Vida Judaica: como fazer a chalá redonda de Rosh Hashaná, com mel e maçã]] — a chalá redonda com mel e maçã, feita passo a passo.
 
 **Mini-glossário:**
 - *Rosh Hashaná* (רֹאשׁ הַשָּׁנָה): a cabeça do ano.

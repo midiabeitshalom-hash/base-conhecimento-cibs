@@ -337,6 +337,7 @@ Seguem leituras de cunho messiânico e o canto ***Lashaná habaá bi-Yerushalayi
 - [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]] — a *matzá* como corpo de Yeshua, base do *Afikoman*.
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]] — *Bikurim* e o Messias ressuscitado no dia das primícias.
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]] — o acendimento das velas e o Kidush, que o Sêder retoma.
+- [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]] — o roteiro prático dos quinze passos, com as bênçãos que aparecem à mesa.
 
 **Mini-glossário:**
 - *Revi'it* (רְבִיעִית): um quarto de *log*, cerca de 105 ml.
