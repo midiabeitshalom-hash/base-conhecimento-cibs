@@ -55,3 +55,5 @@ Um é um. Quem ouviu Yeshua recitar o *Shemá* para o escriba ouviu o que Moisé
 - [[kb-a-queda-de-hasatan-e-o-trono-vazio-do-eden|A queda de Rassatã e o trono vazio do Éden: o trono que estava reservado para Yeshua]]
 - [[kb-quem-ve-a-mim-ve-o-pai-as-midot-reveladas-em-yeshua|Quem vê a mim vê o Pai: as 13 Midot do Eterno reveladas em Yeshua]]
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]

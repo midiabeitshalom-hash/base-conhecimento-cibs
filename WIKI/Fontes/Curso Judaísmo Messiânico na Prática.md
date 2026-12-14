@@ -118,6 +118,14 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 - [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]]
 - [[kb-tutoriais-como-fazer-a-chala-de-rosh-hashana|Tutoriais Vida Judaica: como fazer a chalá redonda de Rosh Hashaná, com mel e maçã]]
 
+**Orações Judaicas** (rezas completas conduzidas pela congregação, com legenda em hebraico e português)
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]
+- [[kb-oracoes-arvit-a-reza-da-noite|Orações Judaicas: o Arvit, a reza da noite, do Salmo 134 ao Shemá na cama]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]
+
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]
 

@@ -38,6 +38,9 @@ No quadro Vida Judaica da Beit Shalom, o Sefer Torá fica guardado no Aron HaKod
 ## A retirada e a aliyá
 No quadro Vida Judaica da Beit Shalom, quando o Sefer Torá sai do Aron HaKodesh todos se levantam, e quem quiser toca o rolo com a ponta do talit e leva o talit aos lábios; depois, um homem é chamado à aliyá, sobe à bimá e diz uma bênção antes e outra depois da leitura do trecho ([[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]).
 
+## O serviço da Torá em Rosh Chodesh
+Na Beit Shalom, o Sefer Torá sai da arca com *Vayehi binsoa* e *Ki miTzion*, vai à bimá com *Lecha Adonai hagedulá* e *Romemu*, é erguido com *Vezot haTorá* e volta com *Etz chayim hi* e *Hashivenu* ([[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]).
+
 ## Relacionados
 
 [[Torá]] · [[Parashá]] · [[Haftará]] · [[Simchat Torá]] · [[Tefilin]] · [[Mezuzá]] · [[Moshe Rabenu]]
@@ -51,3 +54,5 @@ No quadro Vida Judaica da Beit Shalom, quando o Sefer Torá sai do Aron HaKodesh
 - [[kb-bencaos-hebraico-aula-2-os-sinais-massoreticos|Bênçãos e tradições, Hebraico, aula 2: os sinais massoréticos, as vogais que dão voz às letras]]
 - [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]]
 - [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]

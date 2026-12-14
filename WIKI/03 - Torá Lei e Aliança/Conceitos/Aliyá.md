@@ -33,6 +33,9 @@ Ser chamado à Torá é uma honra, mas também uma forma de envolver a congrega�
 
 Ninguém "desce" para ler a Torá: sobe-se. A palavra já ensina a atitude, a de quem se levanta do lugar comum para chegar perto da Palavra.
 
+## As bênçãos da aliyá, rezadas
+Na leitura de Rosh Chodesh: chamada *Ya'amod (nome) ben (nome do pai)*, resposta *Ve'atem hadevekim* (Deuteronômio 4.4), *Barchu et Adonai hamevorach* / *Baruch Adonai hamevorach le'olam va'ed*, a bênção *asher bachar banu* antes e *asher natan lanu Torat emet* depois; quatro aliyot em Números 28.1-15 ([[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]).
+
 ## Relacionados
 
 [[Bimá]] · [[Sefer Torá]] · [[Aron HaKodesh]] · [[Parashá]] · [[Brachá]] · [[Torá]] · [[Beit Knesset]]
@@ -40,3 +43,4 @@ Ninguém "desce" para ler a Torá: sobe-se. A palavra já ensina a atitude, a de
 ## Aparece em
 
 - [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]

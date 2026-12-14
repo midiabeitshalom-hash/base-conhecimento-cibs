@@ -48,3 +48,4 @@ Uma planta sozinha não cumpre a *mitzvá*. Faltando o hadás ou a aravá, o fei
 - [[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá]]
 - [[kb-tutoriais-como-montar-o-lulav|Tutoriais Vida Judaica: como montar o lulav]]
 - [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav]]
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]

@@ -56,3 +56,4 @@ As voltas entre os nós do tzitzit, 7, 8, 11 e 13, somam 39, o valor de *Hashem 
 - [[kb-a-queda-de-hasatan-e-o-trono-vazio-do-eden|A queda de Rassatã e o trono vazio do Éden: o trono que estava reservado para Yeshua]]
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]

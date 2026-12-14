@@ -332,6 +332,8 @@ Leia devagarzinho: há muitas letras guturais, e o texto foi posto aqui justamen
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — a mesa do Shabat no Sidur: *Kidush*, bênção dos filhos e *Hamotzi*.
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]] — a bênção ao vestir o talit, com a mesma fórmula inicial.
 - [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]] — a bênção al netilat lulav e o Shehecheyanu, lidos em hebraico na sucá.
+- [[kb-oracoes-arvit-a-reza-da-noite|Orações Judaicas: o Arvit, a reza da noite, do Salmo 134 ao Shemá na cama]] — as bênçãos do Arvit lidas em hebraico, frase por frase, com tradução.
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]] — as bênçãos da manhã lidas em hebraico, frase por frase, com tradução.
 
 **Mini-glossário:**
 - *Baruch* (בָּרוּךְ): bendito.

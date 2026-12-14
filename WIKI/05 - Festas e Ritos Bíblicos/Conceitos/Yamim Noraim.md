@@ -47,3 +47,4 @@ A virada de ano costuma ser festa e barulho. Nos Yamim Noraim, o ano começa com
 - [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
 - [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]

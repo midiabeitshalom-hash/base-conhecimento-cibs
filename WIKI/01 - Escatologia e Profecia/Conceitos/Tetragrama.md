@@ -52,3 +52,4 @@ Na alfabetização em hebraico, o aluno aprende que o Nome aparece impresso com 
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
 - [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]]
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]

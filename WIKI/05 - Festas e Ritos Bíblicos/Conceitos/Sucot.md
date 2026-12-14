@@ -70,3 +70,4 @@ No quadro Vida Judaica da Beit Shalom, o agito é feito dentro da sucá: lulav n
 - [[kb-tutoriais-como-montar-a-suca|Tutoriais Vida Judaica: como montar a sucá, paredes de qualquer material e cobertura de ramos naturais]]
 - [[kb-tutoriais-como-montar-o-lulav|Tutoriais Vida Judaica: como montar o lulav, o conjunto das quatro espécies para o agito de Sucot]]
 - [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]

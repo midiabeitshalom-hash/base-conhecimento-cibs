@@ -96,3 +96,5 @@ Moisés é o primeiro mediador e o molde do último. Quem quer reconhecer o Mess
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
 - [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]]
 - [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]

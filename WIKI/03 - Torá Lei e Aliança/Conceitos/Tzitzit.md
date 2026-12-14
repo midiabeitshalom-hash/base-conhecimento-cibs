@@ -41,6 +41,9 @@ A "orla" das vestes de Yeshua não é uma barra de roupa: é o *tzitzit*. E quem
 
 O *tzitzit* é o barbante amarrado no dedo para não esquecer, só que amarrado na roupa, com o Nome de D'us contado nos nós.
 
+## O tzitzit no Shemá diário
+A terceira porção do Shemá (Números 15.37-41) é a ordem do tzitzit: franjas nos cantos das vestes, com um fio de azul celeste, "para que a vejais e vos lembreis de todos os mandamentos do Eterno". Quem reza envolto no talit tem diante dos olhos aquilo de que a porção fala ([[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]).
+
 ## Relacionados
 
 [[Talit]] · [[Mitzvot]] · [[Guematria]] · [[Tetragrama]] · [[Adonai Echad]] · [[Shemá Israel]] · [[Yetzer HaRá]]
@@ -49,3 +52,6 @@ O *tzitzit* é o barbante amarrado no dedo para não esquecer, só que amarrado 
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-tutoriais-como-colocar-o-talit-gadol|Tutoriais Vida Judaica: como colocar o talit gadol, do Salmo 104 ao envolvimento]]
+- [[kb-oracoes-arvit-a-reza-da-noite|Orações Judaicas: o Arvit, a reza da noite, do Salmo 134 ao Shemá na cama]]
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]

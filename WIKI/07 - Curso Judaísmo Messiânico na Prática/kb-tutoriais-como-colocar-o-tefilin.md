@@ -191,6 +191,7 @@ Repare nas letras que o próprio *tefilin* desenha: o ***yud*** no nó do braço
 - [[kb-tutoriais-como-fazer-a-chala|Tutoriais Vida Judaica: como fazer a chalá]] — o tutorial seguinte da seção.
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]] — a teoria: as quatro parashiot, os *batim*, o *shin* de cada comunidade e as bênçãos.
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur]] — o Shacharit, quando o tefilin é colocado.
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]] — os tefilin colocados dentro da reza da manhã, com a bênção e Oseias 2.19-20.
 
 **Mini-glossário:**
 - *Tefilin* (תְּפִלִּין): filactérios.

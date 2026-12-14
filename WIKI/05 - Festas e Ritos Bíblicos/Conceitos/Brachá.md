@@ -50,3 +50,4 @@ A bênção é como a assinatura do dono numa obra. Antes de usar o que é dele,
 - [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]]
 - [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]]
 - [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]

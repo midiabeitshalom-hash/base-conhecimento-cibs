@@ -56,3 +56,5 @@ Rav Yosef lembra que *Sefarad* é o nome hebraico "inclusive na escritura" da Hi
 - [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]]
 - [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]]
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]

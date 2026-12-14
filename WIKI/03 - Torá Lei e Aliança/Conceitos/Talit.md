@@ -45,6 +45,9 @@ Pense no pai que, na sinagoga, abre o talit e põe os filhos debaixo dele para a
 ## O passo a passo do talit gadol
 No quadro Vida Judaica da Beit Shalom, o talit gadol é posto assim: sobre o ombro, conferindo se os fios estão separados; diz-se o Salmo 104.1-2; estende-se o manto e diz-se a bênção lehit'atef betsitsit; beijam-se as duas pontas; cobre-se a cabeça e as costas, envolvendo-se, enquanto se diz o Salmo 36.7-10; por fim ajusta-se o talit com dois tzitzit à frente e dois atrás ([[kb-tutoriais-como-colocar-o-talit-gadol|Tutoriais Vida Judaica: como colocar o talit gadol, do Salmo 104 ao envolvimento]]).
 
+## O talit dentro da reza da manhã
+No Shacharit, primeiro se diz a bênção do talit katan (al mitzvat tzitzit); depois, o Salmo 104.1-2, a bênção lehitatef batzitzit, o manto puxado sobre a cabeça e o Salmo 36.8-11. No Shemá, o talit volta a cobrir a cabeça ([[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]).
+
 ## Relacionados
 
 [[Tzitzit]] · [[Tefilin]] · [[Mitzvot]] · [[Kavanah]] · [[Adonai Echad]] · [[Yeshua]] · [[Mashiach]] · [[Profeta Elias]] · [[Profeta Eliseu]]
@@ -58,3 +61,7 @@ No quadro Vida Judaica da Beit Shalom, o talit gadol é posto assim: sobre o omb
 - [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]]
 - [[kb-tutoriais-como-fazer-o-agito-do-lulav|Tutoriais Vida Judaica: como fazer a bênção e o agito do lulav nas seis direções]]
 - [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]]
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]

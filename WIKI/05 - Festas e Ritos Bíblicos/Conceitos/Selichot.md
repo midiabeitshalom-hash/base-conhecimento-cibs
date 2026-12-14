@@ -37,9 +37,13 @@ Os dois costumes estão corretos, e a comunidade pode adaptar o seu à realidade
 
 As Selichot são o aquecimento antes da prova: quem passa quarenta madrugadas pedindo perdão não chega ao tribunal de Rosh Hashaná de surpresa.
 
+## A ordem rezada na Beit Shalom
+A Beit Shalom reza as Selichot na ordem sefaradita: abertura (*Chamol al ma'asecha*), Ashrei e meio Kadish; súplicas de despertar (*Ben adam ma lecha nirdam*, o refrão *Lema'ancha*); duas proclamações dos treze atributos (*Vayaavor* e *El melech yoshev*); o *Shemá kolenu* com a arca aberta; o Vidui alfabético; o *Adon haselichot*; as súplicas em aramaico e o Salmo 6; o *Avinu Malkenu*; o Kadish *Titkabal* e o toque do shofar ([[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]).
+
 ## Relacionados
 
 [[Yamim Noraim]] · [[Vidui]] · [[Kol Nidrei]] · [[Teshuvá]] · [[Kavanah]] · [[Yom Teruá]] · [[Yom Kippur]] · [[Moshe Rabenu]] · [[Har Sinai]] · [[Asquenazitas]] · [[Sefarad]]
 
 ## Aparece em
 - [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]

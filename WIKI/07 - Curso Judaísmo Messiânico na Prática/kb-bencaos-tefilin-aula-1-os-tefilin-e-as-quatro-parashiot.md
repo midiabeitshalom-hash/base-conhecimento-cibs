@@ -269,6 +269,8 @@ Há muitas explicações sobre o *tefilin* e o porquê do seu uso, mas, em resum
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — o lugar dos tefilin na sequência das orações da manhã (Sidur, p. 21).
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — a exceção do Shabat e do Iom Tov, em que o homem não coloca os tefilin.
 - [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]] — o passo a passo da colocação: braço com a bênção antes de apertar, três e sete voltas, a cabeça na linha do cabelo e as três voltas no dedo com Oseias 2.19-20.
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]] — os tefilin colocados dentro da reza, com Baruch shem e Oseias 2.19-20 na tira do dedo.
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]] — o texto das porções do Shemá que vão dentro dos tefilin, recitado inteiro.
 
 **Mini-glossário:**
 - *Tefilin* (תְּפִלִּין), singular *tefilá*: filactérios.

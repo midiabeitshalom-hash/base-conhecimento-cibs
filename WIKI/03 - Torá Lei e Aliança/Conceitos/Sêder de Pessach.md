@@ -52,6 +52,9 @@ No curso Ano Bíblico, o Sêder é mostrado numa família: as três *matzot* emp
 ## As bênçãos de cada passo
 No quadro Vida Judaica da Beit Shalom, o Sêder é ensinado como roteiro de quinze passos com a bênção de cada um: borê peri hagafen no Kadesh, borê peri haadamá no Karpas, al netilat yadáyim no Rachtzá (e nenhuma no Urchatz), hamotzi lechem min haárets e al achilat matzá no Motzi e Matzá, al achilat maror no Maror ([[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]).
 
+## O Hallel do Sêder
+O Hallel cantado no Sêder, os Salmos 113 a 118, tem bênção, ordem e respostas próprias, estudadas salmo por salmo em [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]].
+
 ## Relacionados
 
 [[Pessach]] · [[Corban Pessach]] · Êxodo 12 · [[Chag HaMatzot]] · [[Berit Hadashah]] · [[Jeremias 31.31]] · Êxodo 24 · Mateus 26 · [[Hora Nona]] · [[Dia da Preparação]] · [[Moedim]] · [[Reino Messiânico]] · [[Sod]] · [[Peshat]]
@@ -66,3 +69,4 @@ No quadro Vida Judaica da Beit Shalom, o Sêder é ensinado como roteiro de quin
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
 - [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]]
 - [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]

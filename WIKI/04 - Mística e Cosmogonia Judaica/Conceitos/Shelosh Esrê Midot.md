@@ -30,8 +30,12 @@ Mike ensina que as *Midot* são "as faces que sustentam o mundo criado": se o Et
 ## Como explicar à congregação
 São os treze "jeitos" de D'us tratar quem erra. Quando alguém nos ofende, temos treze maneiras de responder como Ele responderia.
 
+## Proclamadas nas Selichot
+Nas Selichot sefaraditas, os treze atributos são ditos de pé, várias vezes, com duas introduções: *Vayaavor* (Êxodo 34.6) e *Vayered* (Êxodo 34.5), esta depois do *El melech yoshev al kisé rachamim*, que pede "lembra-Te hoje da aliança dos treze". A liturgia para em *venaké*, "e purifica", sem o *lo yenaké* do versículo ([[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]).
+
 ## Relacionados
 [[Chesed]] · [[Emet]] · [[Teshuvá]] · [[Nissayon]] · [[Moshe Rabenu]] · [[Yom Kippur]] · [[Sefirot]]
 
 ## Aparece em
 - [[kb-quem-ve-a-mim-ve-o-pai-as-midot-reveladas-em-yeshua|Quem vê a mim vê o Pai: as 13 Midot do Eterno reveladas em Yeshua]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]

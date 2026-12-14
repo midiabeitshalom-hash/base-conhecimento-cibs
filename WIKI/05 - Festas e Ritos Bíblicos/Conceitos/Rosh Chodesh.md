@@ -30,6 +30,12 @@ O calendário da Beit Shalom marca cada Rosh Chodesh. No exemplo do curso, 28 de
 
 O calendário de D'us vira a página no céu. Olhe a lua: quando ela some e volta como um fio, começou um mês novo. É o "primeiro do mês" de Hashem, e o mesmo em qualquer lugar do mundo.
 
+## O meio Hallel
+Na manhã de Rosh Chodesh diz-se o meio Hallel: os Salmos 113 a 118 sem 115.1-11 e 116.1-11, de pé, com a bênção *likro et haHallel* ([[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]).
+
+## A reza da manhã de Rosh Chodesh
+O Shacharit de Rosh Chodesh é o de todo dia com quatro acréscimos: o *Yaalé veYavó* na bênção *Retzé* da Amidá, que pede a lembrança do Messias filho de Davi; o meio Hallel; a leitura de Números 28.1-15 em quatro aliyot; e o Musaf. Não se diz o *Tachanun* ([[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]).
+
 ## Relacionados
 
 [[Calendário Bíblico]] · [[Moedim]] · [[Yom Teruá]] · [[Shabat]] · [[Adar Bet]]
@@ -38,3 +44,5 @@ O calendário de D'us vira a página no céu. Olhe a lua: quando ela some e volt
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]

@@ -157,6 +157,7 @@ Mesmo depois da perda da arca original, o *Aron HaKodesh* das sinagogas, normalm
 - [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá]] — o tutorial seguinte: o rolo que a arca guarda.
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura]] — o rolo tirado da arca e lido a cada semana.
 - [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá]] — a arca que só é sagrada pelo que tem dentro, as tábuas do Sinai.
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]] — a abertura da arca com *Vayehi binsoa* e o retorno com *Etz chayim hi*.
 
 **Mini-glossário:**
 - *Aron HaKodesh* (אֲרוֹן הַקֹּדֶשׁ): arca santa.

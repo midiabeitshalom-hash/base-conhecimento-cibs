@@ -38,9 +38,13 @@ O checklist do estudo pede que o crente viva na expectativa ativa dessa proclama
 
 A porta de casa tem uma fechadura que só abre por dentro. Yeshua disse a Jerusalém que não entraria de novo até ser recebido com as palavras de boas-vindas. Ele não arromba a porta; espera que a família o reconheça e diga "bendito o que vem".
 
+## No Hallel rezado
+No Hallel, o *Baruch haba beshem Adonai, berachnuchem mibeit Adonai* (Salmo 118.26) é cantado duas vezes, logo depois do *Ana Adonai hoshia na*, como nos outros versos de *Odcha* até o fim do salmo ([[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]).
+
 ## Relacionados
 
 Salmo 118.26 · Mateus 23.39 · Zacarias 12.10 · [[Ani Yosef]] · [[Zafenate-Paneia]] · [[Mashiach ben David]] · [[Mashiach ben Yosef]] · [[Et Tzarah l'Yaakov]] · [[Shaliah]] · [[Shalosh Regalim]] · Romanos 11.26
 
 ## Aparece em
 - [[kb-filho-de-jose-e-o-filho-de-david-jesus-e-yeshua|Mashiach ben Yosef e Mashiach ben David: José do Egito, Yeshua e o 'Jesus' romano]]
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]]

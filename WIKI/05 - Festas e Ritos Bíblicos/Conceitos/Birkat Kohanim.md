@@ -45,6 +45,9 @@ No módulo Hebraico do curso, a *Birkat Kohanim* é o texto de leitura mais long
 ## A bênção dos filhos, passo a passo
 No quadro Vida Judaica da Beit Shalom, pais e avós põem as mãos sobre a cabeça dos filhos e netos: para os meninos, "Que D'us te faça como Efraim e como Menashe"; para as meninas, "como Sara, Rebeca, Raquel e Lea"; e o restante, igual para os dois, é a bênção sacerdotal ([[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]).
 
+## A bênção sacerdotal antes de dormir
+Na Kriat Shemá al HaMitá, depois do Salmo 91 e do pedido de proteção, diz-se Números 6.24-26, "o Eterno te abençoe e te guarde…", seguido do Salmo 121.4, "eis que não cochila nem dorme o Guardião de Israel" ([[kb-oracoes-arvit-a-reza-da-noite|Orações Judaicas: o Arvit, a reza da noite, do Salmo 134 ao Shemá na cama]]).
+
 ## Relacionados
 
 [[Aharon HaKohen]] · [[Kohen Gadol]] · [[Efraim]] · [[Menashe]] · [[Kidush]] · [[Shalom Aleichem]] · [[Shabat]] · [[Talmud Bavli]]
@@ -56,3 +59,5 @@ No quadro Vida Judaica da Beit Shalom, pais e avós põem as mãos sobre a cabe�
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
 - [[kb-bencaos-hebraico-aula-3-lendo-em-hebraico|Bênçãos e tradições, Hebraico, aula 3: lendo em hebraico, as sílabas e as primeiras bênçãos]]
 - [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]
+- [[kb-oracoes-arvit-a-reza-da-noite|Orações Judaicas: o Arvit, a reza da noite, do Salmo 134 ao Shemá na cama]]
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]

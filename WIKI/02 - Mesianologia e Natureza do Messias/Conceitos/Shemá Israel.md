@@ -52,6 +52,15 @@ O pergaminho da mezuzá contém Deuteronômio 6.4-9 e 11.13-21, e cumpre 6.9, "e
 ## O Shemá nas orações diárias
 No curso, Rav Yosef ensina que o Shemá é obrigação ao acordar e ao deitar: está no Shacharit (Sidur Completo, p. 61-62) e no Arvit (p. 184), com a bênção anterior e a posterior, mas não no Minchá. Chegar até o Shemá de manhã cumpre a mitzvá mínima; o mais piedoso segue até a Amidá ([[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]).
 
+## Duas vezes na reza da manhã
+No Shacharit o Shemá aparece duas vezes: curto (Deuteronômio 6.4-9), logo depois de Ashrenu, para garantir a obrigação no começo do dia; e completo, com as três porções, entre Ahavá Rabá e Emet veyatziv, com o talit sobre a cabeça ([[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]).
+
+## O Shemá da noite
+No Arvit, o Shemá vem entre duas bênçãos antes (Hamaariv aravim, Ahavat olam) e duas depois (Emet veemuná, Hashkivenu). Antes de dormir ele é dito de novo, só a primeira porção, na Kriat Shemá al HaMitá, depois do perdão a todos e antes dos Salmos 90.17 e 91, da bênção sacerdotal e do Hamapil ([[kb-oracoes-arvit-a-reza-da-noite|Orações Judaicas: o Arvit, a reza da noite, do Salmo 134 ao Shemá na cama]]).
+
+## O Shemá recitado: postura e fecho
+Na recitação do curso, o Shemá é dito de pé, diante do Aron HaKodesh, com o talit puxado sobre a cabeça e a mão sobre os olhos no primeiro versículo. Depois vem, em voz baixa, Baruch shem kevod malchutô leolam vaed; seguem as três porções (Deuteronômio 6.5-9, Deuteronômio 11.13-21 e Números 15.37-41), e a recitação termina emendando Adonai Eloheichem emet, "o Eterno vosso D'us é verdadeiro", a palavra que abre a bênção seguinte ([[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]).
+
 ## Relacionados
 
 [[Adonai Echad]] · [[Monoteísmo Estrito]] · [[Tetragrama]] · [[Akadosh Baruch Hu]] · [[Trindade]] · [[Avodah Zarah]] · [[Homoousios]] · [[Mitzvot]] · [[Deuteronômio 6.4]] · Marcos 12.29
@@ -69,3 +78,8 @@ No curso, Rav Yosef ensina que o Shemá é obrigação ao acordar e ao deitar: e
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
 - [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]]
+- [[kb-oracoes-arvit-a-reza-da-noite|Orações Judaicas: o Arvit, a reza da noite, do Salmo 134 ao Shemá na cama]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]

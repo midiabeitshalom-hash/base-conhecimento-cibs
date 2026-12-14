@@ -35,6 +35,9 @@ Antes de se arrepender é preciso reconhecer o erro, consciente ou não. O vidui
 
 O médico só trata a doença que o paciente admite ter. O vidui é dizer em voz alta, diante de D'us e da comunidade, onde dói.
 
+## O Vidui alfabético nas Selichot
+Nas Selichot, o Vidui é aberto por "não somos tão arrogantes a ponto de dizer que somos justos" e segue o *alef-bet*: *Ashamnu, bagadnu, gazalnu, dibarnu dofi…*, no plural, de pé, inclinado, batendo no peito. Continua com *Sarnu mimitzvotecha* (Neemias 9.33) e fecha com Isaías 55.7 ([[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]).
+
 ## Relacionados
 
 [[Teshuvá]] · [[Yom Kippur]] · [[Selichot]] · [[Kol Nidrei]] · [[Neilá]] · [[Yamim Noraim]] · [[Kavanah]]
@@ -42,3 +45,4 @@ O médico só trata a doença que o paciente admite ter. O vidui é dizer em voz
 ## Aparece em
 - [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]
 - [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]

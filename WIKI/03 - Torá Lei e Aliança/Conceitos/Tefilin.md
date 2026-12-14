@@ -45,6 +45,9 @@ O *tefilin* põe o *Shemá* onde o homem age e onde ele pensa: no braço, ao lad
 ## A ordem da colocação
 No quadro Vida Judaica da Beit Shalom, o tefilin é posto nesta ordem: o do braço no bíceps, inclinado para o coração, com o nó em yud voltado para o peito; a bênção lehaniach tefilin antes de apertar; três voltas no alto do braço e sete no antebraço (três e quatro); o da cabeça na linha do cabelo, com o dalet e o nó na base do crânio; e só então a mão, com três voltas no dedo médio recitando Oseias 2.19-20 e o shin na palma. Neste costume, a segunda bênção só se diz se houve conversa ou distração depois da primeira ([[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]]).
 
+## Os tefilin dentro da reza da manhã
+No Shacharit, os tefilin vêm depois do talit: bênção lehaniach tefilin, o do braço, o da cabeça, Baruch shem kevod malchutô em voz baixa e a tira enrolada no dedo com Oseias 2.19-20, "E Eu te desposarei para Mim para sempre" ([[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]).
+
 ## Relacionados
 
 [[Shemá Israel]] · [[Talit]] · [[Mezuzá]] · [[Sefer Torá]] · [[Parashá]] · [[Mitzvot]] · [[Deuteronômio 6.4]]
@@ -56,3 +59,6 @@ No quadro Vida Judaica da Beit Shalom, o tefilin é posto nesta ordem: o do bra�
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
 - [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
 - [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]]
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]]

@@ -51,6 +51,9 @@ date_captured: 2026-10-05
 
 Davi foi ungido rei ainda menino, mas passou anos fugindo de Saul antes de sentar no trono. Ninguém diria que a unção falhou. Yeshua foi ungido, sofreu e foi rejeitado; o trono vem depois, no tempo que D'us marcou no calendário.
 
+## No Yaalé veYavó
+Na Amidá de Rosh Chodesh e das festas, o *Yaalé veYavó* pede a D'us a lembrança (*zichron*) do "Messias, filho de Davi, Teu servo", ao lado dos pais, de Jerusalém e de todo Israel ([[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]).
+
 ## Relacionados
 
 [[Mashiach ben Yosef]] · [[Mashiach]] · [[Yeshua]] · [[David HaMelech]] · [[Reino Messiânico]] · Ezequiel 37.24 · Isaías 11.1 · [[Daniel 7.13]] · Zacarias 14 · Mateus 23.39 · [[Baruch Haba B'Shem Adonai]] · [[Goel]] · [[Yovel]] · [[Shofar HaGadol]] · [[Yom Kippur]] · [[Sucot]] · [[Pedra Cortada sem Mãos]]
@@ -67,3 +70,4 @@ Davi foi ungido rei ainda menino, mas passou anos fugindo de Saul antes de senta
 - [[kb-o-que-e-trono-na-biblia-autoridade-delegada-e-o-governo-do-mashiach|O que é trono na Bíblia: a autoridade delegada, os 24 tronos e o governo do Mashiach]]
 - [[kb-denominacoes-judaicas-aula-2-essenios-e-zelotes|Denominações judaicas, aula 2: essênios e zelotes nos tempos de Yeshua]]
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]

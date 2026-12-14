@@ -241,6 +241,7 @@ Essa é a forma judaica de ler e estudar a sagrada Torá, com o texto dos Profet
 - [[kb-bencaos-hebraico-aula-1-o-alef-bet|Bênçãos e tradições, Hebraico, aula 1: o Alef-Bet, as 22 letras com seus sons, valores e imagens]] — o módulo Hebraico do curso ensina as 22 letras com que se lê a porção semanal no original.
 - [[kb-tutoriais-conhecendo-o-aron-hakodesh|Tutoriais Vida Judaica: conhecendo o Aron HaKodesh, a arca santa da sinagoga]] — o Aron HaKodesh, a arca de onde o rolo é retirado para a leitura semanal.
 - [[kb-tutoriais-conhecendo-o-sefer-tora|Tutoriais Vida Judaica: conhecendo o Sefer Torá, o rolo escrito à mão e a sua leitura na sinagoga]] — o Sefer Torá escrito à mão por um sofer, a retirada da arca, a aliyá e a bimá.
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]] — a leitura própria de Rosh Chodesh (Números 28.1-15, quatro aliyot), fora do ciclo semanal.
 
 **Mini-glossário:**
 - *Parashá* (פָּרָשָׁה), plural *parashiot*: porção semanal da Torá.

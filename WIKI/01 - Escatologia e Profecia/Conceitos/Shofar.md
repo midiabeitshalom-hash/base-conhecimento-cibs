@@ -52,6 +52,9 @@ No curso, Rav Yosef explica "a última trombeta" de 1 Coríntios 15.52 pelos toq
 ## Os quatro toques
 No curso Ano Bíblico, os toques ganham sentido: a tekiá é convocação; o shevarim, três choros, chama a recolher-se e recolher as impurezas; a teruá, nove notas, é brado de alerta; a tekiá guedolá é a última trombeta, o último chamado à Teshuvá ([[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]).
 
+## O shofar no fim das Selichot
+As Selichot da Beit Shalom terminam com o shofar em três séries: *tekiá, shevarim, teruá, tekiá*; *tekiá, shevarim, tekiá*; *tekiá, teruá, tekiá gedolá* ([[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]).
+
 ## Relacionados
 
 [[Shofar HaGadol]] · [[Yom Teruá]] · [[Yovel]] · Levítico 25.9 · [[Yom Kippur]] · [[Har Sinai]] · Gênesis 22 · Mateus 24.29 · 1 Coríntios 15.51 · [[1 Tessalonicenses 4.15]] · [[Arrebatamento]] · [[Primeira Ressurreição]] · [[Moedim]] · [[Teshuvá]]
@@ -63,3 +66,4 @@ No curso Ano Bíblico, os toques ganham sentido: a tekiá é convocação; o she
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
 - [[kb-festas-rosh-hashana-aula-1-os-yamim-noraim-o-shofar-e-os-costumes|Festas e celebrações, Rosh Hashaná, aula 1: os Yamim Noraim, o shofar, a Akedá e os costumes da mesa]]
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]]

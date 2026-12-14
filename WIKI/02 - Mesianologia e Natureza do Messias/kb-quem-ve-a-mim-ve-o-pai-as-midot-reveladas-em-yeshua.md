@@ -144,6 +144,7 @@ Mike pede que curtam e compartilhem o vídeo, convida para o curso *Judaísmo Me
 - [[kb-o-poder-criativo-da-mente-e-os-quatro-mundos|O poder criativo da mente e os quatro mundos: da ideia à realidade]] — outro estudo do Mike: a imagem de D'us no homem e o domínio das emoções.
 - [[kb-carne-ou-espirito|Carne ou espírito: o conflito entre a alma divina e a alma animal]] — a escolha diária entre reagir na carne e reagir com as virtudes divinas.
 - [[Parashá Ki Tisa]] — Êxodo 32 (o bezerro e a intercessão de Moisés) e Êxodo 34.6-7 (as 13 *Midot*).
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]] — as 13 Midot proclamadas nas Selichot, com as introduções Vayaavor e Vayered e o pedido pela "aliança dos treze".
 
 **Mini-glossário:**
 - *Midot* (מִדּוֹת): medidas, atributos; aqui, as faces com que D'us sustenta o mundo.

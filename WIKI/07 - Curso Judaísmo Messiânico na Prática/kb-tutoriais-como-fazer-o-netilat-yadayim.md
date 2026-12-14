@@ -174,6 +174,7 @@ Na pronúncia da bênção, o Nome é dito *HaShem* ou *Elokênu*, e não pronun
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — a lavagem das mãos ao despertar, com a bacia perto do quarto.
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]] — a lavagem das mãos como tradição dos anciãos em Marcos 7.3.
 - [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat]] — a lavagem das mãos dentro da mesa de sexta-feira.
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]] — a lavagem das mãos com caneca e bacia no começo da reza da manhã.
 
 **Mini-glossário:**
 - *Netilat yadayim* (נְטִילַת יָדַיִם): lavagem ritual das mãos.

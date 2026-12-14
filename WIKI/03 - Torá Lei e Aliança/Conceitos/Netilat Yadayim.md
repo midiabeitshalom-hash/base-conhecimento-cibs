@@ -51,6 +51,9 @@ No quadro Vida Judaica da Beit Shalom, na noite de sexta-feira a netilat yadayim
 ## O gesto passo a passo
 No quadro Vida Judaica da Beit Shalom, a netilat yadayim é ensinada assim: o copo cheio, de duas alças; tiram-se os anéis; a mão esquerda segura o copo e derrama sobre a direita, depois a direita derrama sobre a esquerda, três vezes em cada mão, alternando; levantam-se as mãos, diz-se a bênção al netilat iadáyim e só então se secam as mãos ([[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]]).
 
+## A lavagem das mãos na reza da manhã
+No Shacharit, depois do Shiviti e do Modé Ani, a água é derramada da caneca sobre as mãos, alternando, sobre uma bacia, com a bênção al netilat yadayim; seguem Asher Yatzar e Elohai Neshamá ([[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]).
+
 ## Relacionados
 
 [[Kashrut]] · [[Halachá]] · [[Tum'ah]] · [[Taharah]] · [[Fariseus]] · [[Mitzvot]] · [[Corbanot]] · [[Shimon Kefa]] · Atos 10
@@ -68,3 +71,5 @@ No quadro Vida Judaica da Beit Shalom, a netilat yadayim é ensinada assim: o co
 - [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]]
 - [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]]
 - [[kb-tutoriais-o-seder-de-pessach|Tutoriais Vida Judaica: o Sêder de Pessach, os quinze passos e as bênçãos de cada um]]
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]]
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]]

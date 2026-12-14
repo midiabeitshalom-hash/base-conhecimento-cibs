@@ -324,6 +324,10 @@ Com as duas aulas, o aluno tem a síntese do Sidur: o *Shacharit*, o *Minchá* e
 - [[kb-tutoriais-como-acender-as-velas-de-shabat|Tutoriais Vida Judaica: como acender as velas de Shabat e de Yom Tov]] — o acendimento na prática, com as variações shel Yom Tov e shel Shabat veshel Yom Tov.
 - [[kb-tutoriais-como-fazer-a-havdala|Tutoriais Vida Judaica: como fazer a Havdalá, a separação entre o Shabat e a semana]] — a Havdalá feita na prática, com as páginas do Sidur Completo.
 - [[kb-tutoriais-como-fazer-o-cabalat-shabat|Tutoriais Vida Judaica: como fazer o Cabalat Shabat, das luzes ao pão na mesa de sexta-feira]] — o Cabalat Shabat em casa: os seis salmos e o Lechá Dodi, e depois o Kidush e as bênçãos da mesa.
+- [[kb-oracoes-arvit-a-reza-da-noite|Orações Judaicas: o Arvit, a reza da noite, do Salmo 134 ao Shemá na cama]] — o Arvit dos dias comuns, base do Arvit de Shabat e de Iom Tov.
+- [[kb-oracoes-hallel-os-salmos-de-louvor|Orações Judaicas: o Hallel, os Salmos 113 a 118 cantados nos dias de alegria]] — o Hallel dos dias de festa e de Rosh Chodesh, com as bênçãos e as respostas.
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]] — o Shacharit dos dias comuns, base do Shacharit de Shabat e de Iom Tov.
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]] — o Shacharit de Rosh Chodesh, com Yaalé veYavó, meio Hallel, leitura da Torá e Musaf.
 
 **Mini-glossário:**
 - *Ner shel Shabat* (נֵר שֶׁל שַׁבָּת): a vela do Shabat.

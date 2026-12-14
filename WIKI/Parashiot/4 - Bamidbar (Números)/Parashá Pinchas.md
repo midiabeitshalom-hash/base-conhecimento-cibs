@@ -41,6 +41,7 @@ date_captured: 2026-10-05
 - [[kb-nova-alianca-com-sangue|A Nova Aliança no sangue de Yeshua: a mesma Torá escrita no coração]] — Berit Hadashah: Atos 2.1, Mateus 26.27
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]] — Berit Hadashah: Atos 2.1, Mateus 26.26
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]] — Números 29.12-34, os setenta novilhos de Sucot, são lidos como ofertas por todas as nações no curso Ano Bíblico.
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]] — Torá: Números 28.1-15, o texto lido na manhã de Rosh Chodesh e a oferta do Musaf.
 
 ## Sequência do ciclo
 

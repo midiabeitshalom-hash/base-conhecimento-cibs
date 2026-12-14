@@ -301,6 +301,10 @@ O Shabat é um dia sagrado e especial, e por isso todas as *tefilot* que fazemos
 - [[kb-tutoriais-como-colocar-o-talit-gadol|Tutoriais Vida Judaica: como colocar o talit gadol, do Salmo 104 ao envolvimento]] — como colocar o talit gadol antes do Shacharit, com as bênçãos e os salmos na ordem.
 - [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin, do braço à cabeça e de volta à mão]] — como colocar o tefilin, do braço à cabeça e de volta à mão, para o Shacharit.
 - [[kb-tutoriais-como-fazer-o-netilat-yadayim|Tutoriais Vida Judaica: como fazer a netilat yadayim, a lavagem ritual das mãos]] — o gesto da netilat yadayim ao despertar e antes do pão, com a bênção al netilat iadáyim.
+- [[kb-oracoes-arvit-a-reza-da-noite|Orações Judaicas: o Arvit, a reza da noite, do Salmo 134 ao Shemá na cama]] — o Arvit rezado por inteiro: Salmo 134, bênçãos do Shemá, Amidá silenciosa, Aleinu e o Shemá da cama.
+- [[kb-oracoes-selichot-as-preces-de-perdao|Orações Judaicas: as Selichot, a ordem das preces de perdão rezada parte por parte]] — as Selichot rezadas de madrugada, com a ordem sefaradita completa.
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]] — o Shacharit rezado por inteiro, do Modé Ani à Amidá silenciosa, com a forma ufi yaguid shem Yeshua.
+- [[kb-oracoes-shema-israel|Orações Judaicas: o Shemá Israel, as três porções recitadas diante do Aron]] — o Shemá recitado inteiro, com as três porções, o Baruch shem e o fecho em emet.
 
 **Mini-glossário:**
 - *Sidur* (סִדּוּר): ordem; livro de orações.

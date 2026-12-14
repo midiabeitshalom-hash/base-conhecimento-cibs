@@ -186,6 +186,7 @@ O papel da Torá no serviço é profundo. Ela orienta a nossa vida religiosa e m
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura]] — o ciclo das 54 *parashiot*, as *haftarot* e como ler a tabela.
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta]] — outro pergaminho escrito à mão por um *sofer*.
 - [[kb-festas-shavuot-aula-1-a-entrega-da-tora-e-as-primicias|Festas e celebrações, Shavuot, aula 1: a entrega da Torá]] — a festa do recebimento da Torá no Sinai.
+- [[kb-oracoes-shacharit-de-rosh-chodesh|Orações Judaicas: o Shacharit de Rosh Chodesh, com o Yaalé veYavó, o meio Hallel e a leitura da Torá]] — o serviço completo de leitura da Torá rezado na Beit Shalom em Rosh Chodesh, da abertura da arca ao *Hashivenu*.
 
 **Mini-glossário:**
 - *Torá* (תּוֹרָה): instrução, ensinamento.

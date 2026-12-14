@@ -175,6 +175,7 @@ O próprio salmo explica o gesto que vem a seguir: D'us se cobre de luz como de 
 - [[kb-tutoriais-como-colocar-o-tefilin|Tutoriais Vida Judaica: como colocar o tefilin]] — o tutorial seguinte; o tefilin é posto depois do talit, na oração da manhã.
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit]] — a teoria: os nós e a guematria, as asas de Isaías 6.2, os costumes de cobrir a cabeça e a ordem das bênçãos.
 - [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur]] — o Shacharit, onde o talit é colocado.
+- [[kb-oracoes-shacharit-a-reza-da-manha|Orações Judaicas: o Shacharit, a reza da manhã, do despertar à Amidá]] — o talit gadol vestido dentro da reza da manhã, com os salmos e a bênção.
 
 **Mini-glossário:**
 - *Talit gadol* (טַלִּית גָּדוֹל): o talit grande, de oração.
