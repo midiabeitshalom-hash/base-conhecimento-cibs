@@ -36,6 +36,9 @@ Daí também a crítica ao "som incerto da trombeta" (1 Coríntios 14:8): quem m
 
 Num quartel, o toque de alvorada acorda todo mundo ao mesmo tempo e ninguém pergunta o que significa. Yom Teruá é o ensaio anual desse toque. Quem ensaia todo ano reconhece o som quando ele vier de verdade.
 
+## O arauto do Rei
+Na síntese do curso, Rav Yosef precisa o papel da festa: "nós não acreditamos que ele chegue na festa das trombetas, mas que a festa das trombetas anuncia a sua chegada", como o rei que manda a corte na frente. O alarido de *teruá* é "um brado de confronto" e abre o período de grande tribulação; a revelação nas nuvens, com a ressurreição dos justos, ele situa dez dias depois, em Yom Kippur ([[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]).
+
 ## Relacionados
 
 [[Shofar]] · [[Shofar HaGadol]] · [[Moedim]] · [[Levítico 23]] · [[Shabbaton]] · [[Yom Tov]] · [[Yom Kippur]] · [[Sucot]] · [[Shemini Atzeret]] · [[Primeira Ressurreição]] · [[Arrebatamento]] · [[Pós-Tribulacionismo]] · [[Teshuvá]]
@@ -46,3 +49,6 @@ Num quartel, o toque de alvorada acorda todo mundo ao mesmo tempo e ninguém per
 - [[kb-pilares-doutrinarios-beit-shalom|Os pilares doutrinários da Beit Shalom]]
 - [[kb-assim-sera-a-vinda-do-messias|Assim será a vinda do Messias: as festas de outono e o cumprimento profético]]
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]]
+- [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
+- [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
+- [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]

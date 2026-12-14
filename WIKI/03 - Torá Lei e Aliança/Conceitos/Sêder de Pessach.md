@@ -46,3 +46,4 @@ Numa família, o pai senta à mesa e conta a mesma história todo ano, com o mes
 
 ## Aparece em
 - [[kb-nova-alianca-com-sangue|A Nova Aliança no sangue de Yeshua: a mesma Torá escrita no coração]]
+- [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]

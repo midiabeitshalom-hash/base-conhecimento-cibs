@@ -191,6 +191,8 @@ Nenhuma festa de outono foi revogada; elas representam o roteiro profético pend
 - [[kb-quanto-tempo-ainda-temos-israel-ira-jubileu|Quanto tempo ainda temos? A guerra Israel–Irã, o jubileu e Zacarias 14]] — lê as guerras de 1973 e 2023 pelas festas de outono e pelo jubileu, o mesmo relógio que aqui aponta o retorno de Yeshua.
 - [[kb-isso-estava-escondido-no-rio-jordao-imersao-messias|O que estava escondido no rio Jordão: a imersão do Messias e o novo nascimento]] — também lê os *Moedim* como calendário profético e como portais espirituais, a chave usada aqui.
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — lê o Apocalipse inteiro pelo calendário: trombetas e tribulação, Kippur e ressurreição, Sucot e o tabernáculo de D'us.
+- [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]] — o curso ensina o calendário lunissolar que rege estas festas, com os "tempos e estações" de 1 Tessalonicenses 5.
+- [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]] — a síntese do curso: primavera cumprida, outono por cumprir, e os 120 jubileus.
 
 ### Mini-Glossário de Termos Especializados
 

@@ -47,3 +47,5 @@ No Egito, o sangue na porta não mudava a casa por dentro; marcava quem estava p
 
 ## Aparece em
 - [[kb-assim-sera-a-vinda-do-messias|Assim será a vinda do Messias: as festas de outono e o cumprimento profético]]
+- [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
+- [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]

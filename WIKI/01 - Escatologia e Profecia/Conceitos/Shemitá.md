@@ -43,6 +43,9 @@ O sensacionalismo que transforma cada ano sabático em data do fim, ou que manda
 
 A semana tem seis dias de trabalho e um Shabat. A Torá aplica a mesma régua aos anos: seis de plantio, um de descanso. E depois aos milênios: seis mil anos de história humana e um milênio de Shabat. Quem entende a semana já entendeu o relógio.
 
+## A última e a próxima Shemitá
+No curso, Rav Yosef sobe do Shabat para a "outra engrenagem" do tempo: seis anos de plantio e um de descanso, em que a terra produz sozinha, o agricultor come mas não recolhe em celeiro e passa a "depender exclusivamente da provisão divina". Ele dá as datas: o ano 5782 (7 de setembro de 2021 a 25 de setembro de 2022) foi sabático, e o próximo é 5789, de 21 de setembro de 2028 a 9 de setembro de 2029 ([[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]).
+
 ## Relacionados
 
 [[Yovel]] · [[Shabat]] · [[Shabat Milenar]] · [[Moedim]] · [[Yom Kippur]] · [[Goel]] · [[Nachalah]] · [[Levítico 25]] · Levítico 25.8 · [[Gênesis 6.3]] · [[Reino Messiânico]]
@@ -54,3 +57,5 @@ A semana tem seis dias de trabalho e um Shabat. A Torá aplica a mesma régua ao
 - [[kb-assim-sera-a-vinda-do-messias|Assim será a vinda do Messias: as festas de outono e o cumprimento profético]]
 - [[kb-o-contrato-de-6000-anos-posse-de-satanas|O contrato de 6.000 anos: a reintegração de posse da Terra e os jubileus]]
 - [[kb-o-que-os-sabios-do-1-seculo-sabiam-ano-2030|Os sábios do 1º século e o ano 2030: a cronologia dos 6.000 anos e os jubileus]]
+- [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
+- [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]

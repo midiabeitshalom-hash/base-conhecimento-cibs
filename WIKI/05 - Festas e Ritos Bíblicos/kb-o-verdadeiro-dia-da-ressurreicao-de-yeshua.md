@@ -183,6 +183,7 @@ A chave hermenêutica central repousa no entendimento do calendário de [[Levít
 - [[kb-tempo-do-messias-beit-shalom|O tempo do Messias: o profeta como Moisés e as 70 semanas de Daniel]] — reúne outros sinais que comprovam a messianidade de Yeshua, ao lado do sinal de Jonas.
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — mostra Pessach, Matzot e Bikurim como as festas cumpridas na primeira vinda.
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]] — a fixação da Páscoa no domingo em Niceia, fora do 14 de Nisan.
+- [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]] — Pessach, Matzot e Bikurim com dia, estação e fase da lua, no curso.
 
 ### Mini-Glossário Técnico-Hermenêutico
 1. **[[Shabbaton]] / [[Yom Tov]]:** Termo hebraico para os feriados sagrados e descansos anuais instituídos em Levítico 23, distintos do Shabat semanal do sétimo dia.

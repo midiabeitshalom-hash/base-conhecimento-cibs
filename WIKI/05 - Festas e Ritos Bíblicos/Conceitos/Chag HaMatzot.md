@@ -38,6 +38,9 @@ A "sexta-feira da paixão" nasce de confundir o Shabat anual de *Matzot* com o s
 
 Antes de Pessach, a família vasculha a casa atrás de migalhas de fermento. É trabalhoso, e é para ser: a festa ensina que o pouco que fermenta contamina a massa toda. Yeshua, o pão sem fermento, passou o primeiro dia de *Matzot* no túmulo, e seu corpo não viu corrupção.
 
+## A matzá e o corpo que não se corrompe
+No curso, Rav Yosef explica por que o sepultamento de Yeshua cai na entrada do dia 15: a *matzá*, assada antes de 18 minutos do contato da farinha com a água, "dura dois anos" sem conservante, enquanto o pão fermentado embolora. "Ele não é como os demais homens, que são como pães fermentados": o corpo de Yeshua não sofreria decomposição ([[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Bikurim]] · [[Shavuot]] · [[Moedim]] · [[Shabbaton]] · [[Yom Tov]] · [[Chol HaMoed]] · [[Dia da Preparação]] · [[Sinal de Jonas]] · [[Corban Pessach]] · [[Sêder de Pessach]] · Êxodo 12 · [[Levítico 23]] · [[Mateus 12.40]]
@@ -49,3 +52,7 @@ Antes de Pessach, a família vasculha a casa atrás de migalhas de fermento. É 
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua: o sinal de Jonas e os três dias e três noites]]
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]]
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]
+- [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
+- [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
+- [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
+- [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]

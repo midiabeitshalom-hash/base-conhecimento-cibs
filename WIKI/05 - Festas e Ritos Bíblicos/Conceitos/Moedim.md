@@ -43,6 +43,15 @@ Três delas são festas de peregrinação, as [[Shalosh Regalim]] (Deuteronômio
 
 Quem marca uma reunião manda a agenda com data e hora. D'us mandou a dele em Levítico 23. Quatro compromissos já aconteceram no dia marcado; os três que faltam estão na mesma agenda.
 
+## O relógio da criação
+No curso, Rav Yosef parte de Gênesis 1.14: os luminares foram postos "para tempos determinados", e funcionam como ponteiros de "um grande relógio cósmico": o pôr do sol conta os dias, a lua conta os meses, o sol conta os anos. O calendário que junta os dois, o lunissolar, é o que rege as festas, e as estações delas são as de Israel, invertidas no Brasil ([[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]).
+
+## Os compromissos do Eterno com a humanidade
+Rav Yosef lê *moadai* com o possessivo: "as minhas solenidades". Os filhos de Israel "estão sendo convidados para essa santa convocação, mas as convocações pertencem ao Criador", e por isso o Shabat não é só do povo judeu. No curso, cada festa ganha a sua ficha (dia, estação em Israel, fase da lua): Pessach e Matzot na lua cheia de primavera, Yom Teruá na lua nova de outono, Yom HaKipurim na lua em transição, Sucot de novo na lua cheia. Somadas ao Shabat, são oito celebrações, "compromissos que o Eterno tem para com a humanidade" ([[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]).
+
+## Portais que se abrem em datas determinadas
+Para Rav Yosef, as datas foram dadas com tanta precisão porque nelas "portais espirituais se abrem e se fecham" dentro da engrenagem da criação: o Shabat toda semana, o Pessach no Egito ("a escravidão e a liberdade tem uma data"), o Sinai em Shavuot. Na cruz, os portais se abrem hora a hora: às 9h no madeiro, trevas ao meio-dia, a morte às 15h, a hora dos cordeiros no Templo ([[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Chag HaMatzot]] · [[Bikurim]] · [[Shavuot]] · [[Yom Teruá]] · [[Yom Kippur]] · [[Sucot]] · [[Shemini Atzeret]] · [[Shalosh Regalim]] · [[Shabat]] · [[Shabbaton]] · [[Yom Tov]] · [[Shemitá]] · [[Yovel]] · [[Levítico 23]]
@@ -57,3 +66,7 @@ Quem marca uma reunião manda a agenda com data e hora. D'us mandou a dele em Le
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]]
 - [[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução: as três dispersões de Israel e o marcador na alma]]
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]
+- [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
+- [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
+- [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
+- [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]

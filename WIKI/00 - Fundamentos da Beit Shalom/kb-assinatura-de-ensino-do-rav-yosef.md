@@ -176,6 +176,23 @@ Acrescentado a partir da introdução e da aula 4 do módulo *Denominações Jud
 - **A linha do tempo fechada com uma pergunta:** depois das denominações de 1517 a 1970, o último slide pergunta: "Retorno para origens, judaísmo messiânico 1975 E.C., ou seria 30 E.C.?" (Aula 4).
 - **Fecho com tarefa de pesquisa:** "pesquisarem os concílios, lerem o que está escrito nos concílios, e tenho certeza de que os olhos de todos vão ser muito abertos" (Aula 4).
 
+Acrescentado a partir do módulo *Calendário Bíblico* ([[kb-calendario-biblico-aula-1-relogio-da-criacao|Aula 1]], [[kb-calendario-biblico-aula-2-tempos-determinados|Aula 2]], [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Aula 3]], [[kb-calendario-biblico-aula-4-como-utilizar|Aula 4]]):
+- **Texto de motivação fora do tema:** abre uma aula técnica com Daniel 1.17-20, "para despertar em nós o desejo de se aprofundar… das engrenagens do mundo criado" (Aula 1).
+- **Parêntese de prudência:** separa a informação oficial de uma opinião que não desenvolve: "existem opiniões… a respeito da cosmovisão da Terra, mas eu não vou aprofundar nisso aqui" (Aula 1).
+- **Argumento pelo calendário agrícola:** "Se tinha pastores no campo, não pode ser nesse mês", contra o 25 de dezembro (Aula 1).
+- **Ficha fixa por festa:** dia, versículo, estação e lua, com a mesma estrutura para cada uma das oito celebrações (Aula 2).
+- **A analogia do relógio em três ponteiros:** "a semana são os segundos, o mês são os minutos e o ano seriam as horas" (Aula 2).
+- **Gancho de curiosidade com datas reais:** a próxima Shemitá, de 21 de setembro de 2028 a 9 de setembro de 2029, como ponte para a aula seguinte (Aula 2).
+- **Adiamento declarado:** "eu não vou explicar agora o motivo disso, mais para frente, em outros módulos" (Aula 2).
+- **"Nós acreditamos" a cada passo profético**, separado do que é fato do texto (Aula 3).
+- **Desafio retórico:** "Gente, se isso não for um grandioso portal espiritual, não sei o que você entende como um portal espiritual" (Aula 3).
+- **Cumprimento hora a hora:** 9h, meio-dia e 15h, "o horário no qual no templo os cordeiros do Pessach estavam sendo imolados", como prova da data determinada (Aula 3).
+- **Exemplo do mercado para sustentar uma tipologia:** a matzá "tem validade de dois anos… Farinha e água" (Aula 3).
+- **Leitura de um número em dois níveis:** os 120 anos de Gênesis 6.3, literais ou 120 jubileus, "e é o que nós acreditamos" (Aula 3).
+- **Fecho que reconhece a curiosidade:** "eu sei que vocês ficaram aguçados com essa aula, mas o intuito aqui é dar um resumo, uma síntese" (Aula 3).
+- **Aula-tutorial sobre material da congregação:** lê a página do calendário ao vivo, quadradinho por quadradinho, escolhe o mês-exemplo pela festa ("pegamos abril, porque é o mês do Pessach") e explica a numeração hebraica com "quando eu vou dizer 1, é como se eu usasse a letra A" (Aula 4).
+- **Antecipa e desarma a dificuldade do aluno:** "Óbvio que você está olhando aqui… vai falar: poxa, mas como…? Mas usando a tabelinha, você consegue sem dificuldade nenhuma" (Aula 4).
+
 ---
 
 ## Glossário e Rede de Conexões

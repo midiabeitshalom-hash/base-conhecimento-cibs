@@ -28,6 +28,12 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]] — Yeshua e os discípulos nas sinagogas, e a pergunta de como o molde judaico virou outra religião.
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]] — os concílios, Constantino, o Shabat proibido, a Reforma e o retorno às origens.
 
+**Módulo Calendário Bíblico**
+- [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]] — Daniel 1 como motivação, os luminares, o mês lunar e os meses hebraicos.
+- [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]] — as oito celebrações de Levítico 23 e o ano sabático.
+- [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]] — as festas de primavera cumpridas em Yeshua e as de outono por cumprir.
+- [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]] — tutorial do calendário impresso da congregação.
+
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]
 

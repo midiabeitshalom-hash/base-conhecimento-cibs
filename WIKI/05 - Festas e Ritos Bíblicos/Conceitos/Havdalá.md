@@ -32,9 +32,13 @@ A própria cerimônia ensina o que a base defende: o Shabat tem começo e fim ma
 
 A Havdalá é a porta que se fecha devagar depois de uma visita querida. Acende-se uma luz, sente-se um perfume para guardar a lembrança, bebe-se o vinho, e só então se volta ao trabalho. Quem aprende a fechar bem o Shabat aprende a esperar o próximo.
 
+## No calendário da Beit Shalom
+O calendário da congregação traz, em cada semana, o horário de acender as luzes na sexta-feira e o do término do Shabat, o da Havdalá: "recebendo ele na véspera e se despedindo dele quando ele finaliza" ([[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]).
+
 ## Relacionados
 
 [[Shabat]] · [[Shabbaton]] · [[Kedushá]] · [[Zachor e Shamor]] · [[Dia da Preparação]] · Mateus 28.1 · Levítico 23.32 · [[Esdras]] · [[Kashrut]] · [[Adam HaRishon]]
 
 ## Aparece em
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua: o sinal de Jonas e os três dias e três noites]]
+- [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
