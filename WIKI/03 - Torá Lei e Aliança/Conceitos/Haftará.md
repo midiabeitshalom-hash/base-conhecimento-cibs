@@ -32,9 +32,13 @@ A Beit Shalom ensina exatamente essa origem: quando o povo judeu foi proibido de
 
 A Torá é o texto; a Haftará é o comentário que o próprio céu escreveu sobre ele, por meio dos Profetas. Quando a Torá foi proibida, o povo continuou ouvindo a mesma mensagem pela boca dos Profetas.
 
+## A Haftará no serviço de Shabat
+No curso, Rav Yosef situa a Haftará no Shacharit de Shabat: depois das aliyot e do erguimento da Torá, fazem-se as bênçãos da Haftará (Sidur Completo, p. 361), lê-se o texto dos profetas, e a Torá é reconduzida ao Aron HaKodesh ([[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]).
+
 ## Relacionados
 
 [[Parashá]] · [[Nevi'im]] · [[Torá]] · [[Berit Hadashah]] · [[Sefer Torá]]
 
 ## Aparece em
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]

@@ -10,22 +10,22 @@ date_captured: 2026-10-05
 
 Nó central do second brain da Congregação Israelita Beit Shalom. Comece pelos [[000 - Índice Fundamentos da Beit Shalom|Fundamentos da Beit Shalom]]: eles registram o método do Rav Yosef, os pilares doutrinários e o guia de voz que toda nota segue.
 
-## Categorias (8 categorias · 86 notas · 386 conceitos)
+## Categorias (8 categorias · 91 notas · 394 conceitos)
 
 - [[000 - Índice Fundamentos da Beit Shalom|00 - Fundamentos da Beit Shalom]] — 4 notas · 9 conceitos
 - [[000 - Índice Escatologia e Profecia|01 - Escatologia e Profecia]] — 15 notas · 93 conceitos
 - [[000 - Índice Mesianologia e Natureza do Messias|02 - Mesianologia e Natureza do Messias]] — 9 notas · 35 conceitos
-- [[000 - Índice Torá Lei e Aliança|03 - Torá Lei e Aliança]] — 6 notas · 66 conceitos
+- [[000 - Índice Torá Lei e Aliança|03 - Torá Lei e Aliança]] — 6 notas · 69 conceitos
 - [[000 - Índice Mística e Cosmogonia Judaica|04 - Mística e Cosmogonia Judaica]] — 9 notas · 51 conceitos
-- [[000 - Índice Festas e Ritos Bíblicos|05 - Festas e Ritos Bíblicos]] — 3 notas · 66 conceitos
+- [[000 - Índice Festas e Ritos Bíblicos|05 - Festas e Ritos Bíblicos]] — 3 notas · 71 conceitos
 - [[000 - Índice História Arqueologia e Identidade Judaica|06 - História Arqueologia e Identidade Judaica]] — 2 notas · 66 conceitos
-- [[000 - Índice Curso Judaísmo Messiânico na Prática|07 - Curso Judaísmo Messiânico na Prática]] — 38 notas · 0 conceitos
+- [[000 - Índice Curso Judaísmo Messiânico na Prática|07 - Curso Judaísmo Messiânico na Prática]] — 43 notas · 0 conceitos
 
 ## Referências
 
 - [[000 - Índice Escrituras|Escrituras]] — 40 passagens
 - [[000 - Índice Parashiot|Parashiot]] — 54 porções semanais da Torá, com Haftarot e Berit Hadashah
-- [[000 - Índice Fontes|Fontes]] — 27 obras e referências
+- [[000 - Índice Fontes|Fontes]] — 30 obras e referências
 
 ## Todas as notas (ordem alfabética)
 
@@ -40,8 +40,13 @@ Nó central do second brain da Congregação Israelita Beit Shalom. Comece pelos
 - [[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas? A restauração profética das ovelhas da Casa de Israel]] · _Escatologia e Profecia_
 - [[kb-assim-sera-a-vinda-do-messias|Assim será a vinda do Messias: as festas de outono e o cumprimento profético]] · _Escatologia e Profecia_
 - [[kb-assinatura-de-ensino-do-rav-yosef|A assinatura de ensino do Rav Yosef: como ele fala, conduz o raciocínio e fecha uma aula]] · _Fundamentos da Beit Shalom_
+- [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-bencaos-kipa-aula-2-conhecendo-a-kipa|Bênçãos e tradições, Kipá, aula 2: conhecendo a kipá, o arco sobre a cabeça]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] · _Curso Judaísmo Messiânico na Prática_
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]] · _Curso Judaísmo Messiânico na Prática_
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]] · _Curso Judaísmo Messiânico na Prática_

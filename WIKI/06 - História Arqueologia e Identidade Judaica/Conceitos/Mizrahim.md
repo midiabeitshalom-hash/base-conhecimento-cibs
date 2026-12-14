@@ -31,3 +31,4 @@ São os que ficaram perto de casa. O rosto deles lembra mais o dos patriarcas; o
 - [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo, dos teimanim aos Bnei Menashe]]
 - [[kb-diasporas-judaicas-aula-4-etnias-judaicas-pelo-mundo|Diásporas judaicas, aula 4: diferentes etnias judaicas espalhadas pelo mundo, em imagens]]
 - [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]
+- [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]]

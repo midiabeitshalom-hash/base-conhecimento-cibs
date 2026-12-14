@@ -253,6 +253,7 @@ A mesa do jantar de Pessach segue o mesmo molde, com um elemento a mais no centr
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — o Shabat como primeiro dos *Moedim*.
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — o Shabat como janela e ponte com o mundo espiritual.
 - [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: alimentação espiritual]] — a mesa e a comida como lugar de conexão.
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — as páginas do Sidur para o recebimento do Shabat e para a mesa no lar (p. 244-277).
 
 **Mini-glossário:**
 - *Cabalat Shabat* (קַבָּלַת שַׁבָּת): o recebimento do Shabat.

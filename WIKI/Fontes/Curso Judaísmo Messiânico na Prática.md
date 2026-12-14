@@ -85,6 +85,17 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 **Bênçãos e Tradições · Módulo Mezuzah**
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]] — o pergaminho no batente e a lembrança do D'us único.
 
+**Bênçãos e Tradições · Módulo Sidur**
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — as orações diárias, do despertar ao Arvit.
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — o Sidur do Shabat e do Iom Tov.
+
+**Bênçãos e Tradições · Módulo Kipá**
+- [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]] — fundamentos, origens e costumes.
+- [[kb-bencaos-kipa-aula-2-conhecendo-a-kipa|Bênçãos e tradições, Kipá, aula 2: conhecendo a kipá, o arco sobre a cabeça]] — o arco sobre a cabeça (quadro Vida Judaica).
+
+**Bênçãos e Tradições · Módulo Kissui**
+- [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]] — a cobertura dos cabelos da mulher casada e a dracma perdida.
+
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]
 

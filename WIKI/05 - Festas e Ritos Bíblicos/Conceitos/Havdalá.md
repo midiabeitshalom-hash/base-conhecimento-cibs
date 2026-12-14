@@ -38,6 +38,9 @@ O calendário da congregação traz, em cada semana, o horário de acender as lu
 ## Os três elementos da despedida
 No curso, Rav Yosef ensina a Havdalá como a terceira cerimônia do Shabat, depois do recebimento e da celebração: a taça do Kidush é o brinde final, as especiarias (cravo e canela) perfumam a despedida diante do dia comum que entra, e a vela, acesa e apagada no vinho, lembra o "haja luz" do primeiro dia e marca o início do dia secular ([[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]).
 
+## A Havdalá no Sidur
+No curso, Rav Yosef dá os passos da Havdalá pelo Sidur Completo (p. 216-217): acende-se a luz e canta-se o Hinê, seguem as bênçãos do vinho, das especiarias, do fogo e da separação, a vela é apagada no vinho e deseja-se Shavua tov. O Arvit que vem depois já é o da semana, com 19 bênçãos ([[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]).
+
 ## Relacionados
 
 [[Shabat]] · [[Shabbaton]] · [[Kedushá]] · [[Zachor e Shamor]] · [[Dia da Preparação]] · Mateus 28.1 · Levítico 23.32 · [[Esdras]] · [[Kashrut]] · [[Adam HaRishon]]
@@ -47,3 +50,4 @@ No curso, Rav Yosef ensina a Havdalá como a terceira cerimônia do Shabat, depo
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]

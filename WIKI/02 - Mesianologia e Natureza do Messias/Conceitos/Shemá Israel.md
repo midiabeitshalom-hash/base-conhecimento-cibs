@@ -49,6 +49,9 @@ Deuteronômio 6.4-9 é uma das quatro passagens escritas dentro dos tefilin, jun
 ## O Shemá na porta
 O pergaminho da mezuzá contém Deuteronômio 6.4-9 e 11.13-21, e cumpre 6.9, "e as escreverás nos umbrais de tua casa". Ao olhar a mezuzá, lembra-se que D'us é Um e que somos servos dEle ([[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]).
 
+## O Shemá nas orações diárias
+No curso, Rav Yosef ensina que o Shemá é obrigação ao acordar e ao deitar: está no Shacharit (Sidur Completo, p. 61-62) e no Arvit (p. 184), com a bênção anterior e a posterior, mas não no Minchá. Chegar até o Shemá de manhã cumpre a mitzvá mínima; o mais piedoso segue até a Amidá ([[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]).
+
 ## Relacionados
 
 [[Adonai Echad]] · [[Monoteísmo Estrito]] · [[Tetragrama]] · [[Akadosh Baruch Hu]] · [[Trindade]] · [[Avodah Zarah]] · [[Homoousios]] · [[Mitzvot]] · [[Deuteronômio 6.4]] · Marcos 12.29
@@ -63,3 +66,5 @@ O pergaminho da mezuzá contém Deuteronômio 6.4-9 e 11.13-21, e cumpre 6.9, "e
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]]
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]

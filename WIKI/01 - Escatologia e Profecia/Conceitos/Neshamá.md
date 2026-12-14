@@ -34,6 +34,9 @@ A mesma antropologia sustenta a leitura da base sobre a alma divina e a alma ani
 
 Um carro sem motorista pode ter motor potente, mas vai para onde a ladeira mandar. O corpo e os instintos são o motor; a *neshamá* é o motorista que conhece o caminho. Império sem *neshamá* é carro desgovernado ladeira abaixo.
 
+## A alma devolvida a cada manhã
+No curso, Rav Yosef ensina as duas preces do despertar que agradecem a alma: o Modé Ani, ao Rei que a devolveu com piedade, e o Elohai Neshamá, pela alma pura que voltou em santidade e pela permissão de mais um dia (Sidur Completo, p. 16-17) ([[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]).
+
 ## Relacionados
 
 Gênesis 2.7 · [[Nefesh HaBehamit]] · [[Nefesh HaElokit]] · [[Olam Katan]] · [[Tzelem Elohim]] · Daniel 4 · Daniel 7.4 · [[Nabucodonosor II]] · [[Mar Grande]] · [[Ruach Mechayeh]] · [[1 Coríntios 15.45]] · [[Shabat]]
@@ -43,3 +46,4 @@ Gênesis 2.7 · [[Nefesh HaBehamit]] · [[Nefesh HaElokit]] · [[Olam Katan]] ·
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]]
 - [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]
 - [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]

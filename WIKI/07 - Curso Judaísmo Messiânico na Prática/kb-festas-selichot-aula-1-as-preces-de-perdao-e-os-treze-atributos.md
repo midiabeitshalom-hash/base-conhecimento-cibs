@@ -329,6 +329,7 @@ A lição para as Selichot é direta: não basta participar religiosamente. É p
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]] — a festa que fecha o ciclo do outono.
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: Yom Kippur e o Mashiach]] — o Dia do Perdão lido à luz de Yeshua.
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados]] — Elul e Tishrei no calendário bíblico.
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — a estrutura das orações diárias do Sidur, às quais se somam as Selichot.
 
 **Mini-glossário:**
 - *Selichot* (סְלִיחוֹת): "perdões", as preces de perdão.

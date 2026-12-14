@@ -42,6 +42,9 @@ Na aula 1 de Denominações, Rav Yosef lê Marcos 7.3 como o exemplo da Torá or
 ## A lavagem das mãos na mesa do Shabat
 No curso, Rav Yosef descreve a netilat yadayim da noite de Shabat: depois da bênção dos filhos, enche-se a caneca e verte-se água na mão direita e na esquerda, três vezes, intercaladas, com a bênção al netilat yadayim; em seguida vem a bênção do pão sobre as duas chalot ([[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]).
 
+## A lavagem das mãos ao despertar
+No curso, Rav Yosef ensina que, logo depois do Shiviti e do Modé Ani, ainda no quarto, faz-se a netilat yadayim com a bênção al netilat yadayim (Sidur Completo, p. 16); o costume é deixar uma bacia com água perto do quarto. Só depois vêm o toalete e o Asher Yatzar ([[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]).
+
 ## Relacionados
 
 [[Kashrut]] · [[Halachá]] · [[Tum'ah]] · [[Taharah]] · [[Fariseus]] · [[Mitzvot]] · [[Corbanot]] · [[Shimon Kefa]] · Atos 10
@@ -54,3 +57,5 @@ No curso, Rav Yosef descreve a netilat yadayim da noite de Shabat: depois da bê
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]

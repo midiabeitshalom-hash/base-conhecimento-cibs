@@ -266,6 +266,8 @@ Há muitas explicações sobre o *tefilin* e o porquê do seu uso, mas, em resum
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]] — o módulo seguinte; o *Shemá* de Deuteronômio 6 está nos *tefilin* e na *mezuzá*.
 - [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]] — a palavra *parashá*, aqui no sentido das quatro seções escritas nos *tefilin*.
 - [[kb-diasporas-judaicas-aula-4-etnias-judaicas-pelo-mundo|Diásporas judaicas, aula 4: diferentes etnias judaicas espalhadas pelo mundo, em imagens]] — os *tefilin* que se repetem em comunidades judaicas de todo o mundo.
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — o lugar dos tefilin na sequência das orações da manhã (Sidur, p. 21).
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]] — a exceção do Shabat e do Iom Tov, em que o homem não coloca os tefilin.
 
 **Mini-glossário:**
 - *Tefilin* (תְּפִלִּין), singular *tefilá*: filactérios.

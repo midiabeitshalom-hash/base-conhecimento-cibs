@@ -80,6 +80,9 @@ No curso, Rav Yosef ensina a receber o Shabat como se o Mashiach, Senhor do Shab
 ## O Shabat no lar, passo a passo
 No curso, Rav Yosef dá o roteiro completo: as duas luzes acesas pela mulher antes do pôr do sol, como tikun da chama que ela apagou no Éden; o Shalom Aleichem; o Kidush com suco de uva ou vinho kasher; a bênção dos filhos; a lavagem das mãos; a bênção do pão; jantar, sobremesa e estudo, sem celular nem televisão; sinagoga no dia, ou o lar como sinagoga; e a Havdalá ao surgirem três estrelas. O critério do que não fazer é o do convidado especial ([[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]).
 
+## A dracma perdida
+No curso, Rav Yosef lê a parábola de Lucas 15.8-9 pelo costume do dote: as dez dracmas do colar de noivado são os dez mandamentos (Deuteronômio 4.13), a luz acesa é a Torá (Salmo 119.105), e a dracma perdida é o Shabat, o mandamento que os religiosos de hoje deixaram de lado. Quem se diz povo de D'us deve acender a luz, procurar e restaurar o mandamento perdido ([[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]]).
+
 ## Relacionados
 
 [[Zachor e Shamor]] · [[Shabbaton]] · [[Shabat Milenar]] · [[Havdalá]] · [[Dia da Preparação]] · [[Moedim]] · [[Levítico 23]] · Êxodo 20.8 · [[Daniel 7.25]] · [[Mudar os Tempos e a Lei]] · [[Sinal de Jonas]] · [[Torá]] · [[Mitzvot]] · [[Kavanah]] · [[Cristãos-Novos]]
@@ -121,3 +124,6 @@ No curso, Rav Yosef dá o roteiro completo: as duas luzes acesas pela mulher ant
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
+- [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]]
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]

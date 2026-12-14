@@ -28,6 +28,9 @@ A Beit Shalom usa o ensino chassídico para explicar a dimensão espiritual da a
 
 Uma refeição pode ser só combustível ou pode ser oração. O chassidismo ensina que a mesa é um altar: o que se come com intenção santa sobe com quem come.
 
+## O shtreimel
+No curso, Rav Yosef apresenta o shtreimel, o chapéu redondo de peles dos homens casados chassídicos no Shabat e nas festas, com raízes na Europa Oriental dos séculos XVII e XVIII: um chapéu que as leis locais impunham e que os chassídicos transformaram em sinal de prestígio e santidade ([[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]]).
+
 ## Relacionados
 
 [[Birur]] · [[Kelipot]] · [[Tikkun]] · [[Kavanah]] · [[Arizal]] · [[Kashrut]] · [[Kedushá]]
@@ -39,3 +42,5 @@ Uma refeição pode ser só combustível ou pode ser oração. O chassidismo ens
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]]
 - [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]
+- [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]]
+- [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]]

@@ -14,9 +14,12 @@ As obras e referências que a base cita: Targum, Mishná e Talmud, Midrash, mís
 
 ### Comentaristas e codificadores
 
+- [[Maharam Alashkar]]
 - [[Mishné Torá]]
+- [[Moshe Feinstein]]
 - [[Ramban]]
 - [[Rashi]]
+- [[Shulchan Aruch]]
 
 ### Cursos da Beit Shalom
 

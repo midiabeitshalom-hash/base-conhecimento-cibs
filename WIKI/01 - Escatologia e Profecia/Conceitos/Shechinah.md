@@ -41,6 +41,9 @@ Ninguém se ajoelhava diante das tábuas de acácia do Tabernáculo, e todo mund
 ## O convidado das refeições do Shabat
 No curso, Rav Yosef ensina que o convidado especial que se recebe no Shabat é a emanação do próprio dia santo, a presença de D'us, a Shechinah, mais forte e evidente no Shabat. Por isso as três refeições do Shabat são dignas de um rei, e quem se senta à mesa come diante de D'us ([[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]).
 
+## A Presença sobre a cabeça
+No curso, Rav Yosef cita Kiddushin 31a: um sábio não andava quatro côvados de cabeça descoberta, porque dizia que a Presença Divina estava sobre a sua cabeça. É uma das origens da kipá, ao lado de Shabat 156b ([[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]]).
+
 ## Relacionados
 
 [[Elohut]] · [[Shaliah]] · [[Monoteísmo Estrito]] · [[Ontologia vs. Função]] · [[Kli]] · [[Or HaGanuz]] · [[Segundo Templo]] · [[Terceiro Templo]] · [[Sucot]] · [[Reino Messiânico]] · [[Kisse HaKavod]] · [[Colossenses 2.9]] · João 1.14 · [[Apocalipse 21.23]]
@@ -54,3 +57,4 @@ No curso, Rav Yosef ensina que o convidado especial que se recebe no Shabat é a
 - [[kb-o-messias-estava-la-or-haganuz-ein-sof|O Messias estava lá? Or HaGanuz, Ein Sof e a luz oculta da criação]]
 - [[kb-a-queda-de-hasatan-e-o-trono-vazio-do-eden|A queda de Rassatã e o trono vazio do Éden: o trono que estava reservado para Yeshua]]
 - [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
+- [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]]

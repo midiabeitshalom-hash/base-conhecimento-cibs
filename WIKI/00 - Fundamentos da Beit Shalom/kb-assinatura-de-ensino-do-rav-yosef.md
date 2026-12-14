@@ -292,6 +292,15 @@ Acrescentado a partir dos módulos *Parashiot*, *Talit*, *Tefilin* e *Mezuzah* d
 - **Corrige o equívoco popular pela definição:** "A maior parte das pessoas acha que mezuzá é a caixinha, mas na verdade mezuzá é o pergaminho que está dentro" (Mezuzah).
 - **Concede antes de corrigir:** "as pessoas pensam que é algum amuleto… Isso até pode ser alguma consequência da obediência ao mandamento, mas… nós colocamos ela porque é um mandamento da Torá" (Mezuzah).
 
+Acrescentado a partir dos módulos *Sidur*, *Kipá* e *Kissui* do curso Bênçãos e Tradições ([[kb-bencaos-sidur-aula-1-oracoes-diarias|Sidur, aula 1]], [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Sidur, aula 2]], [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Kipá, aula 1]], [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Kissui, aula 1]]):
+- **Ensina folheando o livro e separa o mínimo do ideal:** "Até a parte do Shemá Israel, a pessoa teria cumprido com a mitzvá mínima… Mas caso a pessoa seja uma pessoa mais piedosa, mais dedicada, ela vai dar continuidade" (Sidur, aula 1).
+- **Avisa que está sintetizando e remete ao aprofundamento:** "Estou falando de forma sintetizada, para que todos tenham entendimento e conhecimento"; "nas aulas de Shabat, a gente mostra um pouquinho com profundidade esse passo a passo" (Sidur, aulas 1 e 2).
+- **Leva o símbolo a uma imagem física:** "É como se a mão do Criador estivesse sempre repousando sobre as nossas cabeças" (Kipá, aula 1).
+- **Lê a parábola pelo costume da época antes do sentido espiritual:** "A maior parte das pessoas, quando vai ler esse texto, imagina o quê?… Nós lemos esse texto de uma forma diferente": primeiro o dote preso ao véu, depois o símbolo, "o número 10… a associação da aliança"; e a regra: "é importante conhecer a cultura para ler a Bíblia dentro do seu contexto original" (Kissui).
+- **Fecha a parábola com um chamado à restauração:** "qualquer um que se diga povo de Deus, mas perdeu a dracma, tem que acender a luz, procurar diligentemente até encontrar e restaurar o mandamento que foi perdido" (Kissui).
+- **Expõe a incoerência pelo próprio texto do outro:** "Uma coisa que a gente não entende dentro do cristianismo é por que as mulheres não cobrem a cabeça. Sendo que isso é um preceito no Brit Hadashá, inclusive" (Kissui).
+- **Posição da casa com respeito ao diferente:** "Nós não achamos adequado o uso de perucas, mas respeitamos as comunidades que assim fazem" (Kissui).
+
 ---
 
 ## Glossário e Rede de Conexões

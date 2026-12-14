@@ -278,6 +278,7 @@ A resposta está no Éden. **No paraíso a mulher nunca tinha ficado impura**: e
 - [[kb-o-que-foi-perdido-no-eden-e-como-restaurar|O que foi perdido no Éden e como restaurar]] — a Torá como caminho de volta ao paraíso.
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico]] — a religião de Yeshua, ponto de partida do curso.
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação]] — a semana de sete dias nascida na criação.
+- [[kb-bencaos-kissui-aula-1-a-cobertura-dos-cabelos-da-mulher-casada|Bênçãos e tradições, Kissui, aula 1: a cobertura dos cabelos da mulher casada e a dracma perdida]] — a dracma perdida de Lucas 15 lida como o Shabat, o mandamento deixado de lado que se reencontra com a luz da Torá.
 
 **Mini-glossário:**
 - *Shabat* (שַׁבָּת): o sétimo dia, dia de cessar.

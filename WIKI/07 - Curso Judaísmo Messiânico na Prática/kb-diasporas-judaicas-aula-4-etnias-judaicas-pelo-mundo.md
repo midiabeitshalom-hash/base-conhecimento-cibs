@@ -146,6 +146,8 @@ As imagens argumentam pela justaposição: Nova Guiné e Nigéria, Irã e Indon�
 - [[kb-o-que-a-biblia-previu-para-2026|O que a Bíblia previu para 2026: Efraim, as duas casas e o retorno dos dispersos]] — o retorno dos dispersos no tempo do fim.
 - [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]] — o estudo do talit que se repete nas comunidades judaicas de todo o mundo: a veste, as franjas e as suas leis.
 - [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]] — o estudo dos tefilin que se repetem nas comunidades judaicas de todo o mundo: as quatro passagens, as bênçãos e a colocação.
+- [[kb-bencaos-kipa-aula-1-kipa-na-cultura-judaica|Bênçãos e tradições, Kipá, aula 1: a kipá na cultura judaica, fundamentos, origens e costumes]] — as coberturas de cabeça das comunidades da diáspora: shtreimel, chapéu lituano, turbante mizrahi, chapéu branco iemenita.
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]] — os dois ritos de Sidur usados no Brasil, o asquenazi (Sidur Completo) e o sefaradi.
 
 **Mini-glossário:**
 - *Shemá* (שְׁמַע): "Ouve", a profissão de fé de Israel (Deuteronômio 6.4).

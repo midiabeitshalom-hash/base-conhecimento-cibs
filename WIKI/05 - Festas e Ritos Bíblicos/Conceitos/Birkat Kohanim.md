@@ -36,6 +36,9 @@ No curso Judaísmo Messiânico na Prática, Rav Yosef ensina que, depois do [[Ki
 
 Uma vez por semana, antes do jantar, cada filho passa pelas mãos do pai e ouve, com o nome de D'us sobre ele, que é guardado, iluminado e tem paz. A criança cresce sabendo que, aconteça o que acontecer na semana, na sexta à noite há uma bênção esperando por ela.
 
+## A bênção sacerdotal nas orações da manhã
+No curso, Rav Yosef mostra que, depois das bênçãos da Torá (Sidur Completo, p. 17-18), lê-se todas as manhãs Números 6, a bênção sacerdotal, como primeiro texto da Torá do dia ([[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]).
+
 ## Relacionados
 
 [[Aharon HaKohen]] · [[Kohen Gadol]] · [[Efraim]] · [[Menashe]] · [[Kidush]] · [[Shalom Aleichem]] · [[Shabat]] · [[Talmud Bavli]]
@@ -43,3 +46,5 @@ Uma vez por semana, antes do jantar, cada filho passa pelas mãos do pai e ouve,
 ## Aparece em
 
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
+- [[kb-bencaos-sidur-aula-1-oracoes-diarias|Bênçãos e tradições, Sidur, aula 1: as orações diárias do Sidur, do despertar ao Arvit]]
+- [[kb-bencaos-sidur-aula-2-shabat-e-iom-tov|Bênçãos e tradições, Sidur, aula 2: o Sidur do Shabat e do Iom Tov, do acendimento das luzes à Havdalá]]
