@@ -16,97 +16,76 @@ knowledge_depth: exhaustive-academic
 
 # Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Calendário Bíblico · aula 2 de 4. Continua a [[kb-calendario-biblico-aula-1-relogio-da-criacao|aula 1]] e prepara a [[kb-calendario-biblico-aula-3-profecias-dos-moedim|aula 3]].*
 
-**Tese Central:** os *Moedim* de [[Levítico 23]] são **os compromissos do Criador com a humanidade**, e cada um está preso a uma engrenagem do relógio da criação: a semana (o [[Shabat]]), a estação do ano em Israel e a fase da lua. Rav Yosef percorre as oito celebrações (o Shabat semanal e as sete anuais) mostrando, para cada uma, o dia, a estação e a lua: [[Pessach]] e [[Chag HaMatzot]] na primavera e na lua cheia, [[Bikurim]] no dia 16, [[Shavuot]] cinquenta dias depois, [[Yom Teruá]] no outono e na lua nova, [[Yom Kippur]] na lua em transição, [[Sucot]] de novo na lua cheia. Depois sobe uma engrenagem, para a [[Shemitá]], o ano sabático da terra, e dá as datas da última e da próxima. O ponto que amarra tudo: as solenidades são "do Eterno", e Israel é o convidado.
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a segunda aula do módulo *Calendário Bíblico*. A [[kb-calendario-biblico-aula-1-relogio-da-criacao|Aula 1]] montou o relógio (semana, lua, sol, meses); esta aula põe nele as festas. Ela corrige duas leituras: a de que o Shabat "é só para o povo judeu" e a de que as festas são "festas dos judeus". E prepara a [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Aula 3]], que lê nas festas "os tempos da visitação de Deus" na primeira e na segunda vinda.
-
-**Nível de Complexidade & Pré-requisitos:** introdutório. Pressupõe a [[kb-calendario-biblico-aula-1-relogio-da-criacao|Aula 1]] (os meses hebraicos e as fases da lua) e ajuda ter lido Levítico 23 inteiro.
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Aula 2 do módulo *Calendário Bíblico* ([[Curso Judaísmo Messiânico na Prática]]).
-
-**Figuras bíblicas e históricas**
-- [[Moshe Rabenu]], a quem Hashem fala as solenidades.
-- Os israelitas no primeiro Pessach, ainda em *Mitzrayim* (o Egito).
-- O sacerdote que recebe o molho das primícias.
-- [[Yeshua]] (*Mashiach Yeshua*), cuja primeira vinda e cujo retorno o calendário anuncia.
-
-**Escrituras (Torá · Nevi'im · Ketuvim · Berit Hadashah)**
-- Torá: [[Levítico 23]].3 (Shabat); 23.5 (Pessach); 23.6 (Matzot); 23.10 (Bikurim); 23.15-16 (as sete semanas até Shavuot); 23.24 (Yom Teruá); 23.27-28 (Yom HaKipurim); 23.34 (Sucot); Levítico 25.2-4 (a Shemitá). O primeiro Pessach no Egito (Êxodo 12, citado sem referência).
-- Nevi'im, Ketuvim, Berit Hadashah: Sem referência específica citada.
-
-**Literatura rabínica e judaica**
-- Sem referência específica citada. O Rav usa *Vayikrá* para Levítico e a contagem do *Omer* como nome tradicional das sete semanas.
-
-**Literatura do Segundo Templo e historiadores**
-- Sem referência específica citada.
-
-**Estudos acadêmicos e científicos**
-- Sem referência específica citada.
-
-**Ferramentas e modelos conceituais**
-- O **relógio espiritual**: a semana como os segundos, o mês como os minutos, o ano como as horas.
-- A **ficha de cada festa** nos slides: nome em português e hebraico, dia e mês, versículo de Levítico 23, estação e fase da lua.
-- A **tabela dos anos hebraicos 5782 a 5790**, com os anos sabáticos em destaque.
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Explicar, pela palavra *moadai* ("minhas solenidades"), por que as festas pertencem ao Eterno e por que o Shabat não é só do povo judeu.
+2. Dar, para cada uma das oito celebrações de Levítico 23, o dia, o versículo, a estação em Israel e a fase da lua.
+3. Explicar por que o cordeiro do Pessach morre no dia 14 e é comido no dia 15.
+4. Mostrar por que Yom Teruá cai na lua nova e Pessach e Sucot, na lua cheia.
+5. Explicar a Shemitá (Levítico 25.2-4) e dizer quando foi a última e quando será a próxima.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. Abertura e a analogia do relógio (min 0)
+### 1. O relógio espiritual
 
-"*Shalom, shalom!* Bem-vindos a mais uma maravilhosa aula." O Rav retoma o tema e pede de novo que o aluno use o material da aula anterior: "acessem esse material, estudem, examinem, tentem gravar, para que vocês tenham uma noção dos períodos e o que está acontecendo na Terra de Israel".
+No estudo anterior, montamos o relógio da criação: a semana, a lua, o sol e os meses. Use aquele material: estude, examine, tente gravar, para ter noção dos períodos e do que acontece na Terra de Israel em cada um deles. Agora vamos pôr as festas nesse relógio.
 
-Antes da primeira festa, uma analogia com o relógio: "a semana são os segundos, o mês são os minutos e o ano seriam as horas". "Uma analogia, obviamente, só para você entender, que é uma engrenagem espiritual que nós temos."
+Uma analogia para começar: **a semana são os segundos, o mês são os minutos e o ano são as horas.** É só uma analogia, para você entender que temos uma engrenagem espiritual, em que cada ciclo menor gira dentro de um maior.
 
-### 2. O Shabat: 7º dia da semana, em todas as estações (min 0 a 2)
+### 2. O Shabat: o sétimo dia, em todas as estações
 
-O slide "Sábado (Shabat), 7º dia da semana" traz Levítico 23.2-3: "Fala aos filhos de Israel e dize-lhes: As solenidades (מוֹעֲדַי) do Senhor, que convocareis, serão santas convocações; estas são as minhas solenidades: Seis dias trabalho se fará, mas o sétimo dia será o sábado do descanso, santa convocação; nenhum trabalho fareis; sábado do Senhor é em todas as vossas habitações." Embaixo: "Todas as estações (observado semanalmente)". "Literalmente, faça sol, faça chuva, Shabat é Shabat."
+Levítico 23.2-3: "Fala aos filhos de Israel, e dize-lhes: As solenidades do Senhor, que convocareis, serão santas convocações; estas são as minhas solenidades. Seis dias trabalho se fará, mas o sétimo dia será o sábado do descanso, santa convocação; nenhum trabalho fareis; sábado do Senhor é em todas as vossas habitações."
 
-Aqui o Rav confronta a primeira objeção: "muitas pessoas vão dizer que o Shabat não é para as nações, é somente para o povo judeu". A resposta vem do próprio versículo. O Eterno manda falar aos filhos de Israel que as solenidades "que vocês vão convocar são as **minhas** santas convocações". Logo, "essas santas convocações são do Criador dos céus e da terra e não necessariamente dos filhos de Israel, porque os filhos de Israel estão sendo convidados para essa santa convocação, mas as convocações pertencem ao Criador". O argumento é o pronome possessivo de *moadai*, "minhas solenidades", que a [[kb-calendario-biblico-aula-1-relogio-da-criacao|Aula 1]] já tinha destacado.
+O [[Shabat]] é o 7º dia da semana e vale **em todas as estações**, porque é observado semanalmente. Literalmente: faça sol, faça chuva, Shabat é Shabat.
 
-### 3. Pessach: 14º dia do primeiro mês (min 2 a 4)
+Muita gente diz que o Shabat não é para as nações, que é só para o povo judeu. Mas leia o versículo com atenção. O Eterno manda falar aos filhos de Israel que as solenidades que eles vão convocar são **"as minhas solenidades"**, *moadai* (מוֹעֲדַי), as **minhas** santas convocações (*mikra kodesh*, מִקְרָא קֹדֶשׁ). Essas santas convocações são do Criador dos céus e da terra, e não dos filhos de Israel. **Os filhos de Israel estão sendo convidados para elas, mas as convocações pertencem ao Criador** ([[Moedim]]).
 
-"Eu prefiro usar o termo *Pessach*, que dá um sentido mais profundo para a festa." O slide: "Páscoa (Pessach), 14º dia do primeiro mês. No mês primeiro, aos catorze do mês, pela tarde, é a páscoa do Senhor (Levítico 23.5). Primavera e lua cheia." A imagem é a de um homem passando o sangue no umbral da porta.
+### 3. Pessach: o 14º dia do primeiro mês
 
-O Rav reconstitui o primeiro Pessach, "ainda na terra de *Mitzrayim*": os israelitas pegavam um cordeiro ou um cabrito, que era imolado no 14º dia, à tarde, "por volta das 15 horas". O couro era removido, o sangue era passado no umbral das portas, e o animal era preparado para ser comido ao anoitecer. O detalhe do cômputo: "o cabrito é imolado no décimo quarto dia, mas ele vai ser comido no décimo quinto dia, porque quando anoitecer já é o décimo quinto dia". E é comido com os pães ázimos.
+Preferimos o nome *Pessach* a "Páscoa", porque ele dá um sentido mais profundo à festa ([[Pessach]]). Levítico 23.5: "No mês primeiro, aos catorze do mês, pela tarde, é a páscoa do Senhor."
 
-A amarração ao relógio: como a festa está ligada ao 14º dia, ela fica presa "a uma estação específica do ano e também a uma fase específica da lua". "O Pessach sempre acontece na primavera, em Israel, e na fase da lua cheia." Quando anoitece no Pessach, "é dia 15, que é o primeiro dia da lua cheia, onde a lua está mais intensa durante todo o mês".
+Volte ao primeiro Pessach, ainda na terra de *Mitzrayim*, o Egito. Cada família de Israel tomava um cordeiro ou um cabrito, que era imolado no 14º dia, à tarde, por volta das 15 horas. O couro era removido, o sangue era passado no umbral das portas, e o animal era preparado para ser comido ao anoitecer, com os pães ázimos ([[Corban Pessach]]).
 
-### 4. Chag HaMatzot: 15º ao 21º dia (min 4 a 5)
+Repare no cômputo: **o cordeiro é imolado no 14º dia, mas comido no 15º, porque, quando anoitece, já é o dia 15.** O dia bíblico começa ao pôr do sol.
 
-O Pessach é celebrado junto com o *Chag HaMatzot*, a festa dos pães ázimos, do 15º ao 21º dia: sete dias. "Do primeiro ao sétimo dia, eu sou totalmente proibido de ter *chametz* na minha casa." *Chametz*, explica, é levedo ou levedura: "qualquer levedura é proibido ter na minha casa". O texto, Levítico 23.6: "aos quinze dias deste mês é a festa dos pães ázimos do Senhor; sete dias comereis pães ázimos". O Rav corrige a tradução de passagem: "sete dias comereis *matzot*, na verdade, está no plural". Slide: "Ázimos (Matzot), 15º dia do primeiro mês. Primavera e lua cheia."
+Como a festa está presa ao dia 14, ela fica presa também a uma estação e a uma fase da lua: **o Pessach sempre acontece na primavera de Israel e na lua cheia.** Quando anoitece no Pessach, é dia 15, o primeiro dia da lua cheia, quando a lua está mais intensa em todo o mês.
 
-### 5. Bikurim: 16º dia do primeiro mês (min 5 a 6)
+### 4. Chag HaMatzot: do 15º ao 21º dia
 
-"Uma outra celebração que é extremamente importante": *Bikurim*, as primícias, no 16º dia. Levítico 23.10: "Quando houverdes entrado na terra que vos hei de dar, e fizerdes a sua colheita, então trareis um molho das primícias (*bikurim*) da vossa sega ao sacerdote." Slide: "Primícias (Bikurim), 16º dia do primeiro mês. Primavera."
+O Pessach é celebrado junto com *Chag HaMatzot*, a festa dos pães ázimos, do 15º ao 21º dia: sete dias. Do primeiro ao sétimo dia, é totalmente proibido ter ***chametz*** (חָמֵץ) em casa, isto é, levedo, levedura: nenhuma levedura pode ficar em casa ([[Chag HaMatzot]]).
 
-O resumo do bloco: Pessach na primavera e na lua cheia; Matzot a partir do 15º, na primavera e na lua cheia, por sete dias; as primícias também na primavera. "Essas três festas estão interligadas, então elas acontecem juntas num mesmo período." E uma promessa: essa ligação "fala sobre os tempos determinados, sobre a visitação do Eterno para com seu povo", o que ele explica "um pouquinho para frente".
+Levítico 23.6: "E aos quinze dias deste mês é a festa dos pães ázimos do Senhor; sete dias comereis pães ázimos." No hebraico está no plural: sete dias comereis ***matzot*** (מַצּוֹת). Festa de primavera e de lua cheia.
 
-### 6. Shavuot: cinquenta dias depois (min 6 a 7)
+### 5. Bikurim: o 16º dia do primeiro mês
 
-A festa das primícias "dá origem à contagem do *Omer*": sete semanas inteiras até [[Shavuot]], "ou Pentecostes, como é conhecido", cinquenta dias depois das primícias. Levítico 23.15-16: "contareis desde o dia seguinte ao sábado, desde o dia em que trouxerdes o molho da oferta movida; sete semanas (*shabatot*) inteiras serão". Slide: "Pentecostes (Shavuot), 50 dias após primícias. Final da primavera, início do verão." O Rav precisa: "especificamente aqui já é verão, no Shavuot, como nós mostramos ali no calendário".
+Outra celebração extremamente importante é ***Bikurim*** (בִּכּוּרִים), as primícias, no 16º dia. Levítico 23.10: "Quando houverdes entrado na terra, que vos hei de dar, e fizerdes a sua colheita, então trareis um molho das primícias da vossa sega ao sacerdote." Também na primavera ([[Bikurim]]).
 
-### 7. O intervalo e as três festas do sétimo mês (min 7 a 9)
+Junte as três: Pessach no dia 14, na primavera e na lua cheia; *Matzot* do 15 ao 21, na primavera e na lua cheia; *Bikurim* no 16, na primavera. **Essas três festas estão interligadas e acontecem juntas, num mesmo período.** E essa ligação fala dos tempos determinados, da visitação do Eterno ao seu povo, como veremos no próximo estudo.
 
-"Agora nós ficamos um período sem celebrações." Depois, no sétimo mês, "três celebrações muito intensas".
+### 6. Shavuot: cinquenta dias depois
 
-**Yom Teruá**, "conhecido também como Rosh Hashaná, o ano novo judaico, embora seja o sétimo mês". O Rav deixa a explicação para depois: "eu não vou explicar agora o motivo disso, mais para frente, em outros módulos, a gente fala um pouquinho". Levítico 23.24: "No mês sétimo, ao primeiro do mês, tereis descanso (*shabaton*), memorial com sonido de trombetas (*teruá*), santa convocação." Estação: outono. Lua: **nova**, "porque é o primeiro dia do mês, e o mês hebraico sempre começa com a fase da lua sempre sendo lua nova". Slide: "Trombetas (Yom Teruah), 1º dia do sétimo mês. Outono."
+A festa das primícias dá origem à contagem do ***Omer*** (עֹמֶר), o molho de cevada: sete semanas inteiras até [[Shavuot]], conhecido como Pentecostes, cinquenta dias depois das primícias. Levítico 23.15-16: "Depois para vós contareis desde o dia seguinte ao sábado, desde o dia em que trouxerdes o molho da oferta movida; sete semanas [*shabatot*] inteiras serão. Até ao dia seguinte ao sétimo sábado, contareis cinquenta dias."
 
-**Yom HaKipurim**, o dia das expiações, no 10º dia do sétimo mês. O Rav corrige a forma: "comumente a gente fala Yom Kippur, no singular, mas na Torá está escrito no plural mesmo, então é *Yom HaKipurim*". Levítico 23.27-28: "aos dez dias desse sétimo mês será o dia das expiações (*hakipurim*); tereis santa convocação, e afligireis as vossas almas… naquele mesmo dia nenhum trabalho fareis, porque é o dia da expiação, para fazer expiação por vós perante o Senhor vosso Deus." Estação: outono. Lua: "num período de transição", "ainda não chegou na lua cheia, porque a lua cheia vai ser na festa de Sucot".
+Shavuot cai no final da primavera e início do verão; mais precisamente, pelo calendário de Israel, já é verão.
 
-**Sucot**, "ou cabanas, como as pessoas conhecem", no 15º dia do sétimo mês, "é lua cheia, no anoitecer, e é a estação do outono". Levítico 23.34: "Aos quinze dias deste mês sétimo será a festa dos tabernáculos (*Chag Sucot*) ao Senhor por sete dias."
+### 7. O intervalo e as três festas do sétimo mês
 
-### 8. A soma: oito celebrações, compromissos com a humanidade (min 9 a 10)
+Depois de Shavuot vem um período sem celebrações. Então, no sétimo mês, três celebrações muito intensas.
 
-"Nós temos aqui as sete celebrações, oito com o Shabat, que é semanal, e sete celebrações anuais." Em ordem: Pessach, Chag HaMatzot, Bikurim, Shavuot, Yom Teruá ("ou Rosh Hashaná, é a mesma festa"), Yom HaKipurim e Sucot. E a definição que fecha a lista: "são compromissos que o Eterno tem para com a humanidade".
+**Yom Teruá**, conhecido também como Rosh Hashaná, o ano novo judaico, embora caia no sétimo mês (o motivo disso é tema de outros módulos). Levítico 23.24: "Fala aos filhos de Israel, dizendo: No mês sétimo, ao primeiro do mês, tereis descanso [*shabaton*], memória da jubilação [*teruá*], santa convocação." Cai no outono e na **lua nova**, porque é o primeiro dia do mês, e **o mês hebraico sempre começa com a lua nova** ([[Yom Teruá]], [[Shabbaton]]).
 
-O quadro que o Rav montou, festa por festa:
+**Yom HaKipurim**, o dia das expiações, no 10º dia do sétimo mês. Costuma-se dizer *Yom Kippur*, no singular, mas na Torá está escrito no plural: ***Yom HaKipurim*** (יוֹם הַכִּפֻּרִים), dia das expiações. Levítico 23.27-28: "Mas aos dez dias desse sétimo mês será o dia da expiação; tereis santa convocação, e afligireis as vossas almas; e oferecereis oferta queimada ao Senhor. E naquele mesmo dia nenhum trabalho fareis, porque é o dia da expiação, para fazer expiação por vós perante o Senhor vosso Deus." Outono, e a lua está em transição: ainda não chegou à cheia, que virá em Sucot ([[Yom Kippur]]).
+
+**Sucot**, a festa das cabanas, no 15º dia do sétimo mês: lua cheia ao anoitecer, outono. Levítico 23.34: "Aos quinze dias deste mês sétimo será a festa dos tabernáculos ao Senhor por sete dias" ([[Sucot]]).
+
+### 8. Oito celebrações, compromissos do Eterno com a humanidade
+
+Temos, portanto, sete celebrações anuais, e oito com o Shabat, que é semanal: Pessach, Chag HaMatzot, Bikurim, Shavuot, Yom Teruá (ou Rosh Hashaná, é a mesma festa), Yom HaKipurim e Sucot. **São compromissos que o Eterno tem com a humanidade.**
 
 | Festa | Data | Estação em Israel | Lua |
 |---|---|---|---|
@@ -119,62 +98,146 @@ O quadro que o Rav montou, festa por festa:
 | Yom HaKipurim | 10 do 7º mês | outono | em transição |
 | Sucot | 15 do 7º mês, por 7 dias | outono | cheia |
 
-### 9. A Shemitá: uma engrenagem acima (min 10 a 12)
+### 9. A Shemitá: uma engrenagem acima
 
-"Dessas celebrações, nós vamos então dar *start* para uma outra engrenagem, para ir para um outro período de contagem de tempo, que é muito importante": a [[Shemitá]], o ano sabático. Levítico 25.2-4: "Quando tiverdes entrado na terra, que eu vos dou, então a terra descansará um sábado ao Senhor. Seis anos semearás a tua terra, e seis anos podarás a tua vinha, e colherás os seus frutos. Porém ao sétimo ano haverá sábado de descanso (*Shabat Shabaton*) para a terra, um sábado ao Senhor; não semearás o teu campo nem podarás a tua vinha." Slide: "Shemitá (ano sabático). Todas as estações durante o ano sabático."
+Das festas, subimos para outra engrenagem, outro período de contagem do tempo, muito importante: a ***Shemitá*** (שְׁמִטָּה), o ano sabático ([[Shemitá]]). Levítico 25.2-4: "Quando tiverdes entrado na terra, que eu vos dou, então a terra descansará um sábado ao Senhor. Seis anos semearás a tua terra, e seis anos podarás a tua vinha, e colherás os seus frutos; porém ao sétimo ano haverá sábado de descanso para a terra, um sábado ao Senhor; não semearás o teu campo nem podarás a tua vinha." O ano sabático vale em todas as estações do ano.
 
-Como funcionava: o agricultor plantava do primeiro ao sexto ano. No sétimo não podia plantar: a terra descansava e "produziria por si só, de forma natural, sem a intervenção humana". Ele podia comer do que a terra dava, mas não podia recolher a colheita em celeiro. "Então ele teria que depender exclusivamente da provisão divina."
+Como funcionava: o agricultor plantava do primeiro ao sexto ano. No sétimo, não podia plantar: a terra descansava e produzia por si só, de forma natural, sem intervenção humana. Ele podia comer do que a terra dava, mas não podia recolher a colheita em celeiro. **Teria de depender exclusivamente da provisão divina.**
 
-### 10. As datas: a última e a próxima Shemitá (min 11 a 13)
+### 10. A última e a próxima Shemitá
 
-"Uma curiosidade que eu trago para vocês a respeito dos anos sabáticos, os que passaram e os próximos." O slide lista os anos hebraicos de 1º de Tishrei a 29 de Elul, com dois em destaque:
+Uma curiosidade sobre os anos sabáticos que passaram e os próximos. Os anos hebraicos vão de 1º de Tishrei a 29 de Elul:
 
 | Ano | De (1 Tishrei) | Até (29 Elul) |
 |---|---|---|
-| **5782** | 7 de setembro de 2021 | 25 de setembro de 2022 |
+| **5782** (sabático) | 7 de setembro de 2021 | 25 de setembro de 2022 |
 | 5783 | 26 de setembro de 2022 | 15 de setembro de 2023 |
 | 5784 | 16 de setembro de 2023 | 2 de outubro de 2024 |
 | 5785 | 3 de outubro de 2024 | 22 de setembro de 2025 |
 | 5786 | 23 de setembro de 2025 | 11 de setembro de 2026 |
 | 5787 | 12 de setembro de 2026 | 1 de outubro de 2027 |
 | 5788 | 2 de outubro de 2027 | 20 de setembro de 2028 |
-| **5789** | 21 de setembro de 2028 | 9 de setembro de 2029 |
+| **5789** (sabático) | 21 de setembro de 2028 | 9 de setembro de 2029 |
 | 5790 | 10 de setembro de 2029 | 27 de setembro de 2030 |
 
-5782 (setembro de 2021 a setembro de 2022) "foi ano sabático". Depois vêm seis anos, e "o próximo ano sabático acontece dia 21 de setembro de 2028 e vai até 9 de setembro de 2029". O Rav conta nos dedos de setembro de 2022 a setembro de 2028, seis anos, "e aí inicia o sétimo ano, que é um ano sabático".
+O ano 5782, de setembro de 2021 a setembro de 2022, foi ano sabático. Conte seis anos a partir de setembro de 2022, até setembro de 2028, e começa o sétimo: **a próxima Shemitá vai de 21 de setembro de 2028 a 9 de setembro de 2029.**
 
-Por que importa: "para quem conhece um pouquinho do calendário profético", essa informação "nos dá conhecimentos específicos sobre as festas bíblicas e sobre os tempos da visitação de Deus através do *Mashiach Yeshua* na sua primeira vinda e também para o seu retorno". Isso fica para a aula seguinte. "*Shalom, shalom!*"
-
----
-
-## Assinatura de ensino desta aula
-
-- **a) Abertura:** "*Shalom, shalom!* Bem-vindos a mais uma maravilhosa aula" (min 0), retomando o tema e repetindo o pedido de estudo do material da aula anterior.
-- **b) Ordem do raciocínio:** analogia do relógio → Shabat (com a objeção respondida) → as três festas da primavera, juntas → Shavuot pela contagem → o intervalo → as três de outono → a soma em lista → a engrenagem acima (Shemitá) → as datas reais → a ponte para a profecia. Cada festa segue a mesma ficha: nome, dia, versículo, estação, lua.
-- **c) Como lê o texto:** lê o versículo de Levítico 23 de cada festa no slide e corrige a tradução quando a forma hebraica diz mais: *matzot* no plural, *Yom HaKipurim* no plural, *moadai* com o possessivo. Prefere o nome hebraico ("eu prefiro usar o termo Pessach, que dá um sentido mais profundo").
-- **d) Perguntas:** "Quando que era feita essa degola do cabritinho?" (min 2); "E ele vai ser comido com o quê?" (min 3); "O *chametz* seria o quê?" (min 4); "E quando que acontece?" (min 8); "Qual é esse período?" (min 10).
-- **e) Transições e pedidos de atenção:** "Mas vamos continuar aqui" (min 0); "Vamos então aqui para a próxima celebração" (min 2); "Uma informação que é importante" (min 3); "Continuando, agora nós ficamos um período sem celebrações" (min 7); "só para você entender" (min 11); "Então, aqui uma informação importante" (min 12).
-- **f) Analogias:** o relógio em que a semana são os segundos, o mês os minutos e o ano as horas (min 0); "faça sol, faça chuva, Shabat é Shabat" (min 1).
-- **g) Como confronta um erro:** cita a objeção na boca de "muitas pessoas" ("o Shabat não é para as nações") e responde com o versículo lido devagar ("mas eu vejo aqui que o Eterno está dizendo"), apoiado numa palavra (*minhas* solenidades).
-- **h) Tom:** didático e econômico, de aula de calendário; o tom profético é reservado e adiado ("depois nós vamos explicar"; "isso é uma coisa que a gente vai ver no próximo módulo").
-- **i) Fechamento:** a curiosidade das datas da Shemitá como gancho para a aula seguinte, e "*Shalom, shalom!*", sem recapitulação.
-- **j) Novidade para a biblioteca de ensino:** a **ficha fixa por festa** (dia, versículo, estação e lua) como forma de ensinar um calendário; o **gancho de curiosidade com datas reais** (a próxima Shemitá em 2028) para abrir a aula seguinte; e o **adiamento declarado** de uma pergunta difícil (por que Rosh Hashaná cai no sétimo mês) para não sair da linha da aula.
+Para quem conhece um pouco do calendário profético, isso não é só curiosidade: dá conhecimentos específicos sobre as festas bíblicas e sobre os tempos da visitação de D'us por meio do *Mashiach* [[Yeshua]], na primeira vinda e no seu retorno. É o tema do próximo estudo.
 
 ---
 
-## Frases do Rav Yosef
+## Textos-base
 
-- [min 0] "A semana são os segundos, o mês são os minutos e o ano seriam as horas."
-- [min 1] "Literalmente, faça sol, faça chuva, Shabat é Shabat."
-- [min 2] "Os filhos de Israel estão sendo convidados para essa santa convocação, mas as convocações pertencem ao Criador dos céus e da terra."
-- [min 2] "Eu prefiro usar o termo Pessach, que dá um sentido mais profundo para a festa."
-- [min 3] "O cabrito é imolado no décimo quarto dia, mas ele vai ser comido no décimo quinto dia, porque quando anoitecer já é o décimo quinto dia."
-- [min 3] "O Pessach sempre acontece na primavera, em Israel, e na fase da lua cheia."
-- [min 6] "Essas três festas estão interligadas, então elas acontecem juntas num mesmo período."
-- [min 8] "O mês hebraico sempre começa com a fase da lua sempre sendo lua nova."
-- [min 8] "Comumente a gente fala Yom Kippur, no singular, mas na Torá está escrito no plural mesmo."
-- [min 10] "São compromissos que o Eterno tem para com a humanidade."
-- [min 11] "Então ele teria que depender exclusivamente da provisão divina."
+| Referência | O que diz | O que prova neste estudo |
+|---|---|---|
+| [[Levítico 23]].2-3 | "estas são as minhas solenidades… o sétimo dia será o sábado do descanso" | As festas e o Shabat pertencem ao Eterno; Israel é convidado |
+| Levítico 23.5 | "aos catorze do mês, pela tarde, é a páscoa do Senhor" | Data do Pessach |
+| Levítico 23.6 | "aos quinze dias… sete dias comereis pães ázimos" | *Chag HaMatzot*, do 15 ao 21 |
+| Levítico 23.10 | "trareis um molho das primícias da vossa sega ao sacerdote" | *Bikurim*, no dia 16 |
+| Levítico 23.15-16 | "sete semanas inteiras… contareis cinquenta dias" | A contagem do *Omer* até Shavuot |
+| Levítico 23.24 | "No mês sétimo, ao primeiro do mês… memória da jubilação" | Yom Teruá, na lua nova |
+| Levítico 23.27-28 | "aos dez dias desse sétimo mês será o dia da expiação" | Yom HaKipurim, no plural |
+| Levítico 23.34 | "Aos quinze dias deste mês sétimo será a festa dos tabernáculos" | Sucot, na lua cheia |
+| Levítico 25.2-4 | "ao sétimo ano haverá sábado de descanso para a terra" | A Shemitá |
+
+## Conceitos-chave
+
+- **Moadai (מוֹעֲדַי):** "minhas solenidades"; o possessivo mostra que as festas são do Eterno ([[Moedim]]).
+- **Mikra kodesh (מִקְרָא קֹדֶשׁ):** santa convocação.
+- **[[Chag HaMatzot]]:** a festa dos pães ázimos, do 15 ao 21 do primeiro mês, sem *chametz* em casa.
+- **[[Bikurim]] (בִּכּוּרִים):** as primícias, no dia 16 do primeiro mês; abrem a contagem do *Omer*.
+- **Omer (עֹמֶר):** o molho de cevada; a contagem de sete semanas, cinquenta dias, até Shavuot.
+- **Yom HaKipurim (יוֹם הַכִּפֻּרִים):** "dia das expiações", no plural, como está na Torá ([[Yom Kippur]]).
+- **[[Shabbaton]] (שַׁבָּתוֹן):** descanso solene.
+- **[[Shemitá]] (שְׁמִטָּה):** o ano sabático da terra, a cada sete anos.
+
+## Pontos essenciais
+
+1. Analogia do relógio espiritual: a semana são os segundos, o mês os minutos, o ano as horas.
+2. Levítico 23 chama as festas de *moadai*, "minhas solenidades": elas pertencem ao Criador.
+3. Israel é o convidado das santas convocações; por isso o Shabat não se restringe a um povo.
+4. O Shabat é o 7º dia da semana e vale em todas as estações.
+5. Pessach: dia 14 do primeiro mês, à tarde; primavera; lua cheia.
+6. O cordeiro era imolado por volta das 15 horas do dia 14 e comido no dia 15, porque ao anoitecer começa o novo dia.
+7. *Chag HaMatzot*: do 15 ao 21; proibido ter *chametz* em casa; "sete dias comereis *matzot*" (plural).
+8. *Bikurim*: dia 16 do primeiro mês, primavera.
+9. Pessach, Matzot e Bikurim estão interligadas e acontecem no mesmo período.
+10. Shavuot: cinquenta dias (sete semanas) depois de Bikurim, pela contagem do *Omer*; fim da primavera, início do verão.
+11. Depois de Shavuot há um período sem festas até o sétimo mês.
+12. Yom Teruá (Rosh Hashaná): dia 1 do sétimo mês; outono; lua nova.
+13. O mês hebraico sempre começa na lua nova.
+14. Yom HaKipurim: dia 10 do sétimo mês; outono; lua em transição; na Torá, no plural.
+15. Sucot: dia 15 do sétimo mês, por sete dias; outono; lua cheia.
+16. São sete celebrações anuais, oito com o Shabat: compromissos do Eterno com a humanidade.
+17. Shemitá: seis anos de plantio e um de descanso da terra (Levítico 25.2-4).
+18. No ano sabático podia-se comer do que a terra dava sozinha, mas não recolher em celeiro: dependência da provisão divina.
+19. O ano hebraico vai de 1º de Tishrei a 29 de Elul.
+20. A última Shemitá foi 5782 (7 de setembro de 2021 a 25 de setembro de 2022).
+21. A próxima Shemitá é 5789: de 21 de setembro de 2028 a 9 de setembro de 2029.
+
+## Leitura comum e correção
+
+| O que se costuma pensar | O que o texto mostra |
+|---|---|
+| O Shabat é só para o povo judeu | As solenidades são "minhas", do Eterno; Israel é o convidado (Levítico 23.2) |
+| As festas são "festas dos judeus" | São *moadai*, compromissos do Criador com a humanidade |
+| "Yom Kippur", no singular | A Torá diz *Yom HaKipurim*, "dia das expiações", no plural |
+| O cordeiro é comido no mesmo dia em que é morto | É imolado no dia 14 à tarde e comido no 15, que começa ao anoitecer |
+
+## Aplicação prática
+
+- [ ] Copiar a tabela das oito celebrações (dia, estação, lua) e mantê-la à vista.
+- [ ] Ler Levítico 23 inteiro marcando, em cada festa, a palavra "minhas" ou "do Senhor".
+- [ ] Conferir no céu a lua cheia da próxima noite de Pessach ou de Sucot.
+- [ ] Ler Levítico 25.1-7 e anotar o que a Shemitá pede de confiança na provisão.
+- [ ] Marcar na agenda 21 de setembro de 2028, o início da próxima Shemitá.
+- [ ] Seguir para a [[kb-calendario-biblico-aula-3-profecias-dos-moedim|aula 3]] (as profecias dos Moedim).
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. Que palavra de Levítico 23.2 mostra que as festas pertencem ao Eterno?
+   a) *Shabaton* · b) *Moadai*, "minhas solenidades" · c) *Teruá* · d) *Omer*
+   **Gabarito: b.**
+2. Em que dia e período o cordeiro do Pessach era imolado?
+   a) Dia 15, de manhã · b) Dia 14, à tarde · c) Dia 10, ao meio-dia · d) Dia 16, à noite
+   **Gabarito: b.**
+3. Em que fase da lua cai o Pessach?
+   a) Nova · b) Crescente · c) Cheia · d) Minguante
+   **Gabarito: c.**
+4. Quando é *Bikurim*?
+   a) Dia 14 do primeiro mês · b) Dia 16 do primeiro mês · c) Dia 1 do sétimo mês · d) Cinquenta dias depois de Pessach
+   **Gabarito: b.**
+5. Por que Yom Teruá cai na lua nova?
+   a) Porque é a festa da colheita · b) Porque é o primeiro dia do mês, e o mês hebraico começa na lua nova · c) Porque é celebrado à noite · d) Porque é ano sabático
+   **Gabarito: b.**
+6. Quantas celebrações há em Levítico 23 contando o Shabat?
+   a) Sete · b) Oito · c) Dez · d) Doze
+   **Gabarito: b.**
+7. O que era proibido no ano da Shemitá?
+   a) Comer o que a terra produzia · b) Plantar, podar e recolher em celeiro · c) Guardar o Shabat · d) Celebrar Sucot
+   **Gabarito: b.**
+8. Quando começa a próxima Shemitá?
+   a) 7 de setembro de 2021 · b) 12 de setembro de 2026 · c) 21 de setembro de 2028 · d) 10 de setembro de 2029
+   **Gabarito: c.**
+
+**Verdadeiro ou falso**
+
+9. O Shabat vale em todas as estações do ano. **Verdadeiro.**
+10. Na Torá, o dia das expiações está no singular, *Yom Kippur*. **Falso:** está no plural, *Yom HaKipurim*.
+11. Pessach, Matzot e Bikurim acontecem num mesmo período. **Verdadeiro.**
+12. Yom HaKipurim cai na lua cheia. **Falso:** a lua está em transição; a cheia vem em Sucot.
+13. Shavuot é contado cinquenta dias depois de Bikurim. **Verdadeiro.**
+
+**Dissertativas**
+
+14. Responda, pelo texto de Levítico 23.2-3, a quem diz que o Shabat é só para o povo judeu.
+    *Resposta esperada:* o Eterno manda dizer aos filhos de Israel que as solenidades que eles convocarão são "as minhas solenidades" (*moadai*). As santas convocações pertencem ao Criador dos céus e da terra; Israel é convidado a elas, não é o dono. O Shabat é a primeira delas.
+15. Explique como as festas estão presas ao relógio da criação, dando dois exemplos com estação e lua.
+    *Resposta esperada:* cada festa tem dia fixo no mês lunar, e o mês começa na lua nova; por isso a data determina a fase da lua, e o mês determina a estação de Israel. Exemplos: Pessach no dia 14 do primeiro mês, primavera e lua cheia; Yom Teruá no dia 1 do sétimo mês, outono e lua nova; Sucot no dia 15 do sétimo mês, outono e lua cheia.
+16. O que é a Shemitá e que lição ela ensina sobre a provisão?
+    *Resposta esperada:* é o ano sabático da terra (Levítico 25.2-4): seis anos de plantio e poda, e no sétimo a terra descansa. O agricultor não planta, não poda e não recolhe em celeiro; come só do que a terra produz por si. Ele depende exclusivamente da provisão divina. A última foi 5782 (2021-2022), e a próxima vai de 21 de setembro de 2028 a 9 de setembro de 2029.
 
 ---
 
@@ -207,22 +270,6 @@ Por que importa: "para quem conhece um pouquinho do calendário profético", ess
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **As festas são do Eterno.** *Moadai*, "minhas solenidades": Israel é o convidado, não o dono, e por isso o Shabat não se restringe a um povo.
-2. **Cada festa está presa ao relógio da criação.** Dia do mês, estação em Israel e fase da lua.
-3. **Pessach, Matzot e Bikurim formam um bloco.** Três festas na mesma semana, na primavera e na lua cheia.
-4. **O dia bíblico começa ao anoitecer.** O cordeiro morre no 14 e é comido no 15.
-5. **O mês começa na lua nova.** Por isso Yom Teruá cai na lua nova, e Pessach e Sucot, no dia 15, na lua cheia.
-6. **A Torá diz Yom HaKipurim, no plural.** Expiações.
-7. **A Shemitá é a engrenagem acima da semana.** Seis anos de trabalho, um de descanso e de dependência da provisão de D'us.
-8. **O calendário tem datas reais.** A última Shemitá foi 5782 (2021-2022), e a próxima é 5789 (setembro de 2028 a setembro de 2029).
-
-**Checklist de Aplicação**
-- [ ] Copiar a tabela das oito celebrações (dia, estação, lua) e mantê-la à vista.
-- [ ] Ler Levítico 23 inteiro marcando, em cada festa, a palavra "minhas" ou "do Senhor".
-- [ ] Conferir no céu a lua cheia da próxima noite de Pessach ou de Sucot.
-- [ ] Ler Levítico 25.1-7 e anotar o que a Shemitá pede de confiança na provisão.
-- [ ] Marcar na agenda 21 de setembro de 2028, o início da próxima Shemitá.
-- [ ] Seguir para a [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Aula 3]] (as profecias dos Moedim).
+Vídeo de 13 minutos, aula expositiva com uma ficha por festa nos slides (nome, dia, versículo de Levítico 23, estação e lua) e a tabela dos anos 5782 a 5790. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/calendario-aula-2-tempos-determinados.txt`. Onde cada parte está no vídeo: relógio e Shabat (min 0 a 2); Pessach, Matzot e Bikurim (min 2 a 6); Shavuot (min 6 e 7); festas do sétimo mês (min 7 a 9); a soma (min 9 e 10); a Shemitá e as datas (min 10 a 13).

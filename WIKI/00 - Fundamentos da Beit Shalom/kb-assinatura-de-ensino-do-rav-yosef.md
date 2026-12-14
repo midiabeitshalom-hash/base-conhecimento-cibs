@@ -212,6 +212,22 @@ Acrescentado a partir do módulo *Solenidades Bíblicas* ([[kb-solenidades-bibli
 - **"Dar nome aos bois":** sobrepõe a cerimônia de Azazel à visão do dragão preso no abismo (Aula 5).
 - **Notícias da semana como sinais**, sem marcar data: "não posso afirmar quando" (Aula 5).
 
+Acrescentado a partir do módulo *Kashrut* ([[kb-kashrut-aula-1-introducao-as-leis-alimentares|Aula 1]], [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Aula 2]], [[kb-kashrut-aula-3-tipos-de-abates|Aula 3]]):
+- **Kal vachomer com um objeto do Templo:** a Menorá do rosto, de sete hastes, e o azeite puro que a alimenta: "quanto mais o alimento do homem" (Aula 1).
+- **Sintoma do dia a dia como diagnóstico espiritual:** o bocejo na oração, o olho ardendo na leitura, "falta de potência no espírito" (Aula 1).
+- **Marco inegociável:** "o que a Torá proíbe é proibido; o que permite é permitido, ponto final; nenhum homem está autorizado a legislar" (Aula 1).
+- **Volta ao princípio para fundar uma lei prática:** "nós vamos voltar no princípio de todas as coisas", partindo de Bereshit (Aula 2).
+- **A pergunta tirada do número do texto:** sete casais de animais limpos contra um de impuros: "Se Noé comesse porco, o porco teria sido extinto… comia um cordeiro, sobravam seis" (Aula 2).
+- **Mostra a leitura sem cultura judaica e depois a desmonta:** "está vendo? podiam comer qualquer animal, está escrito", e logo volta a Gênesis 7 para corrigir (Aula 2).
+- **Analogias domésticas em série:** a laranja mordida com casca pelo filho de 3 anos ("a casca protege o fruto, não é alimento"); a criança de 1 ano que morde o amiguinho; o hálito de três dias antes de encontrar o cônjuge, para explicar a *tum'á*; a esmola ao mendigo que cheira mal, para separar receber de D'us de agradar a D'us (Aula 2).
+- **A parábola do sábio:** "o lobo que você alimentar é o que vai se fortalecer" (Aula 2).
+- **Responsabilidade interior:** "no judaísmo não culpamos nada externo… o responsável pelas nossas más inclinações somos nós mesmos" (Aula 2).
+- **O segredo que só a tradição traz:** os animais da arca eram filhotes, o leão com 20 kg em vez de 500 kg (Aula 2).
+- **Obediência antes da compreensão, em tom afetivo:** "se HaKadosh Baruch Hu falou que não gosta… não vou comer, não vou nem tocar… não vou nem questionar, vou obedecer" (Aula 2).
+- **Formato curto de estúdio com vídeos de comparação:** abre com "Shalom, bem-vindos a mais um trecho do nosso maravilhoso curso Judaísmo Messiânico na Prática", compara quatro abates (roça, frigorífico, pistola pneumática, *shechitá*) e fecha com "Shalom e nos vemos nas próximas aulas" (Aula 3).
+- **Honestidade sobre o que incomoda:** "é óbvio que é uma morte… não tem carinho, mas é a forma mais gentil" (Aula 3).
+- **Uma imagem visual para um versículo:** "no olho do animal uma lâmpada acesa, um brilho, e quando o sangue é drenado esse brilho apaga e a alma se esvai", ligada a Gênesis 9.4 (Aula 3).
+
 ---
 
 ## Glossário e Rede de Conexões

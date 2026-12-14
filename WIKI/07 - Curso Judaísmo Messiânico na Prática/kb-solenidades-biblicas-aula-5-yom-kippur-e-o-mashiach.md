@@ -16,164 +16,265 @@ knowledge_depth: exhaustive-academic
 
 # Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Solenidades Bíblicas · aula 5 de 5. Continua a [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|aula 4]] e fecha o módulo, que começou na [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|aula 1]].*
 
-**Tese Central:** as três festas de outono (*Yom Teruá* no dia 1, *Yom Kippur* no dia 10 e *Sucot* no dia 15 do sétimo mês) estão no Apocalipse, e quem as conhece lê o livro com outros olhos. As sete trombetas de Apocalipse 8 são o *Yom Teruá*, o dia do brado que acorda o povo para o arrependimento antes do perdão. O dragão preso no abismo por mil anos (Apocalipse 20.1-3) é o bode de *Azazel* levado ao deserto, e a primeira ressurreição (20.4-6) é o efeito de um "grande Yom Kippur para toda a humanidade": a morte é uma **prisão preventiva**, e quem é declarado inocente sai da prisão. Por isso a salvação de quem crê é, até lá, uma **liberdade condicional**, e não uma absolvição definitiva. O mesmo dia 10 do sétimo mês é o dia do *shofar* do **jubileu**, que perdoa as dívidas e devolve cada um à sua herança: Sha'ul esperava um jubileu final que devolveria a humanidade à herança, na ressurreição. Yeshua veio num ano de jubileu e libertou cativos; voltará nas festas de outono, num jubileu. E o "abrir e fechar de olhos" de 1 Coríntios 15.52 não é um piscar: abre os olhos quem estava dormindo. Antes da volta haverá um **despertar espiritual** no povo, como o das virgens prudentes.
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a aula 5, a última do módulo *Solenidades Bíblicas*, e responde à pergunta deixada na aula 4 ("se eu já tenho Yeshua, para que o Yom Kippur?"). Corrige três leituras comuns: o "fui perdoado" entendido como absolvição já definitiva, a volta do Mashiach "a qualquer momento, num piscar de olhos", e a ignorância do calendário que deixa a geração atual, como a da primeira vinda, sem "discernir este tempo".
-
-**Nível de Complexidade & Pré-requisitos:** intermediário. Pressupõe as aulas anteriores ([[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|aula 4]], com a última trombeta e as festas de outono). Ajuda conhecer [[Yom Kippur]], [[Azazel]], [[Yovel]] e a leitura em [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas]] e [[kb-quanto-tempo-ainda-temos-israel-ira-jubileu|Quanto tempo ainda temos]].
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Aula 5 do módulo *Solenidades Bíblicas* ([[Curso Judaísmo Messiânico na Prática]]).
-
-**Figuras bíblicas e históricas**
-- O [[Kohen Gadol]], o único homem que entrava no Santo dos Santos, no Yom Kippur.
-- [[Aharon HaKohen|Aharon]] e seus dois filhos (Nadav e Avihu), mortos ao oferecer fogo estranho (Levítico 10.1-2; 16.1-2).
-- [[Azazel]], o bode enviado ao deserto com os pecados do povo.
-- [[Yochanan HaShaliach]], que vê as trombetas e o dragão preso no Apocalipse.
-- [[HaSatan]], "o dragão, a antiga serpente", preso no abismo por mil anos.
-- [[Yeshua]], que veio num jubileu e voltará num jubileu, nas festas de outono.
-- [[João, o Imersor]], que da prisão pergunta "és tu aquele que havia de vir?".
-- [[Sha'ul HaShaliach]], que fala da "última trombeta".
-- As dez virgens da parábola (Mateus 25.1-13).
-
-**Escrituras (Torá · Nevi'im · Ketuvim · Berit Hadashah)**
-- Torá: Levítico 16 (o serviço do Yom Kippur, os dois bodes, a aspersão sete vezes sobre o propiciatório); Levítico 10.1-2 (o fogo estranho); [[Levítico 23|Levítico 23.24, 27-28, 34]] (*Yom Teruá*, *Yom Kippur*, *Sucot*); [[Levítico 25|Levítico 25.2-4 e 8-10]] (a *Shemitá* e o *Yovel*, o *shofar* no dia da expiação).
-- Berit Hadashah: Apocalipse 8.1-2 e 8.6 (o sétimo selo e as sete trombetas); Apocalipse 20.1-3 (o dragão preso no abismo); [[Apocalipse 20.4|Apocalipse 20.4-6]] (os tronos, os degolados, a primeira ressurreição); Mateus 11.2-5 (a pergunta de João e a resposta de Yeshua); Mateus 24.6-7 (guerras, rumores de guerras, fomes, pestes, terremotos); Lucas 12.54-56 ("como não sabeis discernir este tempo?"); 1 Coríntios 15.51-52 ("num abrir e fechar de olhos, ao som da última trombeta"); Mateus 25.5-6 ("tardando o esposo, tosquenejaram todas e adormeceram").
-
-**Literatura rabínica e judaica**
-- Os toques do *shofar* em *Yom Teruá*: *tekiá*, *shevarim*, *teruá* e a *tekiá guedolá*, o toque longo final, "conhecida como a última trombeta".
-- Comentaristas que dizem que o bode de *Azazel* era empurrado de um precipício (cf. Mishná, *Yoma* 6:6), enquanto o texto da Torá diz só que era levado e abandonado no deserto.
-- A "geração do calcanhar do Mashiach" (*ikveta diMeshicha*, cf. Mishná, *Sotá* 9:15), a geração que verá a volta.
-
-**Literatura do Segundo Templo e historiadores**
-- Sem referência específica citada.
-
-**Estudos acadêmicos e científicos**
-- Sem referência específica citada. Notícias citadas como sinais: o afundamento do solo numa região de Alagoas e a erupção de um vulcão na Europa inativo havia cerca de 800 anos.
-
-**Ferramentas e modelos conceituais**
-- **O Templo em duas salas:** o Lugar Santo (menorá, mesa dos 12 pães, altar de ouro do incenso) e o Santo dos Santos (a arca da aliança com as tábuas, a vara de Aharon e o pote de maná).
-- **A morte como prisão preventiva** e a fé como **liberdade condicional**, com a sentença do juiz no Yom Kippur.
-- **A semana de anos:** seis de plantio, um de descanso; sete *shemitot* até o ano 50.
-- **Piscar × abrir e fechar os olhos:** quem pisca está acordado; quem abre os olhos estava dormindo.
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Situar as três festas do sétimo mês (*Yom Teruá*, *Yom Kippur* e *Sucot*) e explicar por que é preciso conhecê-las para ler o Apocalipse.
+2. Descrever o serviço do *Yom Kippur* no Templo: as duas salas, o sumo sacerdote, os dois bodes e *Azazel*.
+3. Ligar Apocalipse 8 a *Yom Teruá* e Apocalipse 20 a *Yom Kippur* (o dragão preso como *Azazel* e a primeira ressurreição).
+4. Explicar a morte como prisão preventiva e a fé como liberdade condicional, respondendo "se já tenho Yeshua, para que o Yom Kippur?".
+5. Explicar a *Shemitá* e o *Yovel*, e as duas origens da "última trombeta": a *tekiá guedolá* de *Yom Teruá* e o *shofar* do jubileu no *Yom Kippur*.
+6. Explicar por que "abrir e fechar de olhos" não é piscar, e o que isso diz sobre o despertar antes da volta.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. As três festas do sétimo mês e o Apocalipse (min 0 e 1)
+### 1. As três festas do sétimo mês e o Apocalipse
 
-O Rav anuncia que vai "aprofundar um pouquinho como era o cerimonial" do Yom Kippur, "para entender o papel do Mashiach e os tempos proféticos do retorno do Mashiach para o final do tempo". **A sequência:** *Yom Teruá*, "o dia do brado, o dia do toque do *shofar*", no primeiro dia do sétimo mês; *Yom Kippur*, o dia do jejum e das expiações, no dia 10; e "cinco dias depois", *Sucot*, a festa das cabanas. "Essas três festas acontecem no mesmo mês, uma próxima à outra." E a regra: "quando eu vou para o livro de Apocalipse, eu vou ver essas festas. Mas **eu preciso primeiro conhecer as festas para entender o livro do Apocalipse**" ([[Yom Teruá]], [[Yom Kippur]], [[Sucot]]).
+Para entender o papel do Mashiach e os tempos proféticos da sua volta no fim dos tempos, é preciso aprofundar o cerimonial do *Yom Kippur*. Comece pela sequência das festas de outono, todas no sétimo mês e próximas umas das outras:
+- ***Yom Teruá***, o dia do brado, o dia do toque do *shofar*, no primeiro dia do mês ([[Yom Teruá]]);
+- ***Yom Kippur***, o dia do jejum e das expiações, no dia 10 ([[Yom Kippur]]);
+- e, cinco dias depois, ***Sucot***, a festa das cabanas, no dia 15 ([[Sucot]]).
 
-### 2. O serviço do Yom Kippur no Templo (min 1 a 5)
+Quem abre o livro do Apocalipse encontra essas festas lá dentro. Mas a ordem é esta: **primeiro é preciso conhecer as festas, para depois entender o Apocalipse.**
 
-A descrição está em Levítico 16. "No dia do Yom Kippur toda a nação parava": proibido trabalhar, "proibido fazer qualquer coisa", e havia um serviço no Templo, "o dia mais sagrado dos 365 dias do ano". "Todo serviço que acontece no Templo é sagrado. Porém o Yom Kippur é **sagrado do sagrado**."
+### 2. O Yom Kippur no Templo: sagrado do sagrado
 
-**Por quê:** o Templo tinha duas salas. No **Lugar Santo**, onde os sacerdotes entravam todos os dias para trabalhar (ofertas, incenso, troca dos pães), havia três móveis: "o candelabro de sete braços, a *menorá*; uma mesa com 12 pães, os pães das faces (na tradução, pães da proposição); e um altar de ouro para incenso", junto ao véu. Atrás do véu, o **Santo dos Santos**, com a arca da aliança, o *Aron HaBrit*, e dentro dela as tábuas do testemunho, a vara de Aharon e o pote de maná ([[Menorá]]).
+O serviço do *Yom Kippur* está descrito em Levítico 16. Nesse dia toda a nação parava: era proibido trabalhar e fazer qualquer coisa, e havia um serviço especial no Templo. Era o dia mais sagrado dos 365 dias do ano. Todo serviço no Templo é sagrado, mas o *Yom Kippur* é **sagrado do sagrado**.
 
-Os sacerdotes "não podiam entrar no Santo dos Santos a qualquer momento". Os dois filhos de Aharon "foram oferecer incenso com fogo estranho e morreram na presença de Hashem". Depois, em Levítico 16, vem a ordem: "fala a Aharon que não entre a qualquer momento no santuário… para que não morra". "Um único homem pode entrar, no dia do Yom Kippur: o sumo sacerdote." "Por isso esse dia é considerado mais sagrado do que todos os outros" ([[Kohen Gadol]], [[Aharon HaKohen]]).
+Por quê? Porque o Templo tinha duas salas. No **Lugar Santo**, onde os sacerdotes entravam todos os dias para trabalhar (ofertas, incenso, troca dos pães), havia três móveis: o candelabro de sete braços, a *menorá* ([[Menorá]]); uma mesa com doze pães, os "pães das faces" (na tradução, pães da proposição); e um altar de ouro para o incenso, junto ao véu. Atrás do véu ficava o **Santo dos Santos**, o *Kodesh HaKodashim* (קֹדֶשׁ הַקֳּדָשִׁים), com a arca da aliança, o *Aron HaBrit* (אֲרוֹן הַבְּרִית), e dentro dela as tábuas do testemunho, a vara de Aharon e o pote de maná.
 
-### 3. Os dois bodes e o bode expiatório (min 5 a 8)
+Os sacerdotes não podiam entrar no Santo dos Santos a qualquer momento. Os dois filhos de Aharon, Nadav e Avihu, ofereceram incenso com fogo estranho e morreram diante de Hashem (Levítico 10.1-2). Por isso Levítico 16.2 ordena: "Dize a Arão, teu irmão, que não entre no santuário em todo o tempo… para que não morra." Um único homem podia entrar ali, num único dia do ano: o sumo sacerdote, no *Yom Kippur* ([[Kohen Gadol]], [[Aharon HaKohen]]). Por isso esse dia é mais sagrado do que todos os outros.
 
-"De forma bem resumida": o sumo sacerdote tomava **dois bodes**. Um era sorteado para Hashem, outro para *Azazel*. O de Hashem era sacrificado, e o sacerdote entrava com o sangue no Santo dos Santos e o aspergia **sete vezes** sobre a tampa do propiciatório. Ao sair, punha a mão sobre a cabeça do bode vivo e fazia "a **transferência dos pecados** que estavam sobre a nação de Israel" para ele. "Um homem designado" o levava ao deserto, onde era abandonado. "Alguns comentaristas vão dizer que ele era empurrado de um precipício, mas no texto da Torá ele era levado para o deserto e lá ficava abandonado", "e os pecados do povo eram abandonados no deserto junto com aquele bode". "Daqui vem o termo **bode expiatório**: é quem recebeu a culpa" ([[Azazel]], [[Kapará]]).
+### 3. Os dois bodes e o bode expiatório
 
-Depois o sumo sacerdote "decretava sobre a nação de Israel que os pecados haviam sido perdoados", e o povo entrava num novo ano "com bons decretos, bons juízos, boas sentenças, boas colheitas". Cinco dias depois, *Sucot*: quatro dias para montar as cabanas e uma semana inteira morando na *sucá* (Levítico 23.34: "aos 15 dias deste mês sétimo será a festa das cabanas a Hashem, por sete dias").
+De forma resumida, o serviço era assim. O sumo sacerdote tomava **dois bodes** e lançava sortes: um para Hashem e outro para ***Azazel***. O de Hashem era sacrificado, e o sumo sacerdote entrava com o sangue no Santo dos Santos e o aspergia **sete vezes** sobre a tampa da arca, o propiciatório, a *kaporet* (כַּפֹּרֶת). Ao sair, punha as mãos sobre a cabeça do bode vivo e fazia **a transferência dos pecados** de toda a nação de Israel para ele. Um homem designado levava esse bode ao deserto e o abandonava ali. Alguns comentaristas dizem que ele era empurrado de um precipício (Mishná, *Yoma* 6:6), mas o texto da Torá diz apenas que era levado ao deserto e lá ficava abandonado, e com ele ficavam abandonados no deserto os pecados do povo. Daí vem a expressão **"bode expiatório"**: aquele que recebeu a culpa ([[Azazel]], [[Kapará]]).
 
-### 4. Apocalipse 8: as sete trombetas são o *Yom Teruá* (min 9 a 13)
+Em seguida o sumo sacerdote decretava sobre Israel que os pecados haviam sido perdoados, e o povo entrava num ano novo com bons decretos, bons juízos, boas sentenças e boas colheitas. Cinco dias depois vinha *Sucot*: quatro dias para montar as cabanas e uma semana inteira morando na *sucá*. "Aos quinze dias deste mês sétimo será a festa dos tabernáculos ao Senhor, por sete dias" (Levítico 23.34).
 
-"Quem tiver a Bíblia fácil, no celular ou no computador, abra comigo": Apocalipse 8.1-2. "E havendo aberto o sétimo selo, fez-se silêncio no céu quase por meia hora. E vi os sete anjos que estavam diante de Deus, e foram-lhes dadas sete trombetas." **A tradução:** "a palavra anjo é também uma palavra errada, porque no hebraico é *malach*, e *malach* deveria ter sido traduzido para **mensageiros**". "Aqui eu já começo a fazer uma conexão: a próxima festa é a festa da trombeta, e no Apocalipse eu vejo sete mensageiros recebendo sete trombetas." Quando eles tocam, vêm catástrofes, juízos, "sentenças sendo derramadas sobre a humanidade, **que é o significado do Yom Teruá**": "o dia do brado, o dia em que a trombeta é tocada para que o povo desperte. Acorde para quê? Para **arrependimento**, porque dez dias depois vem o Yom Kippur, quando os que têm arrependimento vão ter os pecados perdoados" ([[Teshuvá]]). Versículo 6: "e os sete anjos que tinham as sete trombetas prepararam-se para tocá-las."
+### 4. Apocalipse 8: as sete trombetas e o Yom Teruá
 
-### 5. Por que "a última trombeta": os toques do *shofar* (min 13 e 14)
+Abra Apocalipse 8.1-2: "E, havendo aberto o sétimo selo, fez-se silêncio no céu quase por meia hora. E vi os sete anjos, que estavam diante de Deus, e foram-lhes dadas sete trombetas."
 
-"Quando Sha'ul escreveu a sua carta, Yochanan ainda não tinha tido essa visão. Só que Sha'ul já fala que a volta do Mashiach vai ser **no toque da última trombeta**. Por inferência: tem mais de uma trombeta que vai ser tocada. De onde ele tirou isso? Novamente, das festas bíblicas." Em *Yom Teruá* há quatro tipos de toque: "*teruá*, *shevarim*, *tekiá*", "três toques, e depois a ***tekiá guedolá***, que é a última trombeta, um toque mais longo. É desse contexto que Sha'ul está tirando essa informação" ([[Shofar]]).
+Uma correção de tradução: "anjo", no hebraico, é *malach* (מַלְאָךְ), e *malach* deveria ser traduzido por **"mensageiro"**. E a conexão salta aos olhos: a próxima festa do calendário é a festa da trombeta, e no Apocalipse aparecem sete mensageiros recebendo sete trombetas. "E os sete anjos, que tinham as sete trombetas, prepararam-se para tocá-las" (Apocalipse 8.6). Quando tocam, vêm catástrofes, juízos, sentenças derramadas sobre a humanidade.
 
-### 6. Apocalipse 20: o bode de Azazel e a primeira ressurreição (min 14 a 18)
+Esse é o significado de *Yom Teruá*: o dia do brado, o dia em que o *shofar* é tocado para que o povo desperte. Desperte para quê? **Para o arrependimento**, porque dez dias depois vem o *Yom Kippur*, quando os que se arrependeram têm os pecados perdoados ([[Teshuvá]]).
 
-Depois do *Yom Teruá*, o Yom Kippur, "o perdão das pessoas acontece". Apocalipse 20.1-3: "vi descer do céu um anjo que tinha a chave do abismo e uma grande cadeia na sua mão. Ele prendeu o dragão, a antiga serpente, que é o diabo e Satanás, e o amarrou por mil anos, e o lançou no abismo… para que não mais engane as nações até que os mil anos se acabem". "Já vamos dar nome aos bois, como diz o linguajar popular": "**não é exatamente a mesma coisa que vemos com o bode de Azazel?** Ele está sendo tirado, amarrado e levado para um lugar ermo, afastado. Aqui, *HaSatan* está sendo aprisionado no abismo" ([[HaSatan]]).
+### 5. A última trombeta: a tekiá guedolá
 
-Versículos 4 a 6: "vi tronos… e as almas daqueles que foram degolados pelo testemunho de Yeshua e pela palavra de Deus, e que não adoraram a besta nem a sua imagem, nem receberam o sinal… e viveram e reinaram com o Mashiach durante mil anos. Bem-aventurado e santo aquele que tem parte na primeira ressurreição; sobre estes não tem poder a segunda morte." "Que celebração é essa? Yom Kippur. Porque no Yom Kippur acontece o perdão de todos os pecados da nação", "e as pessoas que estão mortas estão ressuscitando" ([[Apocalipse 20.4]], [[Primeira Ressurreição]], [[Reino Messiânico]], [[Marca da Besta]]).
+Quando Sha'ul escreveu as suas cartas, Yochanan ainda não tinha tido a visão do Apocalipse ([[Yochanan HaShaliach]]). Mesmo assim, Sha'ul já dizia que a volta do Mashiach seria **"ao som da última trombeta"** (1 Coríntios 15.52). Por inferência, se há uma última, há mais de uma trombeta a ser tocada. De onde ele tirou isso? Novamente, das festas bíblicas ([[Sha'ul HaShaliach]]).
 
-### 7. A morte é prisão preventiva; a fé é liberdade condicional (min 18 a 21)
+Em *Yom Teruá* há quatro tipos de toque do *shofar*: *tekiá*, *shevarim* e *teruá*, e depois deles a ***tekiá guedolá*** (תְּקִיעָה גְּדוֹלָה), o grande toque longo, que fecha a série e é conhecido como **a última trombeta**. É desse contexto que Sha'ul tira a sua linguagem ([[Shofar]]).
 
-**Por que ressuscitam:** "se o pecado foi totalmente removido, se houve a expiação", não há razão para que a pessoa "santa, remida, com boas obras, pela *emuná* no Mashiach Yeshua" continue presa, "**porque a morte é uma prisão, uma prisão provisória**. Todas as pessoas que morrem estão numa prisão preventiva." "Nem todo mundo que morre vai ressuscitar para a vida eterna, vocês concordam?" Mas "todas as pessoas que morrem estão aprisionadas no mundo dos mortos até hoje. **O único que foi ao mundo dos mortos e voltou é o Mashiach**" ([[Sheol]], [[Emuná]]). "Neste dia específico, que é **um grande Yom Kippur para toda a humanidade**, os pecados que foram expiados vão ser removidos." "Imagina que a pessoa está presa e sai a sentença do juiz: ele é inocente. Essas pessoas inocentadas vão continuar na prisão ou vão sair imediatamente?"
+### 6. Apocalipse 20: o bode de Azazel e a primeira ressurreição
 
-**A objeção da aula 4, respondida:** "Rabi, mas Yeshua não já morreu há dois mil anos, e eu ouvi a vida inteira que fui perdoado?" "Quando você recebe o sacrifício do Mashiach para os seus pecados, **você está numa liberdade condicional. Você ainda não foi inocentado.** Está numa liberdade provisória. Se a pessoa em liberdade condicional cometer um crime grave, o que acontece? Está presa de novo, e agora com reincidência." "Se a pessoa que foi liberta pela *emuná* no Mashiach voltar a ter uma prática de pecado, ela continua salva? Esse é o ponto." "**O decreto que vai vir dos céus para perdão ou condenação vai acontecer no Yom Kippur**", nesse Yom Kippur que Yochanan vê: "as almas dos que têm a *emuná* em Yeshua estão sendo inocentadas e ganham o direito da ressurreição".
+Depois de *Yom Teruá* vem o *Yom Kippur*, o dia do perdão. Leia Apocalipse 20.1-3: "E vi descer do céu um anjo, que tinha a chave do abismo, e uma grande cadeia na sua mão. Ele prendeu o dragão, a antiga serpente, que é o Diabo e Satanás, e amarrou-o por mil anos. E lançou-o no abismo, e ali o encerrou, e pôs selo sobre ele, para que mais não engane as nações, até que os mil anos se acabem."
 
-### 8. Duas festas para um mesmo evento: a trombeta e a ressurreição (min 21 e 22)
+Vamos dar nome aos bois, como se diz popularmente: **não é exatamente o que acontece com o bode de *Azazel*?** Ele é tirado do meio do povo, amarrado e levado a um lugar ermo e afastado. Aqui, *HaSatan* é aprisionado no abismo ([[HaSatan]]).
 
-"Eu estou dizendo, então, que a ressurreição dos mortos vai acontecer na festa de Yom Kippur. Só que a volta do Mashiach tem que acontecer junto com a ressurreição dos mortos", porque Sha'ul diz que, ao som da última trombeta, "os mortos ressuscitarão incorruptíveis". "Ele está dizendo que a volta é com a trombeta, mas a ressurreição eu estou dizendo que acontece no Yom Kippur. **Então eu tenho aqui duas festas.**" É para isso que serve a próxima peça: "a *Shemitá* e o jubileu, que vão ajudar a entender o calendário profético de Hashem".
+Continue nos versículos 4 a 6: "E vi tronos; e assentaram-se sobre eles, e foi-lhes dado o poder de julgar; e vi as almas daqueles que foram degolados pelo testemunho de Yeshua, e pela palavra de Deus, e que não adoraram a besta, nem a sua imagem, e não receberam o sinal em suas testas nem em suas mãos; e viveram, e reinaram com Mashiach durante mil anos… Esta é a primeira ressurreição. Bem-aventurado e santo aquele que tem parte na primeira ressurreição; sobre estes não tem poder a segunda morte" ([[Apocalipse 20.4]], [[Primeira Ressurreição]], [[Reino Messiânico]], [[Marca da Besta]]).
 
-### 9. A *Shemitá* e o *Yovel* (min 23 a 28)
+Que celebração é essa? *Yom Kippur*. No *Yom Kippur* acontece o perdão de todos os pecados da nação, e aqui os mortos estão ressuscitando.
 
-Levítico 25.2-4: "quando tiverdes entrado na terra que eu vos dou, a terra descansará um *shabat* a Hashem. Seis anos semearás… porém o sétimo ano será *shabat shabaton*, descanso para a terra." Levítico 25.8-10: "contarás sete semanas de anos, sete vezes sete anos, 49 anos. No mês sétimo, aos dez do mês, farás passar o *shofar*; no dia da expiação fareis passar o *shofar* por toda a vossa terra, e santificareis o ano quinquagésimo, e apregoareis liberdade na terra a todos os seus moradores. Ano de jubileu vos será: tornareis cada um à sua possessão e à sua família" ([[Levítico 25]], [[Shemitá]], [[Yovel]]).
+### 7. A morte é prisão preventiva
 
-O agricultor plantava seis anos e no sétimo a terra de Israel repousava: "isso é conhecido como o ano sabático". Sete ciclos de seis mais um ("repousou a terra um… dois… três…") até o ano 50. **O exemplo de hoje:** alguém que, nesses 50 anos, "contraiu dívidas, está devendo no banco, perdeu a terra, gastou a herança da família", e trabalha como servo do credor, "porque naquela época, quando você tinha uma dívida e não podia pagar, virava escravo do credor". No jubileu "vai tocar uma trombeta, só que **diferente da trombeta da festa das trombetas**": esta toca todo ano no dia 1 do sétimo mês; a do jubileu, "de 50 em 50 anos, no dia 10 do sétimo mês, no dia do Yom Kippur". O propósito: "**perdão das dívidas, e as pessoas voltam para a sua herança**". "*Ma'urachem?* Ok."
+Por que eles ressuscitam? Se o pecado foi totalmente removido, se houve a expiação, não há razão para que a pessoa santa, remida, com boas obras, pela *emuná* (אֱמוּנָה), a fé, no Mashiach Yeshua, continue presa ([[Emuná]]). Porque **a morte é uma prisão, uma prisão provisória**: todas as pessoas que morrem estão numa prisão preventiva.
 
-### 10. A última trombeta é a do jubileu (min 28 e 29)
+Nem todo mundo que morre vai ressuscitar para a vida eterna. Mas todos os que morreram estão aprisionados no mundo dos mortos até hoje ([[Sheol]]). **O único que foi ao mundo dos mortos e voltou é o Mashiach.**
 
-"Quando Sha'ul HaShaliach vai falar da última trombeta, **é dessa trombeta que ele está falando, da trombeta que é tocada no jubileu**. Ele entendia que teria, no tempo do fim, um jubileu eterno que perdoaria todas as dívidas que a humanidade contraiu." Perdoadas as dívidas, a humanidade volta "para a sua herança, para as suas famílias": "vai acontecer a ressurreição dos mortos. Quando? **Em um jubileu.**" Assim as duas festas se encontram: o *shofar* do jubileu soa no Yom Kippur.
+Nesse dia específico, que será **um grande *Yom Kippur* para toda a humanidade**, os pecados que foram expiados serão removidos. Imagine alguém preso preventivamente quando sai a sentença do juiz: inocente. A pessoa inocentada continua na prisão ou sai imediatamente? Sai. É a primeira ressurreição.
 
-### 11. Yeshua veio num jubileu e voltará num jubileu (min 29 a 31)
+### 8. A fé é liberdade condicional
 
-"Quando o Messias esteve aqui, era um período de jubileu. Quando ele foi fazer a imersão, era o ano 49; no ano seguinte, o ano 50" ("não de contagem de calendário, estou falando do jubileu"). "Como era ano de jubileu, o que o Messias fez com as pessoas oprimidas, abatidas e escravizadas? Faz sentido agora o porquê? Deu vista ao cego, curou os enfermos, libertou os oprimidos." Quando João, preso, manda perguntar "és tu aquele que havia de vir, ou devemos esperar outro?", Yeshua responde: "os cegos veem, os coxos andam, os leprosos são purificados, e aos pobres é anunciado o evangelho do reino" (Mateus 11.2-5) ([[João, o Imersor]]). **O resumo:** veio na primavera (Pessach, *Matzot*, *Bikurim* e o Ruach em Shavuot); "quando ele vai retornar? Nas festas de outono, trombeta, Kippur e tabernáculos, **num jubileu**. Faz mais sentido agora, sim ou não?"
+E aqui está a resposta à pergunta que ficou da [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|aula 4]]: "Mas Yeshua já não morreu há dois mil anos? Ouvi a vida inteira que fui perdoado. Para que o *Yom Kippur*?"
 
-### 12. Os sinais e o tempo que resta (min 31 a 33)
+Quando você recebe o sacrifício do Mashiach pelos seus pecados, **você está em liberdade condicional. Você ainda não foi inocentado.** Está numa liberdade provisória. E se uma pessoa em liberdade condicional comete um crime grave, o que acontece? Volta para a prisão, e agora com reincidência. Se quem foi liberto pela *emuná* no Mashiach volta à prática do pecado, continua salvo? Esse é o ponto.
 
-"Já fazem dois mil anos que ele veio. Eu particularmente não acredito que exista muito mais tempo pela frente para a consumação dos séculos e o retorno glorioso de Yeshua HaMashiach, para ressuscitar os mortos, estabelecer o reino messiânico sobre a terra e reinar sobre todas as nações de Jerusalém, **que vai ser a capital mundial do reino messiânico**." "Eu não posso afirmar quando vai ser, mas posso ver as evidências e os sinais": "guerras e rumores de guerras, terremotos, pestes, fome. Se você olhar o noticiário, é só o que vai ver." "Terremotos numa escala nunca vista"; "uma região de Alagoas que está afundando: nunca vi uma história como essa"; "na Europa, um vulcão que entrou em erupção depois de 800 anos sem atividade". "Os sinais estão aí."
+**O decreto dos céus, de perdão ou de condenação, acontece no *Yom Kippur*.** É esse *Yom Kippur* que Yochanan vê: as almas dos que têm *emuná* em Yeshua são inocentadas e ganham o direito à ressurreição.
 
-### 13. Lucas 12: a geração que não discerne o tempo (min 33 a 35)
+### 9. Um problema: duas festas para um mesmo evento
 
-Voltando "ao texto do começo", Lucas 12.54-56: "quando vedes a nuvem que vem do ocidente, logo dizeis: lá vem chuva… Hipócritas, sabeis discernir a face da terra e do céu; **como não sabeis então discernir este tempo?**" "O que aconteceu com a geração de Yeshua na primeira vinda vai se repetir com a geração que vai ver a sua volta. A geração que viu a primeira vinda não entendeu o tempo que estava vivendo." "A nossa geração, que eu acredito que é **a geração do calcanhar do Mashiach**, que vai ver o retorno do Mashiach, também está perdida no calendário: não conhece as festas, não conhece as celebrações, não sabe os estágios da redenção." "E aí o pessoal fica: pode ser a qualquer momento, a qualquer hora, de qualquer forma. Pode ser num piscar de olhos. Quem já ouviu isso?"
+Se a ressurreição dos mortos acontece no *Yom Kippur*, há uma dificuldade, porque a volta do Mashiach tem de acontecer junto com a ressurreição. Sha'ul diz que, ao som da última trombeta, "os mortos ressuscitarão incorruptíveis". A trombeta aponta para *Yom Teruá*; a ressurreição, para o *Yom Kippur*. **Temos aqui duas festas.** A peça que resolve a questão é a *Shemitá* e o jubileu, que ajudam a entender o calendário profético de Hashem.
 
-### 14. Abrir e fechar de olhos não é piscar (min 35 a 38)
+### 10. A Shemitá e o Yovel
 
-1 Coríntios 15.51-52: "como é um piscar de olhos? Você fecha o olho e abre. Não é o que está escrito. Está escrito: **num abrir e fechar de olhos**", e não "num fechar e abrir". "Qual é a diferença? É simples: **quem pisca está acordado; quem abre é porque estava dormindo.** O que ele está dizendo é que, quando for o tempo da volta do Mashiach, o povo estará dormindo. Por isso vai abrir e fechar os olhos, que é o que você faz quando acorda." "Agora faz todo sentido com a parábola das virgens": "tardando o esposo, tosquenejaram todas e adormeceram. E ouviu-se uma voz: aí vem o noivo. E elas despertaram" (Mateus 25.5-6).
+Levítico 25.2-4: "Quando tiverdes entrado na terra, que eu vos dou, então a terra descansará um sábado ao Senhor. Seis anos semearás a tua terra… Porém ao sétimo ano haverá sábado de descanso [*shabat shabaton*] para a terra." O agricultor plantava seis anos e, no sétimo, a terra de Israel repousava. É o ano sabático, a ***Shemitá*** (שְׁמִטָּה) ([[Shemitá]]).
 
-**O fecho:** "quando estiver perto da volta dele, **vai acontecer um despertar espiritual no seu povo**, nas virgens prudentes. Os olhos vão ser abertos, e o povo de Hashem vai ter mais entendimento da palavra, mais desejo de se santificar, mais desejo de estudar e de aprofundar no conhecimento das Escrituras Sagradas. Vocês conseguem compreender, sim ou não? Ok? *Baruch Hashem*?"
+Levítico 25.8-10: "Também contarás sete semanas de anos, sete vezes sete anos… quarenta e nove anos. Então no mês sétimo, aos dez do mês, farás passar a trombeta [o *shofar*] do jubileu; no dia da expiação fareis passar a trombeta por toda a vossa terra. E santificareis o ano quinquagésimo, e apregoareis liberdade na terra a todos os seus moradores; ano de jubileu vos será, e tornareis, cada um à sua possessão, e cada um à sua família" ([[Levítico 25]], [[Yovel]]).
+
+Conte: a terra repousou uma vez, duas, três… sete ciclos de seis anos de plantio e um de descanso, até chegar ao ano 50, o ***Yovel*** (יוֹבֵל), o jubileu.
+
+Pense num exemplo de hoje. Alguém que, nesses cinquenta anos, contraiu dívidas, está devendo no banco, perdeu a terra, gastou a herança da família. Naquela época, quem tinha uma dívida e não podia pagar virava servo do credor. No jubileu toca um *shofar*, **diferente do *shofar* da festa das trombetas**: aquele toca todo ano no dia 1 do sétimo mês; o do jubileu toca de cinquenta em cinquenta anos, **no dia 10 do sétimo mês, no dia do *Yom Kippur***. E quando ele toca há **perdão das dívidas, e as pessoas voltam para a sua herança**.
+
+### 11. A última trombeta é também a do jubileu
+
+Quando Sha'ul fala da última trombeta, **fala também da trombeta tocada no jubileu**. Ele entendia que, no tempo do fim, haveria um jubileu eterno que perdoaria todas as dívidas que a humanidade contraiu. Perdoadas as dívidas, a humanidade volta para a sua herança e para as suas famílias: é a ressurreição dos mortos. Quando? **Num jubileu.** Assim as duas festas se encontram, porque o *shofar* do jubileu soa no *Yom Kippur*.
+
+São duas leituras da mesma expressão, e as duas vêm das festas: a "última trombeta" é a *tekiá guedolá* que encerra os toques de *Yom Teruá*, e é também o *shofar* do jubileu, tocado no *Yom Kippur*, que proclama liberdade e devolve cada um à sua herança.
+
+### 12. Yeshua veio num jubileu e voltará num jubileu
+
+Quando o Mashiach esteve aqui, era um período de jubileu: quando Ele foi imerso, era o ano 49 do ciclo, e o ano seguinte foi o ano 50 (na contagem do jubileu, e não do calendário). Por ser ano de jubileu, o que o Mashiach fez com os oprimidos, os abatidos e os escravizados? Deu vista aos cegos, curou os enfermos, libertou os oprimidos. Quando [[João, o Imersor]], preso, mandou perguntar "És tu aquele que havia de vir, ou esperamos outro?", Yeshua respondeu: "Os cegos veem, e os coxos andam; os leprosos são limpos, e os surdos ouvem; os mortos são ressuscitados, e aos pobres é anunciado o evangelho" (Mateus 11.2-5).
+
+O resumo de todo o módulo: o Mashiach veio na primavera, em Pessach, *Matzot* e *Bikurim*, e derramou o *Ruach* em Shavuot. Quando voltará? Nas festas de outono, trombeta, *Kippur* e tabernáculos, **num jubileu** ([[Moedim]]).
+
+### 13. Os sinais e o tempo que resta
+
+Já se passaram dois mil anos desde a sua vinda. Nós não acreditamos que reste muito tempo para a consumação dos séculos e o retorno glorioso de Yeshua HaMashiach, para ressuscitar os mortos, estabelecer o reino messiânico sobre a terra e reinar sobre todas as nações a partir de Jerusalém, **que será a capital mundial do reino messiânico**.
+
+Não podemos afirmar quando será, mas podemos ver as evidências e os sinais de Mateus 24.6-7: guerras e rumores de guerras, fomes, pestes e terremotos. Basta olhar o noticiário: terremotos numa escala nunca vista; uma região de Alagoas afundando, algo sem precedente; na Europa, um vulcão que entrou em erupção depois de cerca de 800 anos sem atividade. Os sinais estão aí.
+
+### 14. Lucas 12: a geração que não discerne o tempo
+
+Lucas 12.54-56: "Quando vedes a nuvem que vem do ocidente, logo dizeis: Lá vem chuva, e assim sucede… Hipócritas, sabeis discernir a face da terra e do céu; **como não sabeis então discernir este tempo?**"
+
+O que aconteceu com a geração da primeira vinda vai se repetir com a geração que verá a volta. A geração que viu a primeira vinda não entendeu o tempo que estava vivendo. A nossa geração, que acreditamos ser **a geração do "calcanhar do Mashiach"**, a *ikveta diMeshicha* (עִקְבְתָא דִמְשִׁיחָא) de que fala a Mishná (*Sotá* 9:15), a que verá o retorno, também está perdida no calendário: não conhece as festas, não conhece as celebrações, não sabe os estágios da redenção. E então se repete: "pode ser a qualquer momento, a qualquer hora, de qualquer forma, num piscar de olhos". Quem nunca ouviu isso?
+
+### 15. Abrir e fechar de olhos não é piscar
+
+Leia com atenção 1 Coríntios 15.51-52: "Eis que vos digo um mistério: Na verdade, nem todos dormiremos, mas todos seremos transformados; num momento, **num abrir e fechar de olhos**, ante a última trombeta."
+
+Como é um piscar de olhos? Você fecha o olho e abre. Mas não é isso que está escrito. Está escrito "abrir e fechar", e não "fechar e abrir". Qual é a diferença? É simples: **quem pisca está acordado; quem abre os olhos é porque estava dormindo.** O texto está dizendo que, no tempo da volta do Mashiach, o povo estará dormindo, e por isso vai abrir e fechar os olhos, que é o que fazemos ao acordar.
+
+Agora a parábola das dez virgens faz todo o sentido: "E, tardando o esposo, tosquenejaram todas, e adormeceram. Mas à meia-noite ouviu-se um clamor: Aí vem o esposo, saí-lhe ao encontro" (Mateus 25.5-6). E elas despertaram.
+
+Quando a volta estiver perto, **haverá um despertar espiritual no povo de D'us**, nas virgens prudentes. Os olhos serão abertos, e o povo de Hashem terá mais entendimento da palavra, mais desejo de se santificar, mais desejo de estudar e de se aprofundar no conhecimento das Escrituras Sagradas.
 
 ---
 
-## Assinatura de ensino desta aula
+## Textos-base
 
-- **a) Abertura:** anuncia o objetivo da aula em uma frase ("vou aprofundar como era o cerimonial… para entender o papel do Mashiach e os tempos proféticos do retorno", min 0) e retoma a sequência das três festas de outono.
-- **b) Ordem do raciocínio:** as três festas do sétimo mês → o serviço do Templo (duas salas, um só homem, um só dia) → os dois bodes → Apocalipse 8 e o *Yom Teruá* → a *tekiá guedolá* → Apocalipse 20 e *Azazel* → a morte como prisão preventiva → a liberdade condicional → o problema das duas festas → *Shemitá* e *Yovel* → a última trombeta como a do jubileu → Yeshua no jubileu → os sinais → Lucas 12 → o abrir e fechar de olhos → o despertar.
-- **c) Como lê o texto:** pede que a turma abra a Bíblia ("no celular ou no computador") e lê pondo a festa ao lado ("quais são as três festas que a gente está estudando hoje?"). Corrige a tradução no meio da leitura (*malach* = mensageiro) e **lê a ordem exata das palavras** ("abrir e fechar", e não "fechar e abrir").
-- **d) Perguntas:** pede que a turma lembre o que ele ensinou ("vocês lembram o que eu falei? O que acontecia?", min 15); faz a pergunta de bom senso que fecha o argumento ("essas pessoas inocentadas vão continuar na prisão ou vão sair?", min 19; "ela continua salva?", min 20).
-- **e) Transições e pedidos de atenção:** "De forma bem resumida" (min 5); "presta atenção" (min 10); "Vocês estão entendendo a linha de raciocínio?" (min 13 e 29); "já vamos dar nome aos bois, como diz o linguajar popular" (min 15); "Só que aqui eu tenho um ponto" (min 21); "Olha que coisa maravilhosa nós estamos lendo aqui" (min 24); "*Ma'urachem?*" (min 27); "agora é o ponto, que eu quero que vocês entendam" (min 33).
-- **f) Analogias:** a prisão preventiva e a sentença do juiz (min 18 e 19); a liberdade condicional e a reincidência (min 20); a dívida no banco e o devedor que vira servo (min 26); o piscar de quem está acordado e o abrir de olhos de quem dormia (min 36 e 37).
-- **g) Como confronta um erro:** cita a frase que todos ouviram ("eu ouvi a vida inteira que fui perdoado"; "pode ser num piscar de olhos. Quem já ouviu isso?") e a desmonta com uma imagem jurídica ou com a ordem das palavras do texto.
-- **h) Tom:** de fechamento de módulo, com urgência escatológica (os sinais do noticiário) e sem marcar data ("eu não posso afirmar quando vai ser").
-- **i) Fechamento:** a promessa de um despertar espiritual nas virgens prudentes, que acordam para estudar e se santificar, e o "*Baruch Hashem*?" final.
-- **j) Novidade para a biblioteca de ensino:** **a morte como prisão preventiva e a fé como liberdade condicional**; a **leitura pela ordem exata das palavras** ("abrir e fechar" × "piscar"); **"dar nome aos bois"** ao sobrepor a cerimônia (Azazel) à visão (o dragão preso); a solução de **"duas festas" para um evento** pelo *shofar* do jubileu no Yom Kippur; e o uso de **notícias da semana** como sinais.
+| Referência | O que diz | O que prova neste estudo |
+|---|---|---|
+| Levítico 16 | O serviço do *Yom Kippur*: o sumo sacerdote, os dois bodes, a aspersão | O cerimonial que o Apocalipse retoma |
+| Levítico 10.1-2; 16.2 | Nadav e Avihu morrem; Aharon não entra no santuário em todo tempo | Só o sumo sacerdote entra no Santo dos Santos, só no *Yom Kippur* |
+| Mishná, *Yoma* 6:6 | O bode empurrado do precipício | A tradição dos comentaristas sobre *Azazel* |
+| [[Levítico 23]].24, 27-28, 34 | *Yom Teruá* (1), *Yom Kippur* (10) e *Sucot* (15) do sétimo mês | As três festas de outono |
+| Apocalipse 8.1-2, 6 | Sete mensageiros recebem sete trombetas | As trombetas do Apocalipse são o *Yom Teruá* |
+| 1 Coríntios 15.51-52 | "num abrir e fechar de olhos, ante a última trombeta" | A última trombeta; o despertar de quem dormia |
+| Apocalipse 20.1-3 | O dragão preso no abismo por mil anos | O dragão preso corresponde ao bode de *Azazel* |
+| [[Apocalipse 20.4]]-6 | Os tronos, os fiéis, a primeira ressurreição | A primeira ressurreição é um grande *Yom Kippur* |
+| [[Levítico 25]].2-4, 8-10 | A *Shemitá* e o *shofar* do jubileu no dia da expiação | O jubileu soa no *Yom Kippur*: perdão das dívidas e volta à herança |
+| Mateus 11.2-5 | A pergunta de João e as obras de Yeshua | Yeshua veio num ano de jubileu |
+| Mateus 24.6-7 | Guerras, fomes, pestes, terremotos | Os sinais da volta |
+| Lucas 12.54-56 | "como não sabeis discernir este tempo?" | A geração que não conhece as festas não discerne o tempo |
+| Mateus 25.5-6 | As virgens adormecem e são despertadas | O despertar espiritual antes da volta |
+| Mishná, *Sotá* 9:15 | O "calcanhar do Mashiach" | A geração que verá a volta |
 
----
+## Conceitos-chave
 
-## Frases do Rav Yosef
+- **[[Yom Kippur]] (יוֹם הַכִּפֻּרִים):** o dia das expiações, 10 do sétimo mês; "sagrado do sagrado"; o dia do decreto de perdão ou condenação.
+- **[[Kohen Gadol]]:** o sumo sacerdote, o único que entrava no Santo dos Santos, só no *Yom Kippur*.
+- **[[Azazel]]:** o bode que recebia os pecados do povo e era levado ao deserto; figura do dragão preso no abismo.
+- **Tekiá guedolá (תְּקִיעָה גְּדוֹלָה):** o grande toque longo que encerra os toques de *Yom Teruá*; a "última trombeta".
+- **[[Shemitá]] (שְׁמִטָּה):** o ano sabático, o sétimo ano de descanso da terra.
+- **[[Yovel]] (יוֹבֵל):** o jubileu, o ano 50; o *shofar* toca no *Yom Kippur*, as dívidas são perdoadas e cada um volta à sua herança.
+- **[[Primeira Ressurreição]]:** a ressurreição dos inocentados no grande *Yom Kippur* (Apocalipse 20.4-6).
+- **Prisão preventiva / liberdade condicional:** a morte como prisão provisória até a sentença; a fé como liberdade condicional até o decreto final.
+- **Malach (מַלְאָךְ):** mensageiro, traduzido por "anjo".
 
-- [min 1] "Eu preciso primeiro conhecer as festas para eu entender o livro do Apocalipse quando eu for ler."
-- [min 2] "Todo serviço que acontece no templo é sagrado. Porém, o Yom Kippur é sagrado do sagrado."
-- [min 7] "Daqui que vem o termo bode expiatório. É quem recebeu a culpa."
-- [min 11] "A palavra anjo também é uma palavra errada, porque no hebraico é *malach*, e *malach* deveria ter sido traduzido para mensageiros."
-- [min 12] "É o dia no qual a trombeta é tocada para que o povo desperte, para arrependimento."
-- [min 14] "A *tekiá guedolá* é conhecida como a última trombeta."
-- [min 16] "Não é exatamente a mesma coisa que a gente está vendo com o bode de Azazel?"
-- [min 18] "A morte é uma prisão, uma prisão provisória. Todas as pessoas que morrem estão numa prisão preventiva."
-- [min 18] "O único que foi no mundo dos mortos e voltou é o Mashiach."
-- [min 19] "Um grande Yom Kippur que vai acontecer para toda a humanidade."
-- [min 20] "Você está numa liberdade condicional. Você ainda não foi inocentado."
-- [min 21] "O decreto que vai vir dos céus para perdão ou condenação vai acontecer no Yom Kippur."
-- [min 27] "Quando ela é tocada, existe perdão das dívidas e as pessoas voltam para a sua herança."
-- [min 28] "Ele entendia que teria, no tempo do fim, um jubileu eterno que perdoaria todas as dívidas que a humanidade contraiu."
-- [min 29] "Quando o Messias esteve aqui, era um jubileu."
-- [min 32] "Eu não posso afirmar quando vai ser, mas eu posso ver as evidências e os sinais."
-- [min 34] "A geração que viu a primeira vinda não entendeu o tempo que estava vivendo."
-- [min 37] "Quem pisca está acordado. Quem abre é porque estava dormindo."
-- [min 38] "Quando estiver perto da volta dele, vai acontecer um despertar espiritual no seu povo."
+## Pontos essenciais
+
+1. As festas de outono são *Yom Teruá* (dia 1), *Yom Kippur* (dia 10) e *Sucot* (dia 15) do sétimo mês.
+2. É preciso conhecer as festas para entender o Apocalipse.
+3. O serviço do *Yom Kippur* está em Levítico 16; nesse dia toda a nação parava.
+4. O Lugar Santo tinha a *menorá*, a mesa dos doze pães e o altar de ouro do incenso.
+5. O Santo dos Santos tinha a arca da aliança, com as tábuas, a vara de Aharon e o pote de maná.
+6. Nadav e Avihu morreram por oferecer fogo estranho; só o sumo sacerdote entrava no Santo dos Santos, só no *Yom Kippur*.
+7. Dois bodes: um para Hashem, sacrificado; outro para *Azazel*, que recebia os pecados e era levado ao deserto.
+8. O sangue era aspergido sete vezes sobre o propiciatório.
+9. A Torá diz que o bode era abandonado no deserto; alguns comentaristas dizem que era empurrado de um precipício.
+10. "Bode expiatório" é quem recebe a culpa.
+11. *Sucot* dura sete dias, a partir do dia 15 (Levítico 23.34).
+12. "Anjo" traduz *malach*, que significa "mensageiro".
+13. As sete trombetas de Apocalipse 8 correspondem ao *Yom Teruá*, o dia que desperta o povo para o arrependimento antes do *Yom Kippur*.
+14. Os toques de *Yom Teruá* são *tekiá*, *shevarim*, *teruá* e a *tekiá guedolá*, a "última trombeta".
+15. Sha'ul falou da última trombeta antes de Yochanan ter a visão do Apocalipse.
+16. O dragão preso no abismo por mil anos (Apocalipse 20.1-3) corresponde ao bode de *Azazel*.
+17. A primeira ressurreição (Apocalipse 20.4-6) acontece num grande *Yom Kippur* para a humanidade.
+18. A morte é uma prisão preventiva; o único que foi ao mundo dos mortos e voltou é o Mashiach.
+19. Quem crê está em liberdade condicional; voltar à prática do pecado é reincidência.
+20. O decreto dos céus, de perdão ou condenação, acontece no *Yom Kippur*.
+21. A *Shemitá* é o sétimo ano; sete *shemitot* (49 anos) levam ao ano 50, o jubileu.
+22. O *shofar* do jubileu toca no dia 10 do sétimo mês, no *Yom Kippur*, e não no dia 1.
+23. No jubileu as dívidas são perdoadas e cada um volta à sua herança e à sua família.
+24. A "última trombeta" é a *tekiá guedolá* de *Yom Teruá* e também o *shofar* do jubileu; a ressurreição é a volta da humanidade à herança.
+25. Yeshua foi imerso no ano 49 do ciclo, e o ano seguinte foi de jubileu; por isso libertou cativos (Mateus 11.2-5).
+26. Yeshua veio na primavera e voltará nas festas de outono, num jubileu.
+27. Jerusalém será a capital mundial do reino messiânico.
+28. Não se pode marcar a data, mas os sinais de Mateus 24 estão visíveis.
+29. A nossa geração é a do "calcanhar do Mashiach" (Mishná, *Sotá* 9:15), e está perdida no calendário.
+30. "Abrir e fechar de olhos" não é piscar: quem pisca está acordado; quem abre estava dormindo.
+31. Antes da volta haverá um despertar espiritual nas virgens prudentes.
+
+## Leitura comum e correção
+
+| O que se costuma pensar | O que o texto mostra |
+|---|---|
+| "Fui perdoado" já é absolvição definitiva | Quem crê está em liberdade condicional; o decreto final vem no grande *Yom Kippur* |
+| A volta pode ser a qualquer momento, "num piscar de olhos" | O texto diz "abrir e fechar de olhos": o povo estará dormindo e será despertado; a volta segue o calendário das festas de outono |
+| As trombetas e o dragão do Apocalipse são imagens soltas | São o *Yom Teruá* e o bode de *Azazel* do *Yom Kippur* |
+| "Anjo" é sempre um ser celestial | *Malach* significa "mensageiro" |
+| O bode expiatório é só uma expressão popular | Vem do bode de *Azazel*, que levava os pecados de Israel ao deserto |
+| Não há como discernir o tempo da volta | Quem conhece as festas e o jubileu discerne o tempo (Lucas 12.56) |
+
+## Aplicação prática
+
+- [ ] Ler Levítico 16 e Apocalipse 20.1-6 lado a lado.
+- [ ] Ler Apocalipse 8 lembrando os toques do *shofar* de *Yom Teruá*.
+- [ ] Jejuar o *Yom Kippur* entendendo a sentença final que ele representa.
+- [ ] Examinar a vida: estou vivendo a liberdade condicional sem reincidir?
+- [ ] Estudar a *Shemitá* e o jubileu em Levítico 25.
+- [ ] Voltar ao começo do módulo pela [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|aula 1]] e rever as sete festas.
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. Em que dias do sétimo mês caem *Yom Teruá*, *Yom Kippur* e *Sucot*?
+   a) 1, 10 e 15 · b) 1, 7 e 14 · c) 10, 15 e 22 · d) 14, 15 e 21
+   **Gabarito: a.**
+2. Quem podia entrar no Santo dos Santos, e quando?
+   a) Qualquer sacerdote, todos os dias · b) Os levitas, no Shabat · c) Só o sumo sacerdote, no *Yom Kippur* · d) Moshe e Aharon, em Pessach
+   **Gabarito: c.**
+3. O que o sumo sacerdote fazia com o bode para *Azazel*?
+   a) Sacrificava no altar · b) Punha as mãos sobre ele, transferia os pecados do povo e o enviava ao deserto · c) Aspergia o seu sangue no propiciatório · d) Devolvia ao rebanho
+   **Gabarito: b.**
+4. Que palavra hebraica está por trás de "anjo" em Apocalipse 8, e o que significa?
+   a) *Kohen*, sacerdote · b) *Malach*, mensageiro · c) *Navi*, profeta · d) *Shofar*, trombeta
+   **Gabarito: b.**
+5. Qual é a *tekiá guedolá*?
+   a) O primeiro toque de Pessach · b) O grande toque longo que encerra os toques de *Yom Teruá*, a "última trombeta" · c) O toque do Shabat · d) O toque de *Sucot*
+   **Gabarito: b.**
+6. Em Apocalipse 20.1-3, o dragão preso no abismo corresponde a quê no *Yom Kippur*?
+   a) Ao bode sacrificado para Hashem · b) Ao bode de *Azazel* · c) Ao sumo sacerdote · d) À arca da aliança
+   **Gabarito: b.**
+7. Em que dia toca o *shofar* do jubileu?
+   a) No dia 1 do sétimo mês · b) No dia 10 do sétimo mês, no *Yom Kippur* · c) No dia 15 do primeiro mês · d) No dia 6 de Sivan
+   **Gabarito: b.**
+8. O que acontecia no jubileu?
+   a) Começava a contagem do *ômer* · b) As dívidas eram perdoadas e cada um voltava à sua herança · c) O Templo era reconstruído · d) Os primogênitos eram resgatados
+   **Gabarito: b.**
+
+**Verdadeiro ou falso**
+
+9. Segundo o texto da Torá, o bode de *Azazel* era empurrado de um precipício. **Falso:** a Torá diz que era levado e abandonado no deserto; o precipício é tradição de comentaristas.
+10. A morte é uma prisão preventiva, e o único que foi ao mundo dos mortos e voltou é o Mashiach. **Verdadeiro.**
+11. Quem recebe o sacrifício do Mashiach já está definitivamente inocentado, mesmo que volte a praticar o pecado. **Falso:** está em liberdade condicional; voltar ao pecado é reincidência.
+12. O *shofar* do jubileu e o da festa das trombetas tocam no mesmo dia. **Falso:** o das trombetas toca no dia 1; o do jubileu, no dia 10, no *Yom Kippur*.
+13. "Num abrir e fechar de olhos" descreve alguém que estava dormindo e acorda. **Verdadeiro.**
+
+**Dissertativas**
+
+14. Responda à pergunta "se eu já tenho Yeshua, para que o *Yom Kippur*?" usando as imagens da prisão preventiva e da liberdade condicional.
+    *Resposta esperada:* A morte é uma prisão preventiva; todos os mortos aguardam a sentença, e só o Mashiach foi e voltou. Quem recebe o sacrifício de Yeshua está em liberdade condicional, ainda não inocentado; se volta à prática do pecado, reincide. O decreto final de perdão ou condenação vem no grande *Yom Kippur*, quando os inocentados saem da prisão na primeira ressurreição (Apocalipse 20.4-6).
+15. Mostre como Apocalipse 8 e Apocalipse 20 se leem pelas festas de outono.
+    *Resposta esperada:* As sete trombetas dadas aos sete mensageiros (*malachim*) são o *Yom Teruá*, que desperta para o arrependimento antes do perdão. O dragão amarrado e lançado no abismo corresponde ao bode de *Azazel*, levado ao deserto com os pecados. A primeira ressurreição é o efeito de um grande *Yom Kippur*, o dia do perdão.
+16. Explique as duas leituras da "última trombeta" e por que a ressurreição acontece "num jubileu".
+    *Resposta esperada:* A última trombeta é a *tekiá guedolá*, o toque longo que encerra os toques de *Yom Teruá*; e é também o *shofar* do jubileu, tocado no dia 10, no *Yom Kippur*, que proclama liberdade, perdoa as dívidas e devolve cada um à sua herança. Sha'ul esperava um jubileu final em que a humanidade, perdoada, voltaria à sua herança: a ressurreição. Assim se resolvem as duas festas: a trombeta do jubileu soa no *Yom Kippur*.
 
 ---
 
@@ -203,22 +304,6 @@ Voltando "ao texto do começo", Lucas 12.54-56: "quando vedes a nuvem que vem do
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **As festas de outono são a chave do Apocalipse:** as sete trombetas são o *Yom Teruá*; o dragão preso é *Azazel*; a primeira ressurreição é o Yom Kippur.
-2. **O Yom Kippur é "sagrado do sagrado"**, o único dia em que um único homem entrava no Santo dos Santos.
-3. **A morte é prisão preventiva**; os inocentados no grande Yom Kippur saem dela na ressurreição.
-4. **Quem crê está em liberdade condicional:** a sentença final vem no Yom Kippur, e voltar à prática do pecado põe essa liberdade em risco.
-5. **A última trombeta é a *tekiá guedolá* e o *shofar* do jubileu**, tocado no Yom Kippur: perdão das dívidas e volta à herança.
-6. **Yeshua veio num jubileu e voltará num jubileu**, nas festas de outono.
-7. **Os sinais estão aí, sem data marcada.** A geração que não conhece as festas não discerne o tempo.
-8. **"Abrir e fechar de olhos" é acordar:** antes da volta haverá um despertar espiritual nas virgens prudentes.
-
-**Checklist de Aplicação**
-- [ ] Ler Levítico 16 e Apocalipse 20.1-6 lado a lado.
-- [ ] Ler Apocalipse 8 lembrando os toques do *shofar* de *Yom Teruá*.
-- [ ] Jejuar o Yom Kippur entendendo a sentença final que ele representa.
-- [ ] Examinar a vida: estou vivendo a liberdade condicional sem reincidir?
-- [ ] Estudar a *Shemitá* e o jubileu em Levítico 25.
-- [ ] Voltar ao começo do módulo pela [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Aula 1]] e conhecer as sete festas.
+Vídeo de 39 minutos, gravado com turma ao vivo; última aula do módulo, responde à objeção deixada na aula 4. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/solenidades-aula-5-yom-kippur-mashiach.txt`. Onde cada parte está no vídeo: as três festas (min 0 e 1); o serviço do Templo e os dois bodes (min 1 a 8); Apocalipse 8 e a *tekiá guedolá* (min 9 a 14); Apocalipse 20 (min 14 a 18); prisão preventiva e liberdade condicional (min 18 a 21); as duas festas (min 21 e 22); *Shemitá* e *Yovel* (min 23 a 28); a trombeta do jubileu e Yeshua no jubileu (min 28 a 31); os sinais (min 31 a 33); Lucas 12 (min 33 a 35); abrir e fechar de olhos (min 35 a 38).

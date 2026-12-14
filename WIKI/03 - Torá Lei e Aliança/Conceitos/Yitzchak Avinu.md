@@ -50,3 +50,4 @@ Os poços reabertos com os nomes antigos são uma boa imagem do trabalho da Beit
 - [[kb-facamos-o-homem-genesis-1-26-adam-kadmon|Façamos o homem: com quem D-us falava em Gênesis 1.26]]
 - [[kb-ciencia-confirma-40-milhoes-brasileiros-dna-abraao|A ciência e o DNA de Abraão: os brasileiros descendentes de cristãos-novos]]
 - [[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas? A restauração profética das ovelhas da Casa de Israel]]
+- [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]]

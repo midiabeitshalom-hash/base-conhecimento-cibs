@@ -40,3 +40,4 @@ O Éden era a sala do trono que ligava o céu e a terra. O homem foi posto ali p
 - [[kb-o-que-foi-perdido-no-eden-e-como-restaurar|O que foi perdido no Éden e como restaurar: a Torá como código da criação]]
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]]
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]]
+- [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]]

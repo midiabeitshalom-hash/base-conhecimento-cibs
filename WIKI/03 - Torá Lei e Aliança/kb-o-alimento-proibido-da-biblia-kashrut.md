@@ -225,6 +225,9 @@ O argumento cristão de que o Antigo Testamento caducou e que o consumo de carne
 - [[kb-os-4-niveis-dos-mundos-espirituais-arvore-da-vida|Os 4 níveis dos mundos espirituais: a Árvore da Vida e o ser humano como microcosmo]] — põe a alimentação limpa entre os pilares físicos do cuidado com o templo corpóreo.
 - [[kb-ciencia-confirma-40-milhoes-brasileiros-dna-abraao|A ciência e o DNA de Abraão: os brasileiros descendentes de cristãos-novos]] — mostra os cristãos-novos que guardavam o *Kashrut* em segredo, recusando porco e sangue.
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]] — explica o alimento impuro como casca que não se pode elevar e que afasta a alma de D'us (Levítico 11.43).
+- [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]] — a aula 1 do módulo Kashrut do curso: as três classes de mandamentos, o combustível do espírito, a Menorá do rosto e o resumo de Levítico 11.
+- [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]] — a aula 2 do módulo Kashrut do curso: os quatro reinos, a queda pelo comer, as kelipot e a prova dos sete casais de animais limpos na arca.
+- [[kb-kashrut-aula-3-tipos-de-abates|Kashrut, aula 3: os tipos de abate, da roça ao frigorífico e à shechitá]] — a aula 3 do módulo Kashrut do curso: o abate da roça, do frigorífico e da pistola pneumática comparados à shechitá.
 
 ### Mini-Glossário Analítico
 1. **[[Kashrut]] (כַּשְׁרוּת):** Sistema legal da Torá que regulamenta os alimentos permitidos e proibidos, bem como os métodos de preparo, separação e consumo adequados para o povo da aliança.

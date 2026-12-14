@@ -67,6 +67,7 @@ date_captured: 2026-10-05
 - [[kb-o-poder-criativo-da-mente-e-os-quatro-mundos|O poder criativo da mente e os quatro mundos: da ideia à realidade]] — Torá: Gênesis 1.26, a imagem e semelhança como potencial criativo
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — Torá: Gênesis 2.16-17 e 3.17-19, o Éden e a queda na prisão do tempo
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — Torá: Gênesis 1.14 (os luzeiros para *moadim*) e Gênesis 2.1-3 (o Shabat dado a Adão).
+- [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]] — Torá: Gênesis 2.16-17 e 3.8, o teste alimentar do Éden e a queda
 
 ## Sequência do ciclo
 

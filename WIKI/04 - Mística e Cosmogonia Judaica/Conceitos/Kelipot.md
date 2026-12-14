@@ -35,6 +35,9 @@ Pense numa laranja. A casca não é o inimigo; sem ela a fruta apodreceria. Mas 
 ## As kelipot e a frequência da alma
 No estudo sobre Adão antes do pecado, Mike descreve as *kelipot* como cascas que o ser humano criou depois da queda, quando a "frequência" da alma caiu: elas impedem a centelha divina de chegar ao potencial máximo e, por isso, a luz de D'us incomoda quem vive na impureza, como o quarto escuro e a luz acesa de repente (Nadav e Avihu; o povo no Sinai). As cascas totalmente impuras estão ligadas aos mandamentos proibitivos, inclusive aos alimentos proibidos, que "não têm como descascar". O Ruach HaKodesh, aberto a todos por Yeshua, é o que quebra as cascas ([[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]]).
 
+## A laranja e a alimentação
+Tudo foi criado com cascas. A criança que morde a laranja com casca fica com a boca assada: a casca protege o fruto, mas não é alimento. Assim, nem tudo o que parece alimento é alimento, e a permissão de comer vale para o fruto, não para a árvore inteira ([[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]]).
+
 ## Relacionados
 
 [[Kelipat Nogah]] · [[Birur]] · [[Nefesh HaElokit]] · [[Nefesh HaBehamit]] · [[Sitra Achra]] · [[Yetzer HaRá]] · [[Kedushá]] · [[Kavanah]] · [[Tikkun Olam]] · [[Tum'ah]] · [[Arizal]] · [[Zohar]]
@@ -45,3 +48,4 @@ No estudo sobre Adão antes do pecado, Mike descreve as *kelipot* como cascas qu
 - [[kb-pilares-doutrinarios-beit-shalom|Os pilares doutrinários da Beit Shalom]]
 - [[kb-carne-ou-espirito|Carne ou espírito: o conflito entre a alma divina e a alma animal]]
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]]
+- [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]]

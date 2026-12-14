@@ -83,7 +83,10 @@ para a nota nova. Só acrescente, nunca reescreva.
 ## Aulas do curso Judaísmo Messiânico na Prática
 
 Toda aula do curso vira uma nota `kb-` em `WIKI/07 - Curso Judaísmo Messiânico na Prática/`, e não na categoria
-do assunto. Regras:
+do assunto. **A nota de aula tem formato próprio** (decidido em 2026-12-14): é o próprio estudo, escrito na voz da Beit Shalom
+como se o Rav o tivesse redigido para o aluno, sem "o Rav diz", "nesta aula" nem minutos no corpo, e com o material de avaliação
+pronto (objetivos, textos-base, pontos essenciais, banco de questões com gabarito). Siga `prompts/formato-nota-de-aula-do-curso.md`;
+o modelo é `kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza.md`. Regras:
 - `topic_category: "Curso Judaísmo Messiânico na Prática"`; `programa` = "Curso Judaísmo Messiânico na Prática — módulo
   <Módulo>, aula <N> (<Título>)"; tags incluem `curso-jmp`, `modulo-<slug>` e `aula-NN`.
 - Os conceitos e as fontes que a aula criar ficam nas categorias de cada assunto (`Conceitos/` da categoria temática),
@@ -100,6 +103,10 @@ O roteiro de extração está em `prompts/prompt-de-extracao-beit-shalom.md` (é
 um vídeo, aula ou transcrição para extrair, siga esse roteiro:** os itens de conteúdo e os da forma de ensinar (a a j), e termine a nota com
 as seções `## Assinatura de ensino desta aula` e `## Frases do Rav Yosef` (antes de `## Glossário e Rede de Conexões`). O que for novo na forma de
 ensinar entra em `kb-assinatura-de-ensino-do-rav-yosef.md`. Num rascunho vindo de outra IA, essas duas seções são mantidas na nota.
+
+**Exceção, aulas do curso (WIKI/07):** o roteiro continua guiando a extração, mas a nota final segue
+`prompts/formato-nota-de-aula-do-curso.md`: sem `## Assinatura de ensino desta aula`, `## Frases do Rav Yosef` e Mapeamento. O que for
+novo na forma de ensinar vai só para `kb-assinatura-de-ensino-do-rav-yosef.md`.
 
 **Depois de integrar, anexe sempre a nota criada na resposta** (ferramenta de envio de arquivo, em modo de visualização), para o Mike ver como ficou.
 

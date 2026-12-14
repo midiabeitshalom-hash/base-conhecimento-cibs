@@ -16,210 +16,286 @@ knowledge_depth: exhaustive-academic
 
 # Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Denominações Judaicas · aula 3 (a quarta das cinco do módulo, contando a introdução). Continua a [[kb-denominacoes-judaicas-aula-2-essenios-e-zelotes|aula 2]] e prepara a [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|aula 4]].*
 
-**Tese Central:** Rav Yosef fecha o módulo das denominações judaicas falando da denominação da qual faz parte: o judaísmo messiânico. A tese cabe numa frase dele: **"O cristianismo é uma religião a respeito de Yeshua. O judaísmo messiânico é a religião de Yeshua."** Para prová-la, ele não discute opinião: lê, versículo por versículo, onde o Brit Hadashah coloca Yeshua e os discípulos. A resposta é sempre a mesma. Yeshua ensina Torá na sinagoga, no Shabat, como rabino; expulsa *shedim* dentro da sinagoga; almoça em casa de Shimon depois do culto; ensina "na sinagoga e no templo". Depois da ressurreição, os *shelichim* (enviados) seguem o mesmo caminho: Sha'ul, Barnabé e os demais anunciam o Mashiach nas sinagogas de Salamina, Antioquia da Pisídia, Icônio, Tessalônica, Bereia, Corinto e Éfeso, onde judeus, prosélitos e gregos estudam a Torá lado a lado. **Não existe "igreja" fundada por Yeshua nem pelos discípulos**: o que existe é o judaísmo messiânico, "desde os primórdios da fé que o Mashiach trouxe".
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a aula que completa o módulo. Nas duas anteriores ([[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Aula 1: saduceus e fariseus]] e [[kb-denominacoes-judaicas-aula-2-essenios-e-zelotes|Aula 2: essênios e zelotes]]) o Rav apresentou o mapa religioso do primeiro século. Agora situa o movimento de Yeshua dentro desse mapa: ele é uma vertente judaica, ao lado das outras, e não uma religião nova. A aula corrige a imagem comum de que Yeshua teria "fundado a igreja", de que os discípulos teriam deixado as sinagogas e de que o povo judeu "rejeitou o Messias por completo". Termina com uma pergunta que abre a próxima etapa do curso: se o movimento começou assim, "como começamos assim e se tornou isso aqui?".
-
-**Nível de Complexidade & Pré-requisitos:** introdutório. Ajuda ter visto as aulas anteriores do módulo e conhecer o pilar de que Yeshua e os discípulos viveram o judaísmo ([[kb-pilares-doutrinarios-beit-shalom|Pilares doutrinários]]). Quem quiser entender como o movimento se afastou do molde judaico pode ler [[kb-roma-o-transformou-em-um-deus|Roma o transformou em um Deus?]].
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Aula 3 do módulo *Denominações Judaicas* ([[Curso Judaísmo Messiânico na Prática]]).
-
-**Figuras bíblicas e históricas**
-- [[Yeshua]]: o rabino que ensina Torá nas sinagogas; o Mashiach.
-- [[Shimon Kefa]] (Pedro), André, Tiago e Yochanan (João): em cuja casa Yeshua come depois da sinagoga (Marcos 1.29).
-- O *principal da sinagoga* de Marcos 5 (Jairo), cuja filha Yeshua levanta.
-- [[Sha'ul HaShaliach]] (Paulo), Barnabé, Silas e Yochanan (João Marcos): os enviados que ensinam nas sinagogas de Atos.
-- **Crispo**, principal da sinagoga de Corinto, que "creu no Senhor com toda a sua casa" (Atos 18.8), e **Sóstenes**, principal da sinagoga ferido pelos gregos (Atos 18.17).
-- Gálio, o procônsul que nada fez diante da agressão a Sóstenes.
-- Os gregos e gentios que frequentavam as sinagogas (os prosélitos em processo de aproximação).
-- O catolicismo romano, citado pela tese de que "Pedro foi o primeiro católico".
-
-**Escrituras (Torá · Nevi'im · Ketuvim · Berit Hadashah)**
-- Torá: sem citação direta. O ciclo anual de leitura (de Bereshit a Devarim) é explicado como método de estudo; o Rav menciona a última porção, *Vezot Haberachah*, "esta é a bênção" ([[Parashá Bereshit]], [[Parashá Noach]], [[Parashá Vezot Haberachah]]).
-- Berit Hadashah, Evangelhos: Marcos 1.21, 1.23, 1.29, 1.39, 5.38, 6.2; Lucas 4.15, 4.44, 13.10; Mateus 12.9; João 6.59, 18.20.
-- Berit Hadashah, Atos: 9.20; 13.5; 13.14; 13.42; 14.1; 15.21; 17.1; 17.10; 17.17; 18.4; 18.8; 18.17; 18.19; 19.8; 22.19; 26.11.
-- Conexão: Atos 15.20 (as exigências aos gentios; [[Decreto Apostólico]]).
-
-**Literatura rabínica e judaica**
-- Sem referência específica citada. O Rav usa o conhecimento da prática: o ciclo anual de leituras, o rolo da Torá, a *paraxá* semanal, o *shiur* do Shabat, o *Sefer Torá* e os quatro níveis de interpretação ([[PaRDeS]]).
-
-**Literatura do Segundo Templo e historiadores**
-- Sem referência específica citada.
-
-**Estudos acadêmicos e científicos**
-- Sem referência específica citada. O Rav aponta a "crítica textual" e a análise do texto de Atos 14.1 para desfazer a ideia de que só gentios creram.
-
-**Ferramentas e modelos conceituais**
-- O **ciclo anual de leitura da Torá** (a mesma porção em toda sinagoga do mundo, na mesma semana).
-- Os **quatro níveis de interpretação** ([[PaRDeS]]), com Yeshua ensinando no nível de *Sod*, "o segredo" ([[Sod]]).
-- A **leitura por denominação**: o texto bíblico só se entende quando se sabe a qual grupo pertence cada personagem ([[kb-denominacoes-judaicas-no-tempo-de-yeshua|Os grupos judaicos do tempo de Yeshua]]).
-- O **contraste cristianismo × judaísmo messiânico**: "uma religião *a respeito de* Yeshua" × "a religião *de* Yeshua".
-- O **modelo da sinagoga mista**: judeus, prosélitos e gentios no mesmo ambiente, aprendendo a Torá e o testemunho do Mashiach.
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Explicar a diferença entre "uma religião *a respeito de* Yeshua" e "a religião *de* Yeshua".
+2. Provar pelos Evangelhos que Yeshua era rabino, ensinava Torá na sinagoga no Shabat e vivia uma vida judaica completa.
+3. Descrever o ciclo anual de leitura da Torá e o que Yeshua ensinava quando entrava numa sinagoga.
+4. Provar por Atos que, depois da ressurreição, os discípulos continuaram nas sinagogas, com judeus, prosélitos e gregos lado a lado.
+5. Ler as cartas aos Tessalonicenses, aos Coríntios e aos Efésios como cartas a sinagogas mistas, e não a "igrejas".
+6. Refutar, com o texto, as ideias de que só gentios creram e de que a perseguição vinha só dos judeus.
+7. Situar o judaísmo messiânico como uma vertente do judaísmo, antiga e perseguida.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. A tese e o convite a olhar o texto (min 0 a 1)
+### 1. A religião a respeito de Yeshua e a religião de Yeshua
 
-Rav Yosef abre dizendo que a aula é "especial": vai falar da denominação "que obviamente eu faço parte, que é o judaísmo messiânico". Antes de dar qualquer conclusão, anuncia o método: "precisamos construir um racional para que todos possam entender com clareza o que efetivamente é e significa o judaísmo messiânico."
+Este módulo apresentou as denominações judaicas do primeiro século. Falta uma, e é a nossa: o judaísmo messiânico. Antes de qualquer conclusão, precisamos construir um raciocínio para que todos entendam com clareza o que ele é e o que significa.
 
-A frase que ele usa como chave: **"O cristianismo é uma religião a respeito de Yeshua. O judaísmo messiânico é a religião de Yeshua."** E prevê a objeção: "algumas pessoas dizem: não, Yeshua não tinha uma religião, ele não era religioso, não pertencia a nenhuma denominação." A resposta é pedir tempo: "antes de você fazer qualquer tipo de juízo, vamos analisar a apresentação, os versículos da Escritura Sagrada. E, ao final desses versículos, muitas coisas vão fazer sentido." Ele vai ler "alguns versículos do Brit Hadashah" que "vão deixar muito claro a religião que Yeshua professava".
+A chave cabe numa frase: **o cristianismo é uma religião a respeito de Yeshua; o judaísmo messiânico é a religião de Yeshua.**
 
-### 2. Yeshua, mestre de Torá na sinagoga, no Shabat (min 1 a 2)
+Há quem responda: "Yeshua não tinha religião, não era religioso, não pertencia a nenhuma denominação". Antes de fazer qualquer juízo, analise os versículos da Escritura. Vamos ler o que o *Brit Hadashah* diz sobre onde Yeshua e os discípulos estavam e o que faziam. Ao final, muita coisa vai fazer sentido, e ficará muito claro qual religião Yeshua professava ([[Berit Hadashah]]).
 
-**Marcos 1.21:** "Entraram em Cafarnaum e, logo no sábado, indo ele à sinagoga, ali ensinava." O Rav tira três coisas do versículo, uma por vez:
-1. Yeshua era **mestre de Torá**: ensinava Torá.
+### 2. Yeshua, mestre de Torá na sinagoga, no Shabat
+
+Marcos 1.21: "Entraram em Cafarnaum e, logo no sábado, indo ele à sinagoga, ali ensinava." Tire do versículo três coisas, uma por vez:
+1. Yeshua era **mestre de Torá**: ele ensinava.
 2. Ensinava **na sinagoga**.
 3. Ensinava **no dia de Shabat**.
 
-Daí a conclusão: "Às vezes as pessoas se assustam quando nós dizemos isso, mas **Yeshua era um rabino.** Sendo ele um rabino, ele frequentava sinagoga. Frequentando sinagoga, ele ia no dia de Shabat. E, indo no dia de Shabat, ele fazia o quê? Ele dava um *shiur*, um estudo a respeito da porção da Torá que estava sendo ensinada ali." A sequência "sendo… frequentava… indo… fazia" é o encadeamento típico dele: cada passo apoia o seguinte.
+Às vezes as pessoas se assustam quando dizemos isso, mas **Yeshua era um rabino.** Sendo rabino, frequentava a sinagoga. Frequentando a sinagoga, ia no dia de Shabat. E, indo no Shabat, fazia o quê? Dava um *shiur* (שִׁעוּר), um estudo sobre a porção da Torá que estava sendo lida ali.
 
-### 3. O método judaico de estudo da Torá (min 2 a 4)
+### 3. Como a Torá é estudada
 
-Para "colocar todo mundo na mesma página", o Rav explica como a Torá é estudada:
+Para que todos fiquem na mesma página, entenda o método judaico de estudo da [[Torá]]:
 - O estudo é um **ciclo anual de leituras**.
-- A Torá fica em **rolos**; as folhas são coladas uma na frente da outra e o rolo é desenrolado "um pouquinho cada semana". Um único rolo contém Gênesis, Êxodo até Deuteronômio (*Bereshit*, *Shemot*… *Devarim*). Para quem quiser ver "como é uma Torá por dentro", ele indica o tutorial do *Sefer Torá*, "um vídeo curto".
-- Cada semana se estuda uma **paraxá** (*parashá*, "porção da semana"). No primeiro ciclo, *Bereshit*; no segundo, *Noach*; e assim "sucessivamente" até a última, *Vezot Haberachah* ("esta é a bênção"), quando se rebobina o rolo e se recomeça por *Bereshit* ([[Parashá Bereshit]], [[Parashá Noach]], [[Parashá Vezot Haberachah]]).
+- A Torá é escrita em **rolos**: as folhas de pergaminho são coladas uma na frente da outra, e o rolo é desenrolado um pouquinho a cada semana. Um único rolo contém de Gênesis a Deuteronômio (*Bereshit*, *Shemot*… *Devarim*). O tutorial do *Sefer Torá* (סֵפֶר תּוֹרָה), neste curso, mostra em poucos minutos como é uma Torá por dentro.
+- Cada semana se estuda uma ***parashá*** (פָּרָשָׁה), a porção da semana. Na primeira, *Bereshit*; na segunda, *Noach*; e assim sucessivamente até a última, *Vezot Haberachah*, "esta é a bênção". Então o rolo é rebobinado e o ciclo recomeça em *Bereshit* ([[Parashá Bereshit]], [[Parashá Noach]], [[Parashá Vezot Haberachah]]).
 
-O ponto: quando o texto diz que Yeshua chegou à sinagoga no Shabat e ensinou, ele **ensinava a porção da semana, "que qualquer sinagoga, em qualquer lugar do mundo, estaria estudando"**. O Rav dá, assim, o contexto litúrgico que a leitura comum do versículo ignora.
+Agora o versículo ganha contexto. Quando o texto diz que Yeshua entrou na sinagoga no Shabat e ensinou, **ele ensinava a porção da semana, a mesma que qualquer sinagoga, em qualquer lugar do mundo, estaria estudando** naquele Shabat.
 
-### 4. Libertação na sinagoga e a refeição de Shabat (min 4 a 6)
+### 4. Libertação durante o culto e a refeição de Shabat
 
-**Marcos 1.23:** "E estava na sinagoga um homem com um espírito imundo, o qual exclamou…" O Rav lê só o começo, "para ganhar tempo". O que importa: quando Yeshua opera sinais, no caso expulsar um *shed* (plural *shedim*, "demônios"), faz isso "dentro do ambiente litúrgico judaico, em algum momento de oração". A libertação acontece no meio do culto.
+Marcos 1.23: "E estava na sinagoga deles um homem com um espírito imundo, o qual exclamou…" Repare onde o sinal acontece. Quando Yeshua expulsa um *shed* (שֵׁד; plural *shedim*, "demônios"), faz isso dentro do ambiente litúrgico judaico, num momento de oração. A libertação acontece no meio do culto.
 
-**Marcos 1.29:** "E logo, saindo da sinagoga, foram à casa de Simão e de André, com Tiago e João." O Rav explica o hábito com a própria rotina: no fim da primeira parte do *shiur* de Shabat, "já é próximo do horário do almoço", ele vai para casa, e às vezes um amigo ou visitante vai junto "fazer uma refeição de Shabat, uma refeição festiva". **"Então é exatamente isso que está descrevendo: uma vida 100% judaica."** Yeshua sai da sinagoga e vai à casa de [[Shimon Kefa|Shimon]], "o Kefa, o Pedro", comer no *Yom Shabat*, "o dia sagrado" ([[Shabat]]).
+Marcos 1.29: "E logo, saindo da sinagoga, foram à casa de Simão e de André, com Tiago e João." Quem vive o Shabat reconhece a cena. Quando termina a primeira parte do *shiur*, já está perto da hora do almoço; vamos para casa, e muitas vezes um amigo ou um visitante vem junto para a refeição de Shabat, uma refeição festiva. **É exatamente isso que o texto descreve: uma vida 100% judaica.** Yeshua sai da sinagoga e vai à casa de [[Shimon Kefa|Shimon]], o Kefa, Pedro, comer no *Yom Shabat*, o dia sagrado ([[Shabat]]).
 
-### 5. As sinagogas da Galileia e o acesso às autoridades (min 6 a 7)
+### 5. Um rabino conhecido em toda a Galileia
 
-**Marcos 1.39:** "E pregava nas sinagogas, por toda a Galileia, e expulsava os demônios." O Rav conclui que Yeshua "era tão conhecido, e um rabino muito renomado, que tinha acesso a várias sinagogas": "ia em uma sinagoga, depois em outra, e em outra, levando uma mensagem muito poderosa."
+Marcos 1.39: "E pregava nas sinagogas deles, por toda a Galileia, e expulsava os demônios." Yeshua era tão conhecido, um rabino tão renomado, que tinha acesso a várias sinagogas: ia a uma, depois a outra, e a outra, levando uma mensagem muito poderosa.
 
-**Marcos 5.38:** "E, tendo chegado à casa do principal da sinagoga, viu o alvoroço, e os que choravam muito e pranteavam." O principal da sinagoga (o "presidente", diz o Rav) foi até Yeshua pedir ajuda para a filha adoentada, e Yeshua foi à casa dele. O Rav lê aí um dado de status: Yeshua tinha acesso a "grandes autoridades eclesiásticas da época", e o presidente de "uma sinagoga que não era pequena" o procurou.
+Marcos 5.38: "E, tendo chegado à casa do principal da sinagoga, viu o alvoroço, e os que choravam muito e pranteavam." O principal da sinagoga, o presidente dela, foi até Yeshua pedir ajuda para a filha doente, e Yeshua foi à casa dele. Isso mostra o lugar que Yeshua ocupava: ele tinha acesso a grandes autoridades religiosas da época, e o presidente de uma sinagoga que não era pequena veio procurá-lo.
 
-### 6. O nível de Sod (min 7 a 9)
+### 6. O ensino no nível do Sod
 
-**Marcos 6.2:** "E, chegando o sábado, começou a ensinar na sinagoga; e muitos, ouvindo-o, se admiravam, dizendo: De onde lhe vêm estas coisas? e que sabedoria é esta que lhe foi dada? e como se fazem tais maravilhas por suas mãos?" O Rav lê o espanto como sinal do nível do ensino: "para quem conhece um pouquinho da forma judaica de interpretação, nós temos **quatro níveis de interpretação**, e o que o texto descreve é que Yeshua estava em um nível muito elevado de interpretação da Torá, **aquilo que nós chamamos de *Sod*, que seria o segredo**" ([[PaRDeS]], [[Sod]]).
+Marcos 6.2: "E, chegando o sábado, começou a ensinar na sinagoga; e muitos, ouvindo-o, se admiravam, dizendo: De onde lhe vêm estas coisas? e que sabedoria é esta que lhe foi dada? e como se fazem tais maravilhas por suas mãos?"
 
-A admiração tem dois lados: **conhecimento** ("revelações de segredos ocultos") e **poder** ("manifestações de poder, com grandes prodígios e maravilhas, cujo qual acredito que nenhum outro se assemelhou até os dias de hoje").
+Por que tanta admiração? Na forma judaica de interpretação, temos **quatro níveis de leitura** do texto ([[PaRDeS]]). O que Marcos descreve é Yeshua ensinando a Torá num nível muito elevado, aquele que chamamos de ***Sod*** (סוֹד), **o segredo** ([[Sod]]). A admiração tem dois lados: o **conhecimento**, com revelações de segredos ocultos, e o **poder**, com prodígios e maravilhas que nenhum outro igualou até hoje.
 
-### 7. A lista de sinagogas e o modelo "sinagoga e templo" (min 9 a 11)
+### 7. Sinagoga e templo: o modelo de culto de Yeshua
 
-O Rav lê uma sequência de versículos "para reforçar esse contexto de uma vida judaica de Yeshua dentro de um contexto sinagogal":
-- **Lucas 4.15:** "E ensinava nas sinagogas, e por todos era louvado."
-- **Lucas 4.44:** "E pregava nas sinagogas da Galileia."
-- **Lucas 13.10:** "E ensinava no sábado, numa das sinagogas."
-- **Mateus 12.9:** "E, partindo dali, chegou à sinagoga."
-- **João 6.59:** "Ele disse estas coisas na sinagoga, ensinando em Cafarnaum."
-- **João 18.20:** "Yeshua lhe respondeu: Eu falei abertamente ao mundo; eu sempre ensinei na sinagoga e no templo, onde os judeus sempre se ajuntam, e nada disse em oculto."
+Para reforçar o quadro de uma vida judaica vivida dentro da sinagoga, leia em sequência:
+- Lucas 4.15: "E ensinava nas sinagogas deles, e por todos era louvado."
+- Lucas 4.44: "E pregava nas sinagogas da Galileia."
+- Lucas 13.10: "E ensinava no sábado, numa das sinagogas."
+- Mateus 12.9: "E, partindo dali, chegou à sinagoga deles."
+- João 6.59: "Ele disse estas coisas na sinagoga, ensinando em Cafarnaum."
+- João 18.20: "Yeshua lhe respondeu: Eu falei abertamente ao mundo; eu sempre ensinei na sinagoga e no templo, onde os judeus sempre se ajuntam, e nada disse em oculto."
 
-O comentário sobre João 18.20: Yeshua está sendo interrogado sobre o ensino dele e responde que ensinou abertamente. O ponto do Rav é outro: "as pessoas acham que Yeshua era contra o modelo sinagogal", contra o ato de "se reunir em um ajuntamento de pessoas" onde se ensina Torá "dentro de um contexto de convívio comunitário". **"Pelo contrário."** E pergunta: "qual era o modelo de culto que Yeshua estava habituado? Sinagogal e templo, ou seja, ida no Beit HaMikdash." Ele conclui, no mesmo fôlego: **"fica claro que não existe a fundação de igreja por Yeshua"**, e anuncia que os discípulos também "não fundaram nenhuma igreja" ([[Beit Knesset]]).
+Em João 18.20, Yeshua está sendo interrogado sobre o seu ensino e responde que ensinou às claras. Mas repare no que a resposta revela. Muitos acham que Yeshua era contra o modelo da sinagoga, contra o ajuntamento de pessoas para estudar a Torá em convívio comunitário. **É o contrário.** Qual era o modelo de culto a que Yeshua estava habituado? A sinagoga e o Templo, o *Beit HaMikdash* ([[Beit Knesset]]). Fica claro, então, que **Yeshua não fundou nenhuma igreja**, e, como veremos, os discípulos também não.
 
-### 8. "Igreja" não existe no Brit Hadashah (min 11 a 12)
+### 8. A palavra "igreja"
 
-O Rav afirma que "não existe esse termo igreja dentro do contexto do Brit Hadashah" e que, nas traduções, "foi uma forma que o tradutor achou de **desvincular a imagem judaica de Yeshua e dos seus discípulos da Bíblia**". Ele avisa que vai explicar isso mais adiante e que não faz "uma crítica", apenas informa. O argumento é de leitura: o que o texto descreve são sinagogas, e o vocabulário que se aprende depois (igreja) apaga essa imagem ([[Berit Hadashah]]).
+Não existe o termo "igreja" no contexto do *Brit Hadashah*. Nas traduções, essa palavra foi o modo que o tradutor encontrou de **desvincular da Bíblia a imagem judaica de Yeshua e dos seus discípulos**. Isso não é uma crítica; é uma informação, que será explicada com mais calma adiante no curso. O que o texto descreve são sinagogas, e o vocabulário aprendido depois apaga essa imagem.
 
-### 9. A objeção "depois da ressurreição já não havia sinagogas" (min 12 a 15)
+### 9. Depois da ressurreição, os discípulos continuaram nas sinagogas
 
-O Rav descreve a objeção típica: "tudo bem que Yeshua nasceu judeu, precisava cumprir, como o Mashiach prometido ao povo de Israel, alguns preceitos judaicos. Mas depois, quando os discípulos começaram a ensinar, não existem mais as sinagogas; aí você tem a igreja." E responde: **"Isso não é verdade, isso não tem base no texto bíblico."** Os versículos mostram que "tanto judeus quanto não judeus, quando queriam estudar sobre a Torá e aprender sobre o Mashiach, iam para uma sinagoga":
-- **Atos 9.20:** "E logo nas sinagogas pregava a Yeshua, que este é o Filho de Deus."
-- **Atos 13.5:** "E, chegados a Salamina, anunciavam a palavra de Deus nas sinagogas dos judeus; e tinham também Yochanan como cooperador."
-- **Atos 13.14:** "E eles, saindo de Perge, chegaram a Antioquia, da Pisídia, e, entrando na sinagoga, num dia de sábado, assentaram-se."
-- **Atos 13.42:** "E, saídos os judeus da sinagoga, os gentios rogaram que no sábado seguinte lhes fossem ditas as mesmas coisas."
+A objeção mais comum é esta: "tudo bem, Yeshua nasceu judeu e, como Mashiach prometido a Israel, precisava cumprir alguns preceitos judaicos. Mas depois, quando os discípulos começaram a ensinar, não existem mais sinagogas; aí surge a igreja." **Isso não é verdade e não tem base no texto bíblico.** Os versículos mostram que judeus e não judeus, quando queriam estudar a Torá e aprender sobre o Mashiach, iam a uma sinagoga:
+- Atos 9.20: "E logo nas sinagogas pregava a Yeshua, que este é o Filho de Deus."
+- Atos 13.5: "E, chegados a Salamina, anunciavam a palavra de Deus nas sinagogas dos judeus; e tinham também a João como cooperador."
+- Atos 13.14: "E eles, saindo de Perge, chegaram a Antioquia, da Pisídia, e, entrando na sinagoga, num dia de sábado, assentaram-se."
+- Atos 13.42: "E, saídos os judeus da sinagoga, os gentios rogaram que no sábado seguinte lhes fossem ditas as mesmas coisas."
 
-Sobre Atos 13.42, o Rav chama a atenção: "estamos vendo uma sinagoga que tem **judeus e gentios** no mesmo ambiente." Os judeus foram embora diante do discurso e os gentios, "no intuito aqui, prosélitos religiosos, que estavam em processo de conversão ao judaísmo", queriam ouvir mais sobre o conceito de Mashiach. O gentio podia frequentar a sinagoga, "se cumprisse alguns requisitos mínimos de pureza e moralidade".
+Atos 13.42 mostra uma sinagoga com **judeus e gentios no mesmo ambiente**. Os judeus saíram diante do discurso, e os gentios, prosélitos que estavam em processo de aproximação ao judaísmo, pediram para ouvir mais sobre o Mashiach. O gentio podia frequentar a sinagoga desde que cumprisse requisitos mínimos de pureza e moralidade.
 
-**Atos 14.1:** "E aconteceu que em Icônio entraram juntos na sinagoga dos judeus, e falaram de tal modo que creu uma grande multidão, não só de judeus mas de gregos." Aqui o Rav faz o ponto histórico: "nos é ensinado que o povo judeu rejeitou o Messias por completo e que ninguém creu, e parece que só os gentios receberam. Isso não é verdade, porque, quando a gente vai para uma crítica textual, uma análise do texto, vemos que **vários judeus, uma multidão, está escrito assim, grande, de judeus e gregos, creram em Yeshua como Mashiach.**" E fecha: "durante toda a história da humanidade sempre houve judeus que creram em Yeshua como Mashiach." (A aula de Diásporas diz o mesmo sobre os sefaradim: [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Aula 2 de Diásporas]].)
+Atos 14.1: "E aconteceu que em Icônio entraram juntos na sinagoga dos judeus, e falaram de tal modo que creu uma grande multidão, não só de judeus mas de gregos." Costuma-se ensinar que o povo judeu rejeitou o Messias por completo, que ninguém creu, e que só os gentios receberam. Não é o que está escrito. Uma análise do texto mostra que **uma grande multidão de judeus e de gregos creu em Yeshua como Mashiach.** E durante toda a história sempre houve judeus que creram em Yeshua como Mashiach ([[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2]]).
 
-### 10. Atos 15.21 e as condições para o gentio entrar na sinagoga (min 15 a 16)
+### 10. Atos 15.21: o gentio entra pela Torá, dentro da sinagoga
 
-**Atos 15.21:** "Porque Moisés, desde os tempos antigos, tem em cada cidade quem o pregue, e cada sábado é lido nas sinagogas." O Rav une o versículo ao que explicou do ciclo de leitura: aos gentios que se aproximavam foi dito que deviam **"permanecer num estado de pureza cerimonial, através da abstinência de sangue, do que é oferecido a ídolos, da impureza sexual e da idolatria"**; "e, após isso, eles poderiam ir à sinagoga, porque Moisés era ensinado nas sinagogas e a cada Shabat ele seria lido" ([[Decreto Apostólico]]).
+Atos 15.21: "Porque Moisés, desde os tempos antigos, tem em cada cidade quem o pregue, e cada sábado é lido nas sinagogas." Junte o versículo ao ciclo de leitura do item 3. Aos gentios que se aproximavam foi dito que deviam **permanecer num estado de pureza cerimonial, abstendo-se do sangue, do que é oferecido a ídolos, da impureza sexual e da idolatria** (Atos 15.20). Feito isso, podiam ir à sinagoga, porque ali Moisés era ensinado e lido a cada Shabat ([[Decreto Apostólico]]).
 
-A lógica dele: o gentio que quisesse "se aproximar do Criador" tinha "acesso a um modelo sinagogal, aprender a Torá" e, à medida que aprendia, "teria condições de retificar a sua vida e passar a viver em harmonia com a vontade do Criador". Ou seja, a entrada do gentio acontece **pela Torá, dentro da sinagoga**, e não por uma instituição nova.
+O gentio que quisesse se aproximar do Criador tinha acesso à sinagoga para aprender a Torá; e, à medida que aprendia, tinha condições de retificar a sua vida e passar a viver em harmonia com a vontade do Criador. A entrada do gentio acontece **pela Torá, dentro da sinagoga**, e não por uma instituição nova.
 
-### 11. Tessalônica, Bereia e o debate livre (min 16 a 19)
+### 11. Tessalônica e Bereia: as cartas e o exame das Escrituras
 
-**Atos 17.1:** "E, passando por Anfípolis e Apolônia, chegaram a Tessalônica, onde havia uma sinagoga de judeus." O Rav pede: "agora eu quero que você preste atenção. Quando você abre a sua Bíblia e vai ler Primeira aos Tessalonicenses, Segunda aos Tessalonicenses, o que vem na cabeça? Uma igreja. Só que **essa carta aos Tessalonicenses não é para uma igreja, é para uma sinagoga.**" Na sinagoga de Tessalônica há quem receba o testemunho de Yeshua como Mashiach, e Sha'ul escreve depois "ensinando e conduzindo essa comunidade". Ele deixa claro que é **"uma comunidade mista, composta por judeus e pessoas que estão se aproximando de Deus por intermédio da fé israelita, através da Torá, do Tanakh e agora dos ensinos dos apóstolos"**, que testemunham que Yeshua é o Mashiach "prometido em toda a Escritura Sagrada".
+Atos 17.1: "E, passando por Anfípolis e Apolônia, chegaram a Tessalônica, onde havia uma sinagoga de judeus." Preste atenção. Quando você abre Primeira e Segunda aos Tessalonicenses, o que vem à cabeça? Uma igreja. Só que **as cartas aos Tessalonicenses não foram escritas a uma igreja, mas a uma sinagoga.** Na sinagoga de Tessalônica houve quem recebesse o testemunho de Yeshua como Mashiach, e Sha'ul escreveu depois para ensinar e conduzir essa comunidade: **uma comunidade mista, de judeus e de pessoas que se aproximavam de D'us pela fé de Israel, pela Torá, pelo Tanakh e agora pelo ensino dos apóstolos**, que testemunhavam que Yeshua é o Mashiach prometido em toda a Escritura ([[Tanakh]], [[Sha'ul HaShaliach]]).
 
-**Atos 17.10:** "E logo os irmãos enviaram de noite Paulo e Silas a Beréia; e eles, chegando lá, foram à sinagoga dos judeus." O Rav usa a imagem corrente: "aquele contexto de 'eu tenho que examinar as Escrituras assim como os bereanos', e as pessoas pensam que bereano era uma igreja. **Era uma sinagoga.**" A sinagoga de Bereia era "muito dedicada ao ensino da Escritura Sagrada": recebeu as boas novas com alegria e foi examinar "no Tanakh, na Torá e nos escritos e nos profetas" as profecias messiânicas, para ver se a mensagem era "harmoniosa com a Escritura Sagrada".
+Atos 17.10: "E logo os irmãos enviaram de noite Paulo e Silas a Bereia; e eles, chegando lá, foram à sinagoga dos judeus." Todo mundo conhece a frase "tenho de examinar as Escrituras como os bereanos", e muitos imaginam que Bereia era uma igreja. **Era uma sinagoga**, muito dedicada ao ensino da Escritura: recebeu as boas novas com alegria e foi examinar na Torá, nos Profetas e nos Escritos as profecias messiânicas, para ver se a mensagem estava em harmonia com a Escritura.
 
-**Atos 17.17:** "De sorte que disputava na sinagoga com os judeus e religiosos, e todos os dias na praça com os que se apresentavam." O Rav explica o que *disputar* significa: uma explanação seguida de debate de opiniões sobre o Mashiach, um debate "livre, no sentido de trazer conhecimento". **Atos 18.4:** "E todos os sábados disputava na sinagoga, e convencia judeus e gregos." Ele destaca: "convencia gentios somente? Aqui está escrito judeus e gregos." Na primeira fase de expansão da Besorá, "uma maravilhosa conversão tanto de judeus quanto de gregos, não somente gentios como as pessoas pensam que é hoje".
+### 12. Disputar na sinagoga
 
-### 12. Corinto: Crispo e a sinagoga que virou messiânica (min 19 a 22)
+Atos 17.17: "De sorte que disputava na sinagoga com os judeus e religiosos, e todos os dias na praça com os que se apresentavam." "Disputar" é fazer uma explanação e abrir um debate de opiniões sobre o Mashiach, um debate livre, para trazer conhecimento.
 
-**Atos 18.8:** "E Crispo, principal da sinagoga, creu no Senhor com toda a sua casa; e muitos dos coríntios, ouvindo-o, creram e foram batizados." (a fala diz "Cristo"; o slide traz Crispo.) O Rav faz a conta em voz alta: "analise comigo: se o presidente de uma sinagoga ortodoxa acredita em Yeshua como Mashiach, o que vai acontecer? **Toda a sua sinagoga vai fazer essa conversão.** Talvez alguns vão sair, mas a sinagoga vai se tornar uma sinagoga messiânica." E pergunta: "você acha que existe a possibilidade de um judeu ortodoxo aceitar Yeshua como Mashiach e, depois que ele aceita, dentro da sua sinagoga, ele vai transformar a sinagoga numa igreja? **Obviamente que não.**"
+Atos 18.4: "E todos os sábados disputava na sinagoga, e convencia a judeus e gregos." Convencia só gentios? Está escrito: **judeus e gregos.** A primeira fase de expansão da *Besorá*, as boas novas, foi de conversão de judeus e de gregos, e não só de gentios, como hoje se pensa.
 
-Daí a regra de leitura: "quando você lê a carta escrita aos coríntios, lembre-se disso: **não era uma igreja, era uma sinagoga**", cujo líder se converteu a Yeshua e "manteve o seu testemunho como judeu, agora messiânico". A comunidade mantém o molde de "judeus e não judeus no mesmo ambiente, aprendendo a Torá, os mandamentos e a fé em Yeshua, o Mashiach prometido ao povo de Israel".
+### 13. Corinto: Crispo, a sinagoga que se tornou messiânica, e Sóstenes
 
-**Atos 18.17:** "Então todos os gregos agarraram Sóstenes, principal da sinagoga, e o feriram diante do tribunal; e a Gálio nada destas coisas o incomodava." O Rav corrige a imagem da perseguição: "quando se fala sobre a perseguição feita aos discípulos de Yeshua, as pessoas pensam que os gentios aceitavam e eram mártires e os judeus é que perseguiam. Mas está claro aqui que **a perseguição era contra a mensagem, não contra o grupo étnico ou religioso**": o principal da sinagoga, Sóstenes, foi ferido **pelos gregos** por causa da mensagem de Yeshua. É "um judeu messiânico sendo oprimido pelos gentios", ao contrário da "mentalidade popular". Ele fecha: "nós temos muitos textos para corroborar com essa visão de que **o judaísmo messiânico sempre existiu desde os primórdios da fé que o Mashiach trouxe. Nós sempre estivemos aí, judeus messiânicos, e esse é para ser o molde de fé. A religião do Mashiach é o judaísmo messiânico.**"
+Atos 18.8: "E Crispo, principal da sinagoga, creu no Senhor com toda a sua casa; e muitos dos coríntios, ouvindo-o, creram e foram batizados." Analise comigo: se o presidente de uma sinagoga ortodoxa crê em Yeshua como Mashiach, o que acontece? **A sinagoga inteira o acompanha.** Talvez alguns saiam, mas ela se torna uma sinagoga messiânica. Você acha possível que um judeu ortodoxo aceite Yeshua como Mashiach e, depois disso, transforme a sua sinagoga numa igreja? **Obviamente que não.**
 
-### 13. Éfeso: a carta lida como carta a uma sinagoga (min 23 a 25)
+Daí uma regra de leitura: quando você ler as cartas aos Coríntios, lembre-se de que **não era uma igreja, era uma sinagoga**, cujo líder creu em Yeshua e manteve o seu testemunho como judeu, agora messiânico. A comunidade mantém o molde: judeus e não judeus no mesmo ambiente, aprendendo a Torá, os mandamentos e a fé em Yeshua, o Mashiach prometido a Israel.
 
-**Atos 18.19:** "E chegou a Éfeso, e deixou-os ali; mas ele, entrando na sinagoga, disputava com os judeus." O Rav tira a consequência: "quer dizer que a carta aos Efésios é destinada para **judeus de uma sinagoga que acreditaram em Yeshua como Mashiach**. É óbvio que também tinham gentios ali no meio, e a gente não discorda disso, mas existiam judeus também." E critica a forma com que o Brit Hadashah é lido "pelo sistema religioso moderno, a teologia sistemática": "parece que nem Paulo era judeu, nem Pedro. O catolicismo romano diz que Pedro foi o primeiro católico, virou católico e fundou a igreja católica. Então veja o nível de separação que se faz entre a verdade judaica, a Bíblia judaica, o Messias judeu e a religião judaica." ([[Teologia da Substituição]]).
+Atos 18.17: "Então todos os gregos agarraram Sóstenes, principal da sinagoga, e o feriram diante do tribunal; e a Gálio nada destas coisas o incomodava." Quando se fala da perseguição aos discípulos, muita gente imagina que os gentios aceitavam e eram mártires, e que os judeus eram os perseguidores. Aqui está claro que **a perseguição era contra a mensagem, e não contra um grupo étnico ou religioso**: Sóstenes, o principal da sinagoga, foi ferido **pelos gregos** por causa da mensagem de Yeshua, e o procônsul Gálio nada fez. É um judeu messiânico oprimido por gentios, o contrário da mentalidade popular.
 
-**Atos 19.8:** "E, entrando na sinagoga, falou ousadamente por espaço de três meses, disputando e persuadindo-os acerca do reino de Deus." O Rav comenta que "óbvio que era um ambiente onde lhe era permitido ensinar", dando "um *shiur*, um ensinamento a respeito do reino de Deus". Ele imagina os temas: "questões escatológicas, questões dos tempos do fim, do retorno do Mashiach, quando ele viria, quando seria implementado o reino messiânico, o reino milenar" ([[Reino Messiânico]]). E lamenta: "é muito triste que essas discussões não estão registradas, para que nós pudéssemos nos deleitar com essas maravilhosas palavras."
+Há muitos textos que confirmam: **o judaísmo messiânico existe desde os primórdios da fé que o Mashiach trouxe. Nós, judeus messiânicos, sempre estivemos aí, e esse é o molde da fé. A religião do Mashiach é o judaísmo messiânico** ([[Judaísmo Messiânico]]).
 
-### 14. Sha'ul perseguia messiânicos "nas sinagogas" (min 25 a 27)
+### 14. Éfeso e a separação que se fez depois
 
-**Atos 22.19:** "E eu disse: Senhor, eles bem sabem que eu lançava na prisão e açoitava nas sinagogas os que criam em ti." **Atos 26.11:** "E, castigando-os muitas vezes por todas as sinagogas, os obriguei a blasfemar; e, enfurecido demasiadamente contra eles, até nas cidades estranhas os persegui."
+Atos 18.19: "E chegou a Éfeso, e deixou-os ali; mas ele, entrando na sinagoga, disputava com os judeus." Então a carta aos Efésios foi escrita a **judeus de uma sinagoga que creram em Yeshua como Mashiach**. Havia também gentios ali, e não discordamos disso; mas havia judeus.
 
-A pergunta do Rav: "quando Sha'ul diz a respeito de quando ele ia perseguir os messiânicos, os que tinham acreditado em Yeshua como Mashiach, aonde ele ia? Ia numa igreja? Não está escrito igreja; não existe aqui. **Está escrito aqui: açoitava nas sinagogas.** Então ele ia numa sinagoga, encontrava alguém que creu que Yeshua era Mashiach, e açoitava essa pessoa dentro da sinagoga." A conclusão: **"os discípulos de Yeshua estavam todos nas sinagogas."** Frequentavam "como qualquer judeu, mas tinham a fé em Yeshua como Mashiach", num "convívio comum nas sinagogas entre judeus, não judeus e judeus que haviam crido em Yeshua".
+O sistema religioso moderno, a teologia sistemática, lê o *Brit Hadashah* como se nem Paulo nem Pedro fossem judeus. O catolicismo romano chega a dizer que Pedro foi o primeiro católico e fundou a Igreja Católica. Veja o tamanho da separação que se faz entre a verdade judaica, a Bíblia judaica, o Messias judeu e a religião judaica ([[Teologia da Substituição]]).
 
-### 15. A perseguição que continua e a pergunta que abre a próxima aula (min 27 a 30)
+Atos 19.8: "E, entrando na sinagoga, falou ousadamente por espaço de três meses, disputando e persuadindo-os acerca do reino de Deus." Era, evidentemente, um ambiente onde lhe permitiam ensinar, dar um *shiur* sobre o reino de D'us durante três meses. Pense nos temas: escatologia, os tempos do fim, o retorno do Mashiach, quando ele viria, quando seria implantado o reino messiânico, o reino milenar ([[Reino Messiânico]]). É uma pena que essas discussões não tenham sido registradas, para que pudéssemos nos deleitar com elas.
 
-Ele liga o "ódio infundado" de Sha'ul ao presente: "esse ódio infundado continua até os dias de hoje, onde os messiânicos, todos que estão dentro do judaísmo com o testemunho de Yeshua, acabam sendo perseguidos, e no caso dos dois lados, tanto pelo judaísmo tradicional quanto pelo cristianismo. A gente sente essa opressão dos dois lados, com calúnias, ofensas, difamações. **Mas bem-aventurados somos nós, que somos perseguidos por causa do testemunho que temos em Yeshua.**"
+### 15. Sha'ul perseguia os messiânicos nas sinagogas
 
-Fecho do módulo: "os messiânicos eu posso considerar que são **uma vertente judaica dentro dessa pluralidade que é o judaísmo**", "embora seja um movimento muito antigo e muito perseguido": perseguido por Yeshua e pelos discípulos, ao longo das eras, "pelos judeus no início, depois muito perseguido pelo Império Romano", numa "perseguição feroz a esses judeus com testemunho de Yeshua".
+Atos 22.19: "E eu disse: Senhor, eles bem sabem que eu lançava na prisão e açoitava nas sinagogas os que criam em ti." Atos 26.11: "E, castigando-os muitas vezes por todas as sinagogas, os obriguei a blasfemar. E, enfurecido demasiadamente contra eles, até nas cidades estranhas os persegui."
 
-Termina com a pergunta que dá o gancho: **"Como começamos no molde judaico, com um livro judaico, com um Messias judeu, com um estilo de serviço religioso judaico, como começamos assim e se tornou isso aqui? Como ficou assim?"** Quem ficou curioso, diz, tem "a continuação desse módulo" na próxima aula.
+Quando Sha'ul conta como perseguia os que tinham crido em Yeshua como Mashiach, aonde ele ia? A uma igreja? Não está escrito "igreja". **Está escrito: açoitava nas sinagogas.** Ele entrava numa sinagoga, encontrava alguém que cria que Yeshua era o Mashiach e açoitava essa pessoa ali dentro. Logo, **os discípulos de Yeshua estavam todos nas sinagogas**. Frequentavam como qualquer judeu, mas com fé em Yeshua como Mashiach, num convívio comum entre judeus, não judeus e judeus que haviam crido em Yeshua.
 
----
+### 16. Uma vertente judaica, antiga e perseguida
 
-## Assinatura de ensino desta aula
+O ódio infundado de Sha'ul antes da sua conversão continua até hoje. Os messiânicos, os que estão dentro do judaísmo com o testemunho de Yeshua, são perseguidos dos dois lados, pelo judaísmo tradicional e pelo cristianismo, com calúnias, ofensas e difamações. **Mas bem-aventurados somos nós, que somos perseguidos por causa do testemunho de Yeshua.**
 
-- **a) Abertura:** "Shalom, shalom! Bem-vindos a mais uma maravilhosa aula do nosso curso de judaísmo messiânico. E essa aula eu considero ela especial" (min 0). A abertura declara o lugar de fala ("a denominação judaica que obviamente eu faço parte") e entrega a tese na primeira fala, em forma de contraste.
-- **b) Ordem do raciocínio:** tese e objeção prevista → texto lido sem comentário longo → duas ou três consequências tiradas do versículo → método judaico explicado ao ouvinte → a lista de sinagogas → a conclusão sobre "igreja" → o ataque às objeções do tipo "mas depois…" → versículos de Atos em ordem geográfica (Salamina, Antioquia, Icônio, Tessalônica, Bereia, Corinto, Éfeso) → a perseguição → o presente → a pergunta aberta que lança a aula seguinte.
-- **c) Como lê o texto:** lê o versículo na tela, devagar, e logo extrai o que ele implica ("primeira coisa que nós identificamos com esse versículo é que Yeshua era um mestre de Torá… e ensinava onde? Na sinagoga. Em qual dia? Em um Shabat."). Marca palavras do texto (sinagoga, principal da sinagoga, "açoitava nas sinagogas") como pistas. Cita livros pela forma hebraica: *Bereshit*, *Shemot*, *Devarim*; *shiur*; *Sefer Torá*.
-- **d) Perguntas:** em cadeia retórica, quase como roteiro ("ensinava Torá onde? Em qual dia? … fazia o quê?"); a objeção do outro ("tudo bem que Yeshua nasceu judeu…"); e a pergunta aberta final ("como se tornou isso aqui?"). Também a pergunta ao ouvinte: "o que vem na cabeça quando você abre Tessalonicenses? Uma igreja."
-- **e) Transições e pedidos de atenção:** "Vamos para a aula" (min 1); "Voltando aqui, então, para o nosso contexto" (min 3); "Nós vamos ver mais alguns versículos interessantes" (min 11); "Agora preste atenção" (min 14); "Agora eu quero que você preste atenção aí" (min 16); "Analisa comigo" (min 20); "Olha só" (min 24); "Agora que a gente deu toda essa introdução" (min 28); "Se você ficou curioso" (min 29).
-- **f) Analogias:** (1) a própria rotina de Shabat: sair do *shiur*, ir para casa almoçar e levar um visitante, para explicar Marcos 1.29; (2) o rolo da Torá "desenrolado um pouquinho cada semana" como imagem do ciclo anual; (3) o presidente da sinagoga ortodoxa que crê e leva a sinagoga com ele, para mostrar por que Corinto não virou "igreja"; (4) a vida cotidiana do judeu messiânico hoje (a perseguição dos dois lados).
-- **g) Como confronta um erro:** nomeia a leitura corrente com as palavras do ouvinte ("parece que só os gentios receberam"; "não existem mais as sinagogas, aí você tem a igreja") e responde "isso não é verdade, isso não tem base no texto bíblico", seguido sempre de versículos. Corrige a tradução ("igreja" como forma de "desvincular a imagem judaica") e a teologia ("a teologia sistemática"), e dá a tese do catolicismo ("Pedro foi o primeiro católico") sem agressão, mostrando "o nível de separação" que se faz.
-- **h) Tom:** de professor e de membro da comunidade ("a denominação de que eu faço parte"). Didático, com paciência em repetir ("é óbvio…", "olha só"), e pastoral na hora da perseguição: "bem-aventurados somos nós". Usa "nós" para a comunidade messiânica.
-- **i) Fechamento:** conclusão em duas frases (o judaísmo messiânico é uma vertente do judaísmo, antiga e muito perseguida) e uma **pergunta de gancho** em vez de resumo: "como começamos assim e se tornou isso aqui?". Fim com "Shalom, shalom".
-- **j) Novidade para a biblioteca de ensino:** (1) a **leitura de "igreja" como "sinagoga"** versículo a versículo, nas cartas (Tessalonicenses, Coríntios, Efésios); (2) o **teste do presidente da sinagoga** ("o que acontece se o presidente de uma sinagoga ortodoxa crê?") como argumento por simulação; (3) o **fecho em pergunta** que conduz à aula seguinte.
+Podemos, então, considerar os messiânicos **uma vertente judaica dentro da pluralidade que é o judaísmo**: um movimento muito antigo e muito perseguido. Foram perseguidos Yeshua e os discípulos; depois, ao longo das eras, os judeus que tinham o testemunho de Yeshua, primeiro por judeus e depois, com ferocidade, pelo Império Romano.
+
+E fica a pergunta que abre a próxima etapa: **se começamos no molde judaico, com um livro judaico, um Messias judeu e um serviço religioso judaico, como começamos assim e chegamos a isto que se vê hoje? Como ficou assim?** É o assunto da [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|aula seguinte]].
 
 ---
 
-## Frases do Rav Yosef
+## Textos-base
 
-- [min 0] "O cristianismo é uma religião a respeito de Yeshua. O judaísmo messiânico é a religião de Yeshua."
-- [min 1] "Antes de você fazer qualquer tipo de juízo, vamos analisar a apresentação, os versículos da Escritura Sagrada."
-- [min 2] "Às vezes as pessoas se assustam quando nós dizemos isso, mas Yeshua era um rabino."
-- [min 5] "É exatamente isso que está descrevendo: uma vida 100% judaica."
-- [min 8] "Yeshua estava em um nível muito elevado de interpretação da Torá, aquilo que nós chamamos de Sod, que seria o segredo."
-- [min 10] "As pessoas acham que Yeshua era contra o modelo sinagogal. Pelo contrário."
-- [min 11] "Fica claro que não existe a fundação de igreja por Yeshua."
-- [min 12] "Isso não é verdade, isso não tem base no texto bíblico."
-- [min 14] "Durante toda a história da humanidade sempre houve judeus que creram em Yeshua como Mashiach."
-- [min 17] "Essa carta aos Tessalonicenses não é para uma igreja, é para uma sinagoga."
-- [min 21] "Obviamente que não. Quando você lê a carta escrita aos coríntios, lembre-se disso: não era uma igreja, era uma sinagoga."
-- [min 22] "A perseguição era contra a mensagem, não contra o grupo étnico ou religioso."
-- [min 23] "A religião do Mashiach é o judaísmo messiânico."
-- [min 24] "Veja o nível de separação que se faz entre a verdade judaica, a Bíblia judaica, o Messias judeu e a religião judaica."
-- [min 26] "Está escrito aqui: açoitava nas sinagogas."
-- [min 27] "Bem-aventurados somos nós, que somos perseguidos por causa do testemunho que temos em Yeshua."
-- [min 29] "Como começamos no molde judaico, com um livro judaico, com um Messias judeu… como começamos assim e se tornou isso aqui?"
+| Referência | O que diz | O que prova neste estudo |
+|---|---|---|
+| Marcos 1.21 | No sábado, na sinagoga de Cafarnaum, Yeshua ensinava | Yeshua era rabino, mestre de Torá, na sinagoga, no Shabat |
+| Marcos 1.23 | Um homem com espírito imundo na sinagoga | A libertação acontece dentro do culto judaico |
+| Marcos 1.29 | Saindo da sinagoga, foram à casa de Simão e André | A refeição festiva de Shabat: uma vida 100% judaica |
+| Marcos 1.39 | Pregava nas sinagogas de toda a Galileia | Rabino renomado, com acesso a muitas sinagogas |
+| Marcos 5.38 | Na casa do principal da sinagoga | Acesso às autoridades religiosas |
+| Marcos 6.2 | "De onde lhe vêm estas coisas?" | Ensino no nível do *Sod*, com conhecimento e poder |
+| Lucas 4.15, 4.44, 13.10; Mateus 12.9; João 6.59 | Yeshua ensina nas sinagogas | O padrão constante da sinagoga |
+| João 18.20 | "Eu sempre ensinei na sinagoga e no templo" | O modelo de culto de Yeshua: sinagoga e Templo; nenhuma igreja fundada |
+| Atos 9.20; 13.5; 13.14 | Os enviados pregam nas sinagogas | Depois da ressurreição, continuam nas sinagogas |
+| Atos 13.42 | Os gentios pedem para ouvir no sábado seguinte | Sinagoga mista, com judeus e gentios |
+| Atos 14.1 | Creu "uma grande multidão, não só de judeus mas de gregos" | Muitos judeus creram |
+| Atos 15.20-21 | As quatro exigências; Moisés lido a cada sábado | O gentio entra pela Torá, na sinagoga |
+| Atos 17.1, 17.10 | Sinagogas de Tessalônica e Bereia | As cartas e os "bereanos" eram sinagogas |
+| Atos 17.17; 18.4 | Disputava na sinagoga; convencia judeus e gregos | Debate livre; conversão de judeus e gregos |
+| Atos 18.8 | Crispo, principal da sinagoga, crê com toda a casa | Corinto: uma sinagoga que se tornou messiânica |
+| Atos 18.17 | Os gregos ferem Sóstenes | A perseguição era contra a mensagem |
+| Atos 18.19; 19.8 | Éfeso: três meses na sinagoga, sobre o reino de D'us | Efésios foi escrita a uma sinagoga |
+| Atos 22.19; 26.11 | Sha'ul açoitava os que criam "nas sinagogas" | Os discípulos estavam todos nas sinagogas |
+
+## Conceitos-chave
+
+- **[[Judaísmo Messiânico]]:** a religião de Yeshua e dos seus discípulos; uma vertente do judaísmo, com o testemunho de Yeshua como Mashiach, existente desde o primeiro século.
+- **Religião "a respeito de" × religião "de":** o cristianismo fala sobre Yeshua; o judaísmo messiânico vive o que Yeshua viveu.
+- ***Shiur* (שִׁעוּר):** estudo ou aula de Torá, em geral sobre a porção da semana, no Shabat.
+- ***Parashá* (פָּרָשָׁה):** a porção semanal da Torá, dentro de um ciclo anual de *Bereshit* a *Vezot Haberachah*.
+- ***Sefer Torá* (סֵפֶר תּוֹרָה):** o rolo da Torá, de Gênesis a Deuteronômio, desenrolado semana a semana.
+- **[[Sod]] (סוֹד):** "segredo", o nível mais elevado dos quatro de interpretação ([[PaRDeS]]).
+- **[[Beit Knesset]] (בֵּית כְּנֶסֶת):** a sinagoga, "casa de reunião"; o lugar de culto de Yeshua, ao lado do Templo.
+- **[[Decreto Apostólico]]:** as quatro abstenções pedidas aos gentios (Atos 15.20) para que pudessem frequentar a sinagoga e aprender Moisés.
+- **Sinagoga mista:** comunidade de judeus, prosélitos e gentios que aprendem juntos a Torá e o testemunho do Mashiach.
+
+## Pontos essenciais
+
+1. "O cristianismo é uma religião a respeito de Yeshua; o judaísmo messiânico é a religião de Yeshua."
+2. Marcos 1.21 mostra três coisas: Yeshua era mestre de Torá, ensinava na sinagoga e ensinava no Shabat.
+3. Yeshua era rabino e dava *shiur* sobre a porção da semana.
+4. A Torá é lida num ciclo anual: começa em *Bereshit*, segue com *Noach* e termina em *Vezot Haberachah* ("esta é a bênção"), quando o rolo é rebobinado.
+5. A porção que Yeshua ensinava era a mesma lida em todas as sinagogas do mundo naquela semana.
+6. Em Marcos 1.23, a expulsão do *shed* acontece dentro da sinagoga, no culto.
+7. Em Marcos 1.29, depois da sinagoga, Yeshua vai comer na casa de Shimon: a refeição festiva de Shabat.
+8. Marcos 1.39 e 5.38 mostram um rabino renomado, com acesso a muitas sinagogas e ao principal de uma delas.
+9. Marcos 6.2 mostra ensino no nível do *Sod*, com conhecimento e poder.
+10. João 18.20: "eu sempre ensinei na sinagoga e no templo"; o modelo de culto de Yeshua era sinagoga e *Beit HaMikdash*.
+11. Yeshua não fundou igreja, e os discípulos também não.
+12. A palavra "igreja" nas traduções desvincula a imagem judaica de Yeshua e dos discípulos.
+13. Depois da ressurreição, os discípulos pregaram nas sinagogas: Salamina, Antioquia da Pisídia, Icônio, Tessalônica, Bereia, Corinto e Éfeso.
+14. Atos 13.42 mostra judeus e gentios na mesma sinagoga.
+15. Atos 14.1: creu uma grande multidão de judeus e de gregos; não é verdade que só os gentios creram.
+16. Atos 15.20-21: os gentios guardavam quatro abstenções (sangue, o oferecido a ídolos, a impureza sexual e a idolatria) e aprendiam Moisés, lido a cada Shabat nas sinagogas.
+17. As cartas aos Tessalonicenses, aos Coríntios e aos Efésios foram escritas a sinagogas mistas.
+18. Os bereanos, que examinavam as Escrituras, eram uma sinagoga.
+19. "Disputar" na sinagoga é explanar e debater livremente sobre o Mashiach.
+20. Crispo, principal da sinagoga de Corinto, creu com toda a sua casa; a sinagoga se tornou messiânica, não igreja.
+21. Sóstenes, principal da sinagoga, foi ferido pelos gregos diante de Gálio: a perseguição era contra a mensagem.
+22. Em Éfeso, Sha'ul ensinou três meses na sinagoga sobre o reino de D'us.
+23. O catolicismo romano diz que Pedro foi o primeiro católico; isso mostra a separação feita entre o Messias judeu e a religião judaica.
+24. Sha'ul açoitava os que criam em Yeshua "nas sinagogas" (Atos 22.19; 26.11).
+25. O judaísmo messiânico é uma vertente do judaísmo, antiga e perseguida dos dois lados: pelo judaísmo tradicional e pelo cristianismo.
+
+## Leitura comum e correção
+
+| O que se costuma pensar | O que o texto mostra |
+|---|---|
+| Yeshua não tinha religião nem denominação | Yeshua era rabino, ensinava Torá na sinagoga no Shabat e vivia uma vida 100% judaica (Marcos 1) |
+| Yeshua era contra a sinagoga | "Eu sempre ensinei na sinagoga e no templo" (João 18.20) |
+| Yeshua fundou a igreja | Não há fundação de igreja por Yeshua nem pelos discípulos; o texto descreve sinagogas |
+| Depois da ressurreição já não havia sinagogas | Atos mostra os enviados pregando nas sinagogas, cidade por cidade |
+| O povo judeu rejeitou o Messias e só os gentios creram | "Creu uma grande multidão, não só de judeus mas de gregos" (Atos 14.1) |
+| Tessalonicenses, Coríntios e Efésios eram igrejas | Eram sinagogas mistas (Atos 17.1; 18.8; 18.19) |
+| Os bereanos eram uma igreja | Era a sinagoga de Bereia (Atos 17.10) |
+| Os judeus perseguiam e os gentios eram os mártires | Os gregos feriram Sóstenes, principal da sinagoga (Atos 18.17) |
+| Pedro foi o primeiro católico | Pedro era judeu, discípulo de um rabino, num movimento dentro das sinagogas |
+
+## Aplicação prática
+
+- [ ] Reler Marcos 1.21-39 e anotar tudo o que acontece dentro da sinagoga e depois dela (a mesa de Shabat).
+- [ ] Acompanhar a porção semanal da Torá para estudar como Yeshua estudava (ver [[Parashá Bereshit]]).
+- [ ] Ler Atos 13 a 19 pelo mapa das sinagogas: Salamina, Antioquia, Icônio, Tessalônica, Bereia, Corinto, Éfeso.
+- [ ] Reler as cartas aos Tessalonicenses, aos Coríntios e aos Efésios imaginando uma sinagoga mista, com judeus e gentios.
+- [ ] Preparar a resposta à objeção "só os gentios creram": Atos 14.1 e Atos 18.8.
+- [ ] Seguir para a [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|aula 4]]: como o movimento saiu do molde judaico.
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. Qual frase resume a diferença entre cristianismo e judaísmo messiânico?
+   a) Um crê em Yeshua e o outro não · b) O cristianismo é uma religião a respeito de Yeshua; o judaísmo messiânico é a religião de Yeshua · c) Um usa o Novo Testamento e o outro só a Torá · d) Não há diferença
+   **Gabarito: b.**
+2. Que três informações Marcos 1.21 dá sobre o ensino de Yeshua?
+   a) Ensinava no Templo, em Jerusalém, nas festas · b) Ensinava Torá, na sinagoga, no Shabat · c) Ensinava parábolas, no monte, aos domingos · d) Ensinava só aos discípulos, em casa, à noite
+   **Gabarito: b.**
+3. O que Yeshua ensinava quando entrava numa sinagoga no Shabat?
+   a) Um tema livre · b) A porção semanal da Torá, a mesma lida em todas as sinagogas · c) Somente os Profetas · d) Uma doutrina nova sobre a igreja
+   **Gabarito: b.**
+4. Qual é a última porção do ciclo anual da Torá?
+   a) *Bereshit* · b) *Noach* · c) *Vezot Haberachah* · d) *Devarim*
+   **Gabarito: c.**
+5. Em que nível de interpretação Marcos 6.2 mostra Yeshua ensinando?
+   a) *Peshat* · b) *Remez* · c) *Derash* · d) *Sod*
+   **Gabarito: d.**
+6. Segundo Atos 15.20-21, como o gentio se aproximava da fé?
+   a) Fundando uma comunidade separada · b) Guardando quatro abstenções e aprendendo Moisés, lido a cada Shabat nas sinagogas · c) Circuncidando-se imediatamente · d) Abandonando a Torá
+   **Gabarito: b.**
+7. Quem era Crispo (Atos 18.8)?
+   a) Um procônsul romano · b) O principal da sinagoga de Corinto, que creu com toda a sua casa · c) Um perseguidor dos discípulos · d) Um bispo de Éfeso
+   **Gabarito: b.**
+8. Quem feriu Sóstenes, principal da sinagoga, em Atos 18.17?
+   a) Os fariseus · b) Os saduceus · c) Os gregos · d) Os soldados do Templo
+   **Gabarito: c.**
+
+**Verdadeiro ou falso**
+
+9. Yeshua era contra o modelo da sinagoga. **Falso:** "eu sempre ensinei na sinagoga e no templo" (João 18.20).
+10. Atos 14.1 diz que creu uma grande multidão de judeus e de gregos. **Verdadeiro.**
+11. Os bereanos eram uma igreja gentílica. **Falso:** eram a sinagoga de Bereia (Atos 17.10).
+12. Sha'ul açoitava os que criam em Yeshua dentro das sinagogas. **Verdadeiro** (Atos 22.19; 26.11).
+13. A palavra "igreja" é a forma original do texto do *Brit Hadashah*. **Falso:** o termo não existe nesse contexto; é escolha de tradução.
+
+**Dissertativas**
+
+14. Prove pelos Evangelhos que Yeshua vivia "uma vida 100% judaica".
+    *Resposta esperada:* Marcos 1.21: ensinava Torá na sinagoga no Shabat, como rabino, sobre a porção da semana; Marcos 1.23: a libertação acontece dentro do culto; Marcos 1.29: depois da sinagoga, a refeição festiva de Shabat na casa de Shimon; Marcos 1.39 e Lucas 4.15, 4.44, 13.10: as sinagogas da Galileia; João 18.20: "sempre ensinei na sinagoga e no templo".
+15. Por que as cartas aos Coríntios devem ser lidas como cartas a uma sinagoga?
+    *Resposta esperada:* Atos 18.4-8 mostra Sha'ul ensinando todo Shabat na sinagoga de Corinto, convencendo judeus e gregos, e Crispo, o principal da sinagoga, crendo com toda a sua casa. Um presidente de sinagoga que crê leva a comunidade com ele; ela se torna uma sinagoga messiânica, mista, com judeus e gentios aprendendo Torá e a fé em Yeshua, e não uma igreja.
+16. Explique, com Atos 18.17 e Atos 22.19, por que a perseguição aos discípulos "era contra a mensagem, e não contra um grupo".
+    *Resposta esperada:* Em Corinto, os gregos feriram Sóstenes, um judeu principal da sinagoga, por causa da mensagem de Yeshua; Sha'ul, judeu, açoitava judeus que criam, nas sinagogas. Judeus e gentios perseguiram; judeus e gentios foram perseguidos. O alvo era o testemunho de Yeshua.
 
 ---
 
 ## Glossário e Rede de Conexões
 
 [[Judaísmo Messiânico]] · [[Judaísmo Rabínico]] · [[Decreto Apostólico]] · [[Beit Knesset]] · [[Sod]] · [[PaRDeS]] · [[Shabat]] · [[Yeshua]] · [[Mashiach]] · [[Sha'ul HaShaliach]] · [[Shimon Kefa]] · [[Berit Hadashah]] · [[Tanakh]] · [[Torá]] · [[Reino Messiânico]] · [[Teologia da Substituição]] · [[Fariseus]] · [[Saduceus]] · [[Essênios]] · [[Zelotes]] · [[Nazarenos]] · [[Ebionitas]] · [[Segundo Templo]] · [[Parashá Bereshit]] · [[Parashá Noach]] · [[Parashá Vezot Haberachah]] · [[Curso Judaísmo Messiânico na Prática]]
+
+Para o pilar de que Yeshua e os discípulos viveram o judaísmo, ver [[kb-pilares-doutrinarios-beit-shalom|Pilares doutrinários]].
 
 **Notas relacionadas na base:**
 - [[kb-denominacoes-judaicas-aula-2-essenios-e-zelotes|Denominações judaicas, aula 2: essênios e zelotes nos tempos de Yeshua]] — a aula anterior do módulo; esta fecha o mapa com os messiânicos.
@@ -247,22 +323,6 @@ Termina com a pergunta que dá o gancho: **"Como começamos no molde judaico, co
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **O judaísmo messiânico é a religião de Yeshua**, e o cristianismo é uma religião *a respeito* dele: a diferença está em viver o que ele viveu.
-2. **Yeshua era rabino.** Ensinava Torá na sinagoga no Shabat, sobre a porção da semana que todas as sinagogas liam.
-3. **O Shabat de Yeshua tem sinagoga e mesa:** o culto e a refeição festiva em casa formam "uma vida 100% judaica".
-4. **Sinagoga e templo eram o modelo de culto**, e não há fundação de "igreja" nem por ele nem pelos discípulos.
-5. **Depois da ressurreição, os discípulos continuaram nas sinagogas**, com judeus, prosélitos e gregos aprendendo a Torá juntos (Atos).
-6. **As cartas devem ser lidas como cartas a sinagogas mistas**: Tessalônica, Bereia, Corinto e Éfeso.
-7. **A perseguição era contra a mensagem**, e não contra um grupo étnico ou religioso; judeus messiânicos também foram feridos por gentios.
-8. **O movimento messiânico é antigo e perseguido dos dois lados**, e a pergunta aberta é como ele se afastou do molde judaico.
-
-**Checklist de Aplicação**
-- [ ] Reler Marcos 1.21-39 e anotar tudo o que acontece dentro da sinagoga e depois dela (a mesa de Shabat).
-- [ ] Acompanhar a porção semanal da Torá para estudar como Yeshua estudava (ver [[Parashá Bereshit]]).
-- [ ] Ler Atos 13 a 19 pelo mapa das sinagogas: Salamina, Antioquia, Icônio, Tessalônica, Bereia, Corinto, Éfeso.
-- [ ] Reler as cartas aos Tessalonicenses, Coríntios e Efésios imaginando uma sinagoga mista, com judeus e gentios.
-- [ ] Preparar a resposta à objeção "só os gentios creram": Atos 14.1 e Atos 18.8.
-- [ ] Guardar a pergunta final para a próxima aula: como o movimento saiu do molde judaico?
+Vídeo de 30 minutos, gravado em estúdio, com os versículos na tela. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/denominacoes-aula-3.txt`. Onde cada parte está no vídeo: a tese (min 0 a 1); Yeshua rabino e o ciclo da Torá (min 1 a 4); Marcos 1 a 6 (min 4 a 9); Lucas, Mateus e João (min 9 a 12); Atos 9 a 15 (min 12 a 16); Tessalônica e Bereia (min 16 a 19); Corinto (min 19 a 23); Éfeso (min 23 a 25); Sha'ul nas sinagogas (min 25 a 27); a perseguição e a pergunta final (min 27 a 30).

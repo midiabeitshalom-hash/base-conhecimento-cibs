@@ -16,201 +16,245 @@ knowledge_depth: exhaustive-academic
 
 # Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo, dos teimanim aos Bnei Menashe
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Diásporas Judaicas · aula 2 de 4. Continua a [[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|introdução]] e prepara a [[kb-diasporas-judaicas-aula-3-judeus-africanos-samaritanos-e-asquenazitas|aula 3]].*
 
-**Tese Central:** Rav Yosef abre o mapa do mundo antigo e mostra onde as três diásporas (a assíria, a babilônica e a romana) deixaram o povo de Israel. Depois, com mapas e fotos, apresenta as comunidades que nasceram dessa dispersão: iemenitas (*teimanim*), sefaradim, asquenazitas, *Bnei Menashe* da Índia e judeus de Kaifeng, na China. A tese é que **"não existe, hoje, uma etnia judaica homogênea"**: 2.500 anos de diásporas, mais quase 2.000 da romana, misturaram o povo com todas as populações por onde passou. Por isso há judeus ruivos, loiros, negros, árabes e espanhóis. O que continua único é a alma: "a alma judaica continua passando como um elo inquebrável de geração em geração". O trecho mais longo da aula é a história dos sefaradim, porque ela explica por que **a maior parte dos brasileiros descende de judeus forçados à conversão** (os *anussim*) e por que o Brasil "tem DNA judaico, e não é pouco".
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a segunda aula do módulo, a que dá o mapa para as demais. A introdução ([[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução]]) contou o que aconteceu (a divisão do reino e as três dispersões). Esta aula mostra para onde o povo foi e o que ele virou. Ela corrige duas ideias comuns: a de que "judeu" é uma imagem única (o asquenazita de chapéu) e a de que um teste de DNA decide quem é descendente de Israel. E prepara o aluno brasileiro para se enxergar dentro da história, pelo caminho dos cristãos-novos.
-
-**Nível de Complexidade & Pré-requisitos:** introdutório. Ajuda ter visto a introdução do módulo e conhecer a divisão entre a [[Casa de Israel]] e a [[Casa de Judá]]. A aula seguinte ([[kb-diasporas-judaicas-aula-3-judeus-africanos-samaritanos-e-asquenazitas|Aula 3]]) continua o panorama com os judeus africanos, os samaritanos e os asquenazitas, e a última frase desta aula anuncia exatamente isso ("os judeus africanos ficam para o próximo módulo").
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Aula 2 do módulo *Diásporas Judaicas* ([[Curso Judaísmo Messiânico na Prática]]).
-
-**Figuras bíblicas e históricas**
-- [[Menashe]] (Manassés), filho de [[Yosef HaTzaddik|Yosef]], irmão de [[Efraim]]: o ancestral que os *Bnei Menashe* reivindicam.
-- O rei himiarita **Abu Karib** (na fala, "Abu Caribe"), que por volta de 390 E.C. se converteu ao judaísmo com seu exército: o marco da história dos iemenitas.
-- Muhammad (o "profeta islâmico Maomé"): a islamização do Iêmen nos séculos VI e VII entra como o contexto da pressão sobre os teimanim.
-- Os reis de Espanha e de Portugal da expulsão (o [[Édito de Granada]], 1492; [[Rei D. Manuel I de Portugal]]); a fala não os nomeia e fala "um rei" e "o rei de Portugal que se casa com a filha do rei da Espanha".
-- O rabino **Eliyahu Avichail**, que deu aos kuki-mizo o nome de *Bnei Menashe*.
-- O pastor pentecostal que sonhou, em 1951, que a religião pré-cristã de seu povo era o judaísmo.
-- O último judeu *teimani* no Iêmen, um rabino preso ao tentar sair do país com uma Torá de valor histórico.
-
-**Escrituras (Torá · Nevi'im · Ketuvim · Berit Hadashah)**
-- A fala não lê versículos. Chama atenção só para o nome *Sefarad* e *Ashkenaz* "inclusive na escritura". Conexão: Obadias 1.20 (*Sefarad*) e Gênesis 10.3 (*Ashkenaz*, filho de Gomer).
-- Conexão: Gênesis 41.50-52 (o nascimento de Manassés e Efraim) para os *Bnei Menashe*; 2 Reis 17 (o cativeiro assírio) e Jeremias 29 (a carta aos exilados da Babilônia) para as diásporas do mapa.
-
-**Literatura rabínica e judaica**
-- Sem referência específica citada. Nomes e termos que a aula usa: *Sefer Torá*, *mezuzá*, o Shabat (velas, pães, roupa nova na sexta, preparação da casa), a *kashrut*, o *talit* e a *kipá*.
-
-**Literatura do Segundo Templo e historiadores**
-- A **Primeira Guerra Judaico-Romana** (66-73 E.C.) como a causa da maior leva migratória para outras províncias romanas.
-- Estudos da **Inquisição** e dos cristãos-novos, de [[Anita Novinsky]] (USP), citada nominalmente.
-
-**Estudos acadêmicos e científicos**
-- **Anita Novinsky** (USP): "a cada quatro pessoas que chegaram no Brasil, uma era judia", isto é, 25% dos que vieram ao Brasil tinham DNA judaico e eram descendentes de judeus convertidos à força.
-- Conexão: [[Adams et al. 2008]], o estudo de genética populacional sobre a herança sefardita na Península Ibérica, que a base já usa ([[kb-ciencia-confirma-40-milhoes-brasileiros-dna-abraao|A ciência e o DNA de Abraão]]).
-- O Rav avisa que "algumas aulas para frente" o módulo trata dos testes genéticos.
-
-**Ferramentas e modelos conceituais**
-- O **mapa das regiões judeo-linguísticas por volta de 1100 E.C.** (Ashkenazi/iídiche, Sephard/ladino, Italian/la'az, Romaniote/yevânico, Maghrebi, Berber, Yemenite, Beta Yisrael, Mizrachi, Bukharian, Bene Israel, Malabar, Tiao Jin Jiao, Georgian, Kurdish, Mountain, Krymchak): o Rav usa para mostrar a diversidade.
-- O mapa **"Andanças pelo mundo"**: por onde os judeus passaram depois de deixar a Terra Prometida (migrações entre 66 e 1500; expulsões dos séculos XIII a XV; destino dos expulsos de 1492; migração para EUA, Argentina e Brasil, 1914-1948; fundação do Estado de Israel, 1948).
-- O **marcador na alma** ([[Marcador na Alma]]): a alma israelita que passa de geração em geração, tema que a aula fecha.
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Localizar no mapa as três diásporas e dizer para onde cada uma levou o povo.
+2. Explicar por que não existe hoje uma etnia judaica homogênea e por que o teste de DNA não decide quem descende de Israel.
+3. Identificar as principais comunidades judaicas do mundo (teimanim, sefaradim, asquenazim, mizrahim, Beta Israel, Bnei Menashe, Kaifeng) e a região de cada uma.
+4. Contar a história dos teimanim: chegada ao Iêmen, conversão do reino himiarita, pressão islâmica e o *jizya*, a Operação Tapete Mágico.
+5. Contar a história dos sefaradim, da expulsão da Espanha (1492) ao batismo forçado em Portugal e à Inquisição, e explicar por que ela diz respeito aos brasileiros.
+6. Reconhecer costumes de origem anusita e explicar a razão de cada um.
+7. Explicar, com a analogia do casamento misto, por que o rosto do judeu muda e a alma não.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. O mapa do mundo antigo e as três diásporas (min 0 a 2)
+### 1. O mapa do mundo antigo e as três diásporas
 
-Rav Yosef abre com o mapa do Oriente Próximo antigo (Hati, Assíria, Babilônia, Egito, Canaã, Jerusalém) e aponta "esse pontinho vermelho, Canaã, que é um território bem pequeno, inclusive". Mostra as diásporas uma a uma:
-- **Cativeiro assírio:** "essas dez tribos que estavam aqui foram levadas para cá, para a Síria" (na tela, Assíria; a fala diz "Síria", e a [[Diáspora Assíria]] é a que levou a [[Casa de Israel]]).
-- **Cativeiro babilônico:** "o povo foi levado para cá, nessa região da Babilônia" (a [[Diáspora Babilônica]], da [[Casa de Judá]]).
-- **Cativeiro romano:** "o povo foi espalhado, literalmente, nos quatro cantos: norte, sul, leste e oeste" (a [[Diáspora Romana]]). Roma fica onde hoje é a Itália.
+Abra o mapa do Oriente Próximo antigo: o império hitita (Hati), a Assíria, a Babilônia, o Egito e, no meio deles, um pontinho: Canaã, com Jerusalém, um território bem pequeno. Desse pontinho saíram as três diásporas que vimos na introdução:
+- **o cativeiro assírio:** as dez tribos do Norte foram levadas para a Assíria ([[Diáspora Assíria]], [[Casa de Israel]]);
+- **o cativeiro babilônico:** Judá foi levado para a região da Babilônia ([[Diáspora Babilônica]], [[Casa de Judá]]);
+- **o cativeiro romano:** a partir de Roma, onde hoje é a Itália, o povo foi espalhado literalmente pelos quatro cantos, norte, sul, leste e oeste ([[Diáspora Romana]]).
 
-Daí o resumo: o povo perseguido "se espalhou para a Babilônia, para a Síria, para o norte da África, para a Península Arábica", para a Europa e, "hoje a gente sabe até que veio para a América: tanto indo a leste quanto a oeste, você vai chegar na América". "Foi esse o cativeiro e as diásporas que aconteceram com a casa de Israel e com a casa de Judá."
+Perseguido, o povo se espalhou pela Babilônia, pela Assíria, pelo norte da África, pela Península Arábica, pela Europa, e hoje sabemos que chegou até a América, tanto indo para leste quanto para oeste. Essas foram as diásporas da Casa de Israel e da Casa de Judá ([[Diásporas Judaicas]]).
 
-### 2. O mapa das comunidades judaicas (min 2)
+### 2. O mapa das comunidades: não existe etnia judaica homogênea
 
-No segundo mapa (as regiões judeo-linguísticas por volta de 1100), Rav Yosef nomeia os grupos: os **iemenitas** e os **Beta Israel** (o chifre da África), o **Magreb** (norte da África), os **sefaradim** (a região "hispano"), a **Itália**, os **asquenazim** na Europa central e oriental, os **Bene Israel** (Índia), os "Tiao Jin Jiao" (os judeus chineses), os **mizrahim** ("os judeus aqui na Península Arábica"), os judeus da **Geórgia** e os **curdos**, "judeus aqui da região persa".
+Agora olhe o mapa das regiões judeo-linguísticas por volta do ano 1100 da Era Comum. Cada mancha é uma comunidade judaica com a sua língua: os **iemenitas** e os **Beta Israel**, no chifre da África; o **Magreb**, no norte da África, com judeus magrebinos e berberes; os **sefaradim**, na região hispânica, com o ladino; os judeus da **Itália**, com o *la'az*; os romaniotas, na Grécia; os **asquenazim**, na Europa central e oriental, com o iídiche; os **mizrahim**, na Península Arábica e no Oriente Médio; os judeus da **Geórgia**, os **curdos** e os da região persa, como os bukharianos e os judeus da montanha; os krymchaks, na Crimeia; os **Bene Israel** e os de Malabar, na Índia; e os *Tiao Jin Jiao*, os judeus chineses.
 
-A pergunta central: **"O que você precisa entender? Não existe, hoje, uma etnia judaica homogênea. Por quê? Por causa dessas diásporas, e diásporas, e diásporas."** Os números dele: "2.500 anos de diásporas" (a assíria e a babilônica) "mais a diáspora romana, quase 2.000 anos".
+O que você precisa entender é isto: **não existe, hoje, uma etnia judaica homogênea.** Por quê? Por causa das diásporas, e diásporas, e diásporas. São cerca de **2.500 anos de diásporas**, contando a assíria e a babilônica, e só a romana durou **quase 2.000 anos**.
 
-### 3. A assimilação genética e o que ela explica (min 3)
+### 3. A assimilação genética, e por que o DNA não decide
 
-O argumento passo a passo: mulheres judias casaram com homens não judeus, e homens judeus com mulheres não judias, "no sentido etnicamente, não israelitas". O DNA foi se misturando. Logo:
+Ao longo desse tempo, mulheres judias casaram com homens não israelitas, e homens judeus casaram com mulheres não israelitas, no sentido étnico. O DNA foi se misturando. É óbvio, então, que:
 - os judeus de **Sefarad** têm DNA português e espanhol;
 - os da **Itália**, DNA italiano;
 - os de **Ashkenaz**, DNA russo e germânico;
 - os do **Magreb**, DNA mais africano;
-- os **mizrahim**, DNA mais árabe, "que, inclusive, é o DNA mais próximo do DNA original, a região da Arábia Saudita".
+- os **mizrahim**, DNA mais árabe, que é o mais próximo do DNA original da região.
 
-Conclusão: "às vezes as pessoas tentam fazer um teste de DNA para comprovar a descendência judaica, mas o teste de DNA nem sempre vai dar um resultado correto. Se eu comparar o DNA de um judeu mizrahi com um judeu asquenazita, é óbvio que vamos ter grandes diferenças." E fecha: "o teste genético não é fundamental para que a pessoa entenda essa descendência judaica. Esse ponto é muito importante." Ele promete tratar os testes genéticos "algumas aulas para frente" neste mesmo módulo, como ajuda a entender a ancestralidade.
+Daí uma conclusão importante. Às vezes as pessoas tentam provar a descendência judaica com um teste de DNA, mas **o teste nem sempre dá um resultado correto**. Compare o DNA de um judeu mizrahi com o de um judeu asquenazita: é óbvio que haverá grandes diferenças, e os dois são judeus. Por isso **o teste genético não é fundamental para que a pessoa entenda a sua descendência judaica**. Ele pode ajudar a entender a ancestralidade, e o tema volta mais adiante no módulo ([[Adams et al. 2008]], [[kb-ciencia-confirma-40-milhoes-brasileiros-dna-abraao|A ciência e o DNA de Abraão]]).
 
-### 4. O mapa das andanças e o povo peregrino (min 4 a 5)
+### 4. As andanças: um povo peregrino e estrangeiro
 
-O terceiro mapa, "Andanças pelo mundo", é "confuso" de propósito: de Jerusalém o povo "andou durante todos os territórios". Rav Yosef lê as rotas: Marrocos, Tunísia, Portugal, Reino de Aragão, Reino da França, Londres, Canadá, Brasil, Império Germânico, Polônia, Hungria, Arábia, Pérsia. "Verdadeiramente é uma diáspora de milênios."
+O terceiro mapa, "Andanças pelo mundo", parece confuso, e é de propósito. Ele mostra por onde os judeus passaram depois de deixar a Terra Prometida: as migrações entre os anos 66 e 1500, as expulsões dos séculos XIII a XV, o destino dos expulsos de 1492, a migração para os Estados Unidos, a Argentina e o Brasil entre 1914 e 1948, e a fundação do Estado de Israel em 1948. Siga as rotas: Marrocos, Tunísia, Portugal, o reino de Aragão, o reino da França, Londres, o Canadá, o Brasil, o Império Germânico, a Polônia, a Hungria, a Arábia, a Pérsia. É verdadeiramente uma diáspora de milênios.
 
-O ponto que ele tira: **"essa diáspora faz com que o povo de Israel seja peregrino e estrangeiro em qualquer lugar que ele esteja, porque parte para essa diáspora mas não consegue se enquadrar em nenhum desses territórios."** A ideia de "peregrino e estrangeiro" liga a diáspora à imagem bíblica do povo que nunca se acomoda por inteiro nas terras das nações.
+E ela produziu uma marca: **o povo de Israel é peregrino e estrangeiro em qualquer lugar onde esteja**. Ele parte para a diáspora, mas não consegue se enquadrar por inteiro em nenhum desses territórios.
 
-Em seguida, a correção da imagem única: "Talvez você pense assim: o judeu é uma coisa só. Não é. Você tem judeu ruivo, você tem judeu loiro, você tem judeu negro, você tem judeu árabe, você tem judeu espanhol." Ele promete mostrar "muitas imagens reais" para que a congregação veja "as características genéticas que cada comunidade absorveu, dependendo da diáspora na qual ela esteve".
+Talvez você pense que o judeu é uma coisa só. Não é. Há judeu ruivo, judeu loiro, judeu negro, judeu árabe, judeu espanhol. Cada comunidade absorveu as características físicas da diáspora em que esteve. Vamos conhecer algumas delas.
 
-### 5. Os judeus iemenitas ou *teimanim* (min 6 a 12)
+### 5. Os judeus do Iêmen, os *teimanim*
 
-**Quem são.** *Teimanim* (תֵּימָנִים, "os do sul") são os judeus do extremo sul da Península Arábica, o atual Iêmen, "um dos grupos mais numerosos" entre os que ficaram no Oriente Médio durante a diáspora. Os dois nomes (teimanim, iemenitas) valem para a mesma comunidade.
+**Quem são.** Os ***teimanim*** (תֵּימָנִים, "os do sul"), ou iemenitas, são os judeus do extremo sul da Península Arábica, o atual Iêmen, um dos grupos mais numerosos entre os que ficaram no Oriente Médio durante a diáspora ([[Judeus Teimanim]]).
 
-**Quando chegaram.** "Não se sabe ao certo em qual momento eles saíram da antiga Israel." Uma tradição diz que foi no tempo do Primeiro Templo (na destruição, com o cativeiro babilônico); outra, pouco antes da destruição do Segundo Templo (ano 70 E.C.). Certo é que, no século II antes da Era Comum, parte do Iêmen já era habitada por comunidades judaicas.
+**Quando chegaram.** Não se sabe ao certo quando saíram da antiga Israel. Uma tradição diz que foi no tempo do Primeiro Templo, na destruição e no cativeiro babilônico; outra, que foi pouco antes da destruição do Segundo Templo, no ano 70 E.C. O certo é que, no século II antes da Era Comum, parte do Iêmen já era habitada por comunidades judaicas.
 
-**A conversão do reino himiarita.** O reino *himiarita* dominava a região e foi sendo influenciado pela cultura judaica. Por volta de **390 E.C.** (virada do século IV para o V), o rei **Abu Karib** converteu-se ao judaísmo **com todo o seu exército**, e parte da população o seguiu. Rav Yosef comenta: "o que fica claro aqui? Que você tinha a comunidade judaica e teve um processo de conversão ali no Iêmen." O povo passou a ter "um estilo de vida judaico".
+**A conversão de um reino.** O reino himiarita dominava a região e foi sendo influenciado pela cultura judaica. Por volta do ano **390 E.C.**, o rei **Abu Karib** converteu-se ao judaísmo **com todo o seu exército**, e parte da população o seguiu. Havia, portanto, uma comunidade judaica e houve também um processo de conversão no Iêmen: o povo passou a viver um estilo de vida judaico.
 
-**A pressão islâmica.** Nos séculos VI e VII, com Muhammad, o islã começa a trazer conversão a "pessoas de todas as etnias". A história dos teimanim é de "sofrimento muito intenso e luta, principalmente contra os muçulmanos", que dominaram a região ainda na vida de Muhammad. Os teimanim ficaram "à mercê da vontade das dinastias islâmicas no poder": às vezes respeitados como artesãos, comerciantes e navegadores; quando não, "forçados a se converter ou enfrentar o martírio", ou obrigados "aos trabalhos mais degradantes da sociedade".
+**A pressão do islã.** Nos séculos VI e VII, com Muhammad, o islã se expandiu e passou a converter pessoas de todas as etnias. A história dos teimanim é de sofrimento intenso e de luta, principalmente contra os muçulmanos, que dominaram a região ainda em vida de Muhammad. Os teimanim ficaram à mercê das dinastias islâmicas no poder: às vezes respeitados como artesãos, comerciantes e navegadores; outras vezes forçados a se converter ou a enfrentar o martírio, ou obrigados aos trabalhos mais degradantes.
 
-**A explicação do tributo (*jizya*).** O Rav faz questão de esclarecer: "dentro do islã, você não é obrigado a se converter" quando é do "povo do livro". Quem mantém sua religião paga um **tributo**, "como se fosse um imposto" (ver [[Jizya]]). O resultado: "os judeus que tinham condições de pagar mantinham o seu status judaico. E os que eram pobres, que não tinham condições, eram obrigados a se converter ao islamismo." Por isso, "hoje você tem dentro da comunidade islâmica muitos descendentes do povo de Israel, etnicamente, tanto homens quanto mulheres. E isso é historicamente comprovado, há vários relatos, não só na comunidade judaica, mas também na muçulmana."
+**O tributo, *jizya*.** Aqui é preciso deixar um ponto claro. Dentro do islã, quem pertence aos "povos do livro" não é obrigado a se converter: pode manter a sua religião pagando um tributo, como se fosse um imposto ([[Jizya]]). O resultado foi este: **os judeus que podiam pagar mantinham o seu status judaico; os pobres, que não podiam, eram obrigados a se converter ao islamismo.** Por isso há hoje, dentro do mundo islâmico, muitos descendentes étnicos do povo de Israel, homens e mulheres. Isso é historicamente comprovado, com relatos tanto da comunidade judaica quanto da muçulmana.
 
-**O resgate.** A maior parte dos iemenitas foi levada a Israel **entre 1949 e 1950**, "por aviões", na operação conhecida como **Tapete Mágico** ([[Operação Tapete Mágico]]). O resto saiu em missões do governo de Israel de 1950 até 2020. "Atualmente, apenas um único judeu teimani permanece no Iêmen: um rabino que foi preso ao tentar sair do país com uma Torá de importância histórica e cultural." Ele foi preso pelo governo "e não foi libertado ainda até o momento", num país onde "a hostilização por parte do radical islâmico é muito alta". Rav Yosef conclui: "não existe mais judeus teimanim no território do Iêmen" na prática.
+**O resgate.** A maior parte dos iemenitas foi levada para Israel **de avião, entre 1949 e 1950**, na operação conhecida como **Tapete Mágico** ([[Operação Tapete Mágico]]). Os demais saíram em missões do governo de Israel entre 1950 e 2020. Hoje resta **um único judeu teimani no Iêmen**: um rabino preso quando tentava sair do país com uma Torá de importância histórica e cultural, ainda não libertado, num país onde a hostilidade do islamismo radical é muito alta. Na prática, não existem mais judeus teimanim no território do Iêmen.
 
-**A noiva iemenita.** A tradição das **vestes nupciais** é "uma das marcas culturais mais famosas". Em cada cidade, as famílias decoravam as noivas com roupas elaboradas e estilos próprios. Na fuga pelo Tapete Mágico, "as famílias não puderam carregar seus bens materiais nos aviões", e a tradição ficou para trás. O reencontro veio em **1965**, quando a veste nupcial tradicional de **Sa'ana** foi exibida no Museu de Israel. Daí, as noivas passaram a preferir os estilos de sua terra natal em vez do estilo asquenazita, "favorecido pela maioria da população de Israel". É um exemplo do que a aula quer mostrar: a cultura carrega a memória da origem.
+**A noiva iemenita.** Uma das marcas culturais mais famosas dos teimanim são as **vestes nupciais**. Em cada cidade, as famílias enfeitavam as noivas com roupas elaboradas e estilos próprios. Na fuga pelo Tapete Mágico, as famílias não puderam levar os seus bens nos aviões, e essa tradição ficou para trás. O reencontro veio em **1965**, quando a veste nupcial tradicional de **Sana'a** foi exposta no Museu de Israel. A partir daí, as noivas passaram a preferir os estilos da sua terra natal ao estilo asquenazita, que a maior parte da população de Israel favorecia. A cultura carrega a memória da origem.
 
-### 6. Os judeus sefaradim e o Brasil (min 12 a 27)
+### 6. Os sefaradim, e por que essa história é a sua
 
-Rav Yosef apresenta esse bloco com a promessa: "esses aqui em específico têm uma ligação muito forte com o Brasil, e aí você vai entender um pouquinho por quê."
+Esta parte tem uma ligação muito forte com o Brasil, e você vai entender por quê.
 
-**6.1 O nome.** Sefaradim (ou sefarditas, *sefardi*) são os que descendem dos judeus de Portugal e Espanha na Idade Média. *Sefarad* (סְפָרַד) é "o nome hebraico, inclusive na escritura, dado à região romana da Hispânia", a Península Ibérica ([[Sefarad]]). E "a região da Alemanha e ali para cima, Polônia, toda aquela região, é chamada de *Ashkenaz*" ([[Asquenazitas]]). "Você já entendeu por que judeu Sefarad e judeu Ashkenaz: Sefarad vem da Península Ibérica e Ashkenaz do leste europeu."
+**O nome.** Os **sefaradim** (ou sefarditas) descendem dos judeus de Portugal e da Espanha na Idade Média. ***Sefarad*** (סְפָרַד) é o nome hebraico, que aparece inclusive na Escritura (Obadias 1.20), da região que os romanos chamavam de Hispânia, a Península Ibérica ([[Sefarad]]). Já a região da Alemanha e mais ao norte e ao leste, a Polônia e todo aquele território, é ***Ashkenaz*** (Gênesis 10.3) ([[Asquenazitas]]). Judeu sefaradi vem da Península Ibérica; judeu asquenazita, do leste europeu.
 
-**6.2 As ondas.** Os judeus começaram a habitar a região na Antiguidade, "talvez na destruição do Primeiro Templo, mas não se sabe ao certo". As diásporas "foram acontecendo ao longo de milênios". A maior das primeiras ondas veio depois da **Primeira Guerra Judaico-Romana**: Israel se rebelou contra Roma, perdeu e foi levado "para outras províncias romanas como punição".
+**As ondas de chegada.** Os judeus começaram a habitar a Península Ibérica na Antiguidade, talvez já na destruição do Primeiro Templo; não se sabe ao certo. As diásporas foram acontecendo ao longo de milênios. A maior das primeiras ondas veio depois da **Primeira Guerra Judaico-Romana** (66-73 E.C.): Israel se rebelou contra Roma, perdeu, e foi levado para outras províncias romanas como punição.
 
-**6.3 O fim do século XV.** Os sefaradim ficaram na Ibéria até o final do século XV, "quando os reinos católicos se tornaram criticamente intolerantes", com a opção de **converter-se ou sair do reino "para ser poupado da morte"**. Rav Yosef avisa: "aqui é importante eu fazer uma introdução muito importante para todos vocês, porque isso está diretamente ligado ao contexto brasileiro."
+**Converter-se ou sair.** Os sefaradim ficaram na Ibéria até o fim do século XV, quando os reinos católicos se tornaram extremamente intolerantes e deram a opção: **converter-se ou sair do reino para escapar da morte**. Entenda o quadro geral: as comunidades judaicas mantinham a sua identidade onde estavam; quem vivia em região islamizada enfrentou a conversão ao islã, e quem vivia em região cristianizada enfrentou a conversão ao cristianismo.
 
-O quadro geral: as comunidades judaicas mantinham sua identidade onde estavam. Quem estava em região islamizada enfrentou a conversão ao islã; quem estava em região cristianizada, a conversão ao cristianismo.
+**A expulsão da Espanha, 1492.** O rei da Espanha decretou a expulsão de todos os judeus ([[Édito de Granada]]). Alguns historiadores falam em **mais de 200 mil pessoas**, e há quem estime que fossem de **10% a 20% da população** da região, uma quantidade enorme para a época. Como Portugal é vizinho, grande parte foi para lá. O custo humano foi terrível: quem não conseguiu vender os bens perdeu o patrimônio; os pobres sofreram mais e muitos acabaram ficando; quem tinha recursos tomou caravelas, mas numa época sem comunicação, sem saber onde havia uma comunidade judaica estabelecida.
 
-**6.4 A expulsão da Espanha (1492).** "Você tinha na Espanha um rei, e esse rei fez um decreto expulsando todos os judeus: é para ir todo mundo embora" ([[Édito de Granada]]). Alguns historiadores falam em "mais de 200 mil pessoas", e há quem especule que fosse "10 a 20% da população" da região. Para a época, "uma quantidade muito grande". Como Portugal é vizinho, grande parte foi para lá. O Rav lembra o custo humano: quem não conseguiu vender os bens perdeu patrimônio; os pobres "sofriam muito mais e acabaram ficando"; quem tinha condição pegou caravelas, mas "nessa época você não tinha comunicação, não sabia onde a comunidade judaica estava estabelecida". "É extremamente complicado esse momento."
+**Portugal e os navios que não existiam.** Em Portugal, os judeus tiveram por um tempo uma relativa liberdade, porque trouxeram grande capital intelectual e financeiro: eram exímios administradores, médicos, gente de alto grau de leitura. Mas o rei de Portugal casou-se com a filha dos reis da Espanha ([[Rei D. Manuel I de Portugal]]), e no contrato de casamento se obrigou a resolver o "problema dos judeus" em certo prazo, porque Portugal tinha de ser um país católico. A solução seria converter-se ou sair. Só que o rei não queria que eles saíssem, porque seria um êxodo de poder intelectual e financeiro. Então anunciou que em certo porto haveria navios para quem quisesse partir. Centenas de milhares de pessoas deixaram tudo e foram. Quando chegaram lá, **não havia navios**. Havia uma centena de bispos e padres para fazer o **batismo forçado** daquela comunidade.
 
-**6.5 Portugal e a armadilha dos navios.** Em Portugal os judeus tiveram "uma relativa liberdade", porque trouxeram "potencial intelectual muito grande, capital financeiro grande" e eram "exímios administradores, médicos, pessoas de alto grau de leitura". Mas o **rei de Portugal se casou com a filha do rei da Espanha** ([[Rei D. Manuel I de Portugal]]), e no contrato nupcial se obrigou a resolver o "problema dos judeus" em certo prazo, "porque Portugal tem que ser um país católico". A solução: ou convertem-se ou saem. Mas o rei não queria que saíssem (seria "um êxodo de poder intelectual e financeiro"). Então anunciou que em certa localidade haveria navios para quem quisesse partir. "Centenas de milhares de pessoas vão deixar tudo e ir embora. Quando chegam lá, **não existiam os navios.** O que você tinha era uma centena de bispos e padres católicos para fazer o **batismo forçado** dessa comunidade."
+**Batizados, logo hereges.** Uma vez batizados à força, pela lei de Portugal e pela lei religiosa, eles não eram mais judeus: eram católicos. E, para o católico, qualquer vínculo com o judaísmo passava a ser heresia, punida com a morte. Ter uma *mezuzá* na porta, acender velas no Shabat, fazer pães para o Shabat, comer *kasher*, preparar a casa para o Shabat, vestir roupa nova na sexta-feira: tudo isso, se denunciado, levava ao confisco dos bens e à acusação no **tribunal do Santo Ofício**, e podia terminar nas fogueiras da **Inquisição** ([[Inquisição Ibérica]], [[Shabat]], [[Kashrut]]).
 
-**6.6 As consequências legais.** "Uma vez que foram batizados forçosamente, dentro da lei de Portugal e da lei religiosa, eles não são mais judeus. Eles são agora católicos. E para o católico, qualquer vínculo com o judaísmo é considerado heresia e punido com a morte."
+**O judeu que crê em Yeshua.** Um parêntese necessário. Sempre houve judeus que creram em Yeshua como Mashiach, e isso em momento algum mudou o seu status judaico ou a vida judaica que viviam. O judeu que crê em Yeshua vive como qualquer judeu, crendo que Yeshua é o Mashiach e sabendo que **o Mashiach em quem ele crê não é o personagem que o Império Romano transformou em "Jesus", uma figura completamente diferente do Yeshua original** ([[kb-filho-de-jose-e-o-filho-de-david-jesus-e-yeshua|Mashiach ben Yosef e Mashiach ben David]]). O que a Ibéria impôs não foi a fé no Mashiach: foi o abandono forçado da vida judaica.
 
-**6.7 O judeu que crê em Yeshua.** Aqui o Rav faz uma observação de doutrina: "o judeu, independentemente de ser um judeu que crê em Yeshua como Mashiach, ou que não crê, porque nós sempre tivemos judeus que acreditaram em Yeshua como Mashiach, e isso em momento algum muda o seu status judaico ou a vida judaica que ele vive. Ele vai viver normalmente como qualquer judeu, acreditando que Yeshua é o Mashiach, e entendendo que **o Yeshua que ele crê, o Mashiach que ele crê, não é o que o império romano transformou, o personagem Jesus, que é uma pessoa completamente diferente do indivíduo original.**" Esse é o pilar *Yeshua × "Jesus" romano* ([[kb-filho-de-jose-e-o-filho-de-david-jesus-e-yeshua|Mashiach ben Yosef e Mashiach ben David: José do Egito, Yeshua e o "Jesus" romano]]) aplicado à história sefardita.
+**O Brasil.** E por que isso tem tudo a ver com você? **Porque a maior parte dos brasileiros descende desses judeus forçados à conversão ao catolicismo.** Em espanhol, o convertido à força era chamado de *marrano*; em hebraico, de ***anus*** (אָנוּס, "forçado"), plural ***anussim*** ([[Bnei Anussim]], [[Criptojudaísmo]]). Eles tinham de esconder a identidade e viver como católicos. Se houvesse suspeita, os problemas atingiam a pessoa e a sua descendência: bens confiscados, filhos tomados, interrogatório, punição e morte, pelo simples fato de acender uma vela na sexta-feira ao pôr do sol.
 
-**6.8 Os atos que viram heresia.** Depois da conversão forçada, "o simples ato de ter uma **mezuzá** na porta, de acender velas no Shabat, fazer pães para o Shabat, comer *kasher*, preparar a casa para o Shabat, pôr roupas novas na sexta-feira" passa a ser prática herética: se denunciado, o judeu tem os bens confiscados e é acusado no **tribunal do Santo Ofício**, podendo perder a vida "nas fogueiras da **Inquisição**" ([[Inquisição Ibérica]], [[Shabat]], [[Kashrut]]).
+**Os costumes que guardaram a memória.** Em público, os filhos viviam a identidade católica; em casa, eram ensinados por costumes, sem que a razão ficasse clara. Dois exemplos:
+- **Não apontar o dedo para as estrelas.** Entre as crianças judias, o sinal de que o Shabat terminou é apontar três estrelas no céu. Se uma criança apontasse para o céu numa sexta-feira à noite, poderia ser denunciada por um vizinho católico, e os pais perderiam tudo. Então os pais passaram a proibir: "não aponte o dedo para as estrelas, senão nasce **verruga** no seu dedo".
+- **Não varrer o lixo para fora pela porta.** A porta era o lugar da *mezuzá*, que já não podia estar ali, mas o respeito pela entrada da casa continuou: o lixo é juntado no meio da sala, recolhido com a pá e levado para fora. E veio a explicação popular: varrer pela porta é "mandar a fortuna embora".
 
-**6.9 O Brasil.** "Por que isso tem muito a ver com você? **Porque a maior parte dos brasileiros descende desses judeus que foram forçados à conversão ao catolicismo.**" Em língua hispânica o forçado é chamado de *marrano*; em língua judaica, de ***anus*** (forçado), plural *anussim* ([[Bnei Anussim]], [[Criptojudaísmo]]). Eles precisavam esconder a identidade e viver como católicos. Se houvesse suspeita, "ele vai ter sérios problemas, não só ele, como a sua descendência": bens confiscados, filhos tomados, interrogatório, punição e morte, "por um simples fato, por exemplo, de acender uma vela na sexta-feira, no momento do pôr do sol".
+São costumes tipicamente anusitas, que **encobrem uma vida judaica oprimida pelo medo da perseguição**.
 
-**6.10 Os costumes que encobrem a judaicidade.** Os filhos viviam a identidade católica em público e, "dentro de casa, eram ensinados com costumes, sem que isso fosse muito claro". Dois exemplos que o Rav dá, com a razão de cada um:
-- **Não apontar o dedo para as estrelas.** Entre as crianças judias, o sinal de que o Shabat começou (ou terminou) é apontar para três estrelas. Se uma criança apontasse para o céu na sexta-feira, seria "denunciada por um vizinho católico", e os pais perderiam os bens. Então os pais passaram a proibir: "não aponte o dedo para as estrelas, porque isso vai dar **verrugas** no seu dedo". "Vem desse contexto marrano, anusita."
-- **Não varrer o lixo para fora de casa.** Seria um desrespeito com a mezuzá, que ficava na porta e agora não estava mais; mas se mantém o respeito pela entrada da casa: recolhe-se o lixo "no meio da sala", pega-se com a pá e leva-se para fora, "para que você não desperdice a fortuna". "Varrer a porta da casa é mandar a fortuna embora."
+**Trezentos anos.** A Inquisição durou de 1500 até praticamente o fim do século XIX: cerca de **300 anos**, tempo suficiente para suprimir várias gerações. E há um detalhe duro: quando um judeu era denunciado, preso e condenado, os **filhos pequenos** eram dados para adoção a pais católicos, para que fossem criados como bons católicos. Muitas pessoas foram criadas assim, **mas têm DNA judaico**.
 
-O Rav interpreta: são "costumes muito típicos dos anusitas que encobrem uma judaicidade ou uma vida judaica que foi sendo oprimida por causa do medo da perseguição."
+**O número de Anita Novinsky.** Segundo a historiadora [[Anita Novinsky]], da USP, com estudos muito bem fundamentados, **de cada quatro pessoas que chegaram ao Brasil, uma era judia**, descendente ou parte dos judeus convertidos à força: **25%** dos que vieram para cá. A história dos sefaradim está ligada a todos os brasileiros.
 
-**6.11 A duração.** "Estamos falando de 1500 até praticamente o final dos anos 1800: aproximadamente **300 anos de Inquisição**. É um período muito forte para suprimir várias e várias gerações." E um detalhe duro: se o judeu era denunciado, preso e condenado, os **filhos pequenos** eram destinados à adoção por pais católicos, "para que os criassem como bons católicos". Por isso "muitas pessoas foram criadas por pais católicos, adotadas por causa desse contexto, **mas têm o DNA judaico**".
+**Os dois caminhos depois da conversão.** (1) Muitas famílias se converteram em público e mantiveram as tradições em segredo, tornando-se **criptojudeus**; para os católicos, todos os convertidos eram **cristãos-novos** ([[Cristãos-Novos]]). (2) As comunidades que recusaram a conversão e fugiram da Ibéria se estabeleceram principalmente no **norte da África e no Oriente Médio**, regiões já habitadas por judeus, e levaram a tradição sefardita a outros grupos, como os **mizrahim** ([[Mizrahim]]).
 
-**6.12 O número de [[Anita Novinsky]].** Segundo a historiadora judia da USP, "com estudos muito bem embasados", "a cada quatro pessoas que chegaram no Brasil, uma era judia, descendente ou fazendo parte desses judeus convertidos à força. **25% das pessoas que vinham para o Brasil tinham DNA judaico.**" Por isso, "a história dos judeus sefaradim está muito ligada com todos os brasileiros".
+**O rosto do sefaradi.** Olhe a foto de um judeu de linhagem sefaradi, que nunca passou pela assimilação e manteve a identidade judaica. Tire a *kipá* e o *talit* e olhe só para o rosto: sejamos sinceros, **é um típico nordestino**. Ponha esse senhor numa rua do Brasil e você dirá que é um brasileiro comum. O Brasil tem DNA judaico, e não é pouco. Esse DNA chegou com os **cristãos-novos que participaram das grandes navegações** ao lado dos primeiros colonizadores portugueses, alguns guardando as tradições em segredo, e continuou chegando nas eras colonial e imperial.
 
-**6.13 Os dois caminhos depois da conversão.** (1) Várias famílias converteram-se publicamente, mas mantiveram as tradições em segredo, tornando-se **criptojudeus**; para os católicos, todos os que aceitaram foram chamados de **cristãos-novos** ([[Cristãos-Novos]]). (2) As comunidades que recusaram a conversão e fugiram da Ibéria se estabeleceram principalmente no **norte da África e no Oriente Médio**, regiões já habitadas por judeus, e "espalharam a tradição cultural sefardita para outros grupos, como os **mizrahim**" ([[Mizrahim]]).
+**Pernambuco, Amsterdã e Nova York.** Outro momento decisivo foi a **ocupação holandesa de Pernambuco**. Famílias sefarditas expulsas da Ibéria tinham encontrado abrigo em **Amsterdã**. Quando os holandeses fundaram a sua colônia no Nordeste, vários judeus atravessaram o Atlântico como artesãos e profissionais especializados, e durante o domínio holandês o judaísmo era permitido naquela região. Quando Portugal retomou Pernambuco, os judeus tiveram de fugir, e algumas dessas caravelas rumaram para o que hoje é **Nova York**: os fundadores de Nova York foram judeus que estavam no Brasil. Pernambuco poderia ter sido Nova York. Mas o Brasil, como tantas vezes, se opôs ao povo judeu e o expulsou, e ele fundou Nova York. Compare o que Nova York se tornou com liberdade religiosa e o que é Pernambuco. Veja também a foto de outro judeu sefaradi: tire os *peiot*, as madeixas laterais, e você dirá que é um nordestino do agreste.
 
-**6.14 A foto do sefaradi.** O Rav mostra a foto de um judeu de linhagem sefaradi e diz com humor: "se você tirar a kipá e olhar só para a face desse senhor, **vamos ser sinceros, é um típico nordestino.**" "Se eu tirar este talit e a kipá e colocar ele aqui, você vai dizer que é um brasileiro comum." Ele insiste que esse senhor "não passou pelo processo de assimilação, manteve a sua identidade judaica", e mesmo assim o rosto é o de um brasileiro. "Então, o Brasil tem DNA judaico e, acreditem em mim, não é pouco." O DNA sefardita chegou "por meio dos cristãos-novos, que participaram das grandes navegações junto com os primeiros colonizadores portugueses", alguns mantendo as tradições em segredo, e continuaram vindo na era colonial e na imperial.
+### 7. Os *Bnei Menashe*, os filhos de Manassés
 
-**6.15 Pernambuco, Amsterdã e Nova York.** O segundo momento de destaque foi a **ocupação holandesa de Pernambuco**. Famílias sefarditas expulsas da Ibéria acharam abrigo em **Amsterdã**; quando os holandeses tentaram fundar uma colônia no Nordeste, vários judeus atravessaram o Atlântico como artesãos e profissionais especializados. Durante o período holandês "o judaísmo era permitido no Brasil, nessa região onde eles dominaram". Quando Portugal retomou a região, os judeus tiveram de fugir, e algumas dessas caravelas "rumaram para o que hoje é **Nova Iorque**. Então os fundadores de Nova Iorque são judeus que estavam aqui no Brasil. Então o Pernambuco deveria ser Nova Iorque. Mas o Brasil, como sempre, opõe-se ao povo judeu, os expulsa, e eles fundam Nova Iorque. E olha a potência que nós temos em Nova Iorque hoje através da liberdade religiosa. Analise Pernambuco e veja se é comparável." Segunda foto: "se você tirar o peiot (as madeixas laterais), vai dizer que é um típico nordestino do Agreste, do sertão."
+Os ***Bnei Menashe*** (בְּנֵי מְנַשֶּׁה, "filhos de Manassés") reivindicam descender de [[Menashe]], filho de [[Yosef HaTzaddik|Yosef]] e irmão de [[Efraim]], uma das **tribos perdidas** ([[Doze Tribos de Israel]], [[Bnei Menashe]]). São **mais de 9 mil pessoas** nos estados de **Manipur e Mizorão**, no nordeste da Índia, junto à fronteira com Mianmar. Linguisticamente são **tibeto-birmaneses**; etnicamente, **mizos, kukis e chins**, nomes que se usam de forma intercambiável. Em Mianmar são conhecidos como *chin*; conforme a afiliação, cada grupo se diz kuki, mizo ou chin, e cada pessoa costuma se identificar com a sua **subtribo**, que tem dialeto e identidade próprios.
 
-### 7. Os judeus *Bnei Menashe* (min 27 a 30)
+Preste atenção em como esse movimento começou. Em **1951**, um pastor pentecostal teve um sonho, uma revelação: embora estivessem no cristianismo, o seu povo descendia etnicamente de Manassés; a religião deles antes do cristianismo era o judaísmo, e a sua terra natal era Israel. A partir daí começou um grande resgate na região, que hoje soma mais de 9 mil pessoas. Aqui se vê **o judaísmo messiânico de forma grandiosa e gloriosa**: por meio do [[Mashiach]], Yeshua, essa parte dos filhos de Manassés já voltou para casa, isto é, já se reconectou com as suas tradições.
 
-*Bnei Menashe* (בני מנשה), "os filhos de Manassés", filho de Yosef (irmão de Efraim). A tela e a fala dão:
-- um grupo de **mais de 9 mil pessoas** nos estados de **Manipur e Mizorão**, no nordeste da Índia (fronteira com Mianmar);
-- que dizem descender de uma das **tribos perdidas** ([[Doze Tribos de Israel]]);
-- linguisticamente **tibeto-birmaneses**, e etnicamente **mizos, kukis e chins** (termos intercambiáveis).
+O nome *Bnei Menashe* foi dado pelo **rabino Eliyahu Avichail**, porque se acreditava que *Manmasi*, o lendário ancestral kuki-mizo, era Manassés, filho de Yosef. E a sinagoga deles, por coincidência, chama-se **Beit Shalom** (*Beith Shalom Synagogue*).
 
-**Como o movimento começou.** O Rav pede atenção: "a alegação surgiu depois que um **pentecostal sonhou**, em 1951, que a religião pré-cristã do seu povo era o judaísmo e que a terra natal era Israel." Ele conta a cena: "você tinha lá um pastor pentecostal que teve um sonho, uma revelação, e nessa revelação foi dito a ele que, embora estivessem no cristianismo, eles eram etnicamente descendentes de Manassés", e começou "um grande resgate" na região. O resultado: mais de 9 mil pessoas, e o Rav lê nisso a obra do [[Mashiach]]: "está muito claro aqui o **judaísmo messiânico de forma grandiosa e gloriosa**, porque através do Mashiach e Yeshua, essa parte dos filhos de Manassés já voltou para casa, ou seja, já se reconectou com as suas tradições." ([[Bnei Menashe]]).
+### 8. Os judeus de Kaifeng, na China
 
-**Nomes e subtribos.** Em Mianmar são conhecidos como *chin*; segundo a afiliação, cada tribo se diz kuki, mizo ou chin, e cada indivíduo costuma se identificar com sua **subtribo**, que tem dialeto e identidade próprios. O Rav diz que são "questões étnicas em que não vou entrar".
+Os **judeus de Kaifeng** são uma pequena comunidade de descendentes de judeus chineses na cidade de Kaifeng, na província de Henan ([[Judeus de Kaifeng]]). Nos primeiros séculos da sua presença ali, podiam somar cerca de **2.500 pessoas**. As fotos mostram homens de *talit* com roupas chinesas e um *Sefer Torá* na China. Apesar do isolamento em relação ao resto da diáspora, os seus antepassados praticaram as tradições e os costumes judaicos durante vários séculos. A origem desses judeus e a data em que se fixaram em Kaifeng são objeto de intenso debate entre os especialistas.
 
-**O nome *Bnei Menashe*.** Foi dado pelo **rabino Eliyahu Avichail**, "porque acreditavam que o lendário ancestral kuki-mizo, *Manmasi*, seria Manassés, filho de Yosef". E a sinagoga deles "coincidentemente, como nós podemos ver aqui, **se chama Beit Shalom**" (a foto mostra a fachada "Beith Shalom Synagogue" e a comunidade em frente, com sacos de mantimentos).
+### 9. O rosto muda, a alma não
 
-### 8. Os judeus de Kaifeng (min 30 a 32)
+Talvez você diga: "Mas muda muito o rosto de um judeu teimani para um judeu de Kaifeng ou um *Bnei Menashe*". Pense num casamento. Eu tenho as minhas características físicas e me caso com uma mulher que tem as dela. Se eu me casasse com uma chinesa, os meus filhos nasceriam mestiços. E se eles se casassem com chineses de novo? A cada geração muda o corpo, muda a característica física, **mas a alma judaica continua sendo passada como um elo inquebrável, de geração em geração** ([[Marcador na Alma]]).
 
-Os judeus de **Kaifeng** são "uma pequena comunidade de descendentes de judeus chineses em Kaifeng, na província de Henan, na China". Nos primeiros séculos de sua colonização, "podiam ter cerca de 2.500 pessoas". A foto mostra homens em talit com roupas chinesas, e um *Sefer Torá* na China. "Apesar do seu isolamento do resto da diáspora judaica, seus antepassados conseguiram praticar as tradições e os costumes judaicos durante vários séculos. O local de origem desses judeus e a data em que se fixaram em Kaifeng são fontes de intenso debate entre os especialistas." ([[Judeus de Kaifeng]]).
-
-### 9. A conclusão: o rosto muda, a alma não (min 32)
-
-O Rav antecipa a objeção: "talvez você diga: poxa, muda muito a face quando eu olho um judeu teimani e um judeu de Kaifeng, um *Bnei Menashe*." E responde com a **analogia do casamento**: "se você faz uma diáspora, eu tenho minha característica física, mas caso com uma mulher que tem a dela. Por exemplo, **se eu casasse com uma chinesa, o que ia acontecer com meus filhos? Iam nascer mestiços. E se eles casassem com outra chinesa?** Você vai tendo uma mudança do corpo, da característica genética física, **mas a alma judaica continua sendo passada como um elo inquebrável de geração em geração.**" É a mesma resposta que a introdução prometeu e a Aula 3 repete ([[Marcador na Alma]]).
-
-Ele encerra: "vamos falar agora um pouquinho dos judeus africanos, mas esse assunto fica para o próximo módulo, porque nós vamos finalizar esse módulo aqui" ([[Judeus Africanos]]).
+Essa é a resposta à pergunta da introdução. O próximo passo do panorama são os judeus africanos, que vêm no próximo estudo ([[Judeus Africanos]]).
 
 ---
 
-## Assinatura de ensino desta aula
+## Textos-base
 
-- **a) Abertura:** "Shalom, shalom. Bem-vindos à continuidade da nossa maravilhosa aula" (min 0). Entra direto no mapa: "aqui nós temos onde esse pontinho vermelho, Canaã, que é um território bem pequeno, inclusive".
-- **b) Ordem do raciocínio:** mapa antigo (as três diásporas) → mapa das comunidades → a tese ("não existe etnia judaica homogênea") → a explicação genética (assimilação) → o limite do teste de DNA → mapa das andanças → comunidade por comunidade, da mais distante (teimanim) à mais próxima do aluno (sefaradim e o Brasil) → casos de reconexão contemporânea (*Bnei Menashe*, Kaifeng) → a resposta final (a alma como elo inquebrável). A aula é geográfica e depois afetiva.
-- **c) Como lê o texto:** não lê versículo. Lê em voz alta o texto dos slides e acrescenta o que não está neles: o tributo islâmico, o contrato nupcial do rei de Portugal, os navios que não existiam, o costume do dedo para as estrelas.
-- **d) Perguntas:** a pergunta-guia é "O que você precisa entender?" (min 2); depois, a objeção imaginada ("talvez você pense que o judeu é uma coisa só", min 5; "talvez você vá dizer: poxa, muda muito a face", min 32) e a retomada com resposta imediata.
-- **e) Transições e pedidos de atenção:** "Indo aqui para o próximo mapa" (min 1); "É só um ponto aqui que é importante a gente deixar claro" (min 9); "Aqui é importante, então, eu fazer uma introdução muito importante para todos vocês" (min 14); "Vocês entenderam?" (min 18); "Pois é." (min 19); "Gente, é um período muito forte" (min 23); "Eu quero que vocês prestem atenção nisso" (min 28); "Vamos ser sinceros" e "acreditem em mim" (min 25).
-- **f) Analogias:** (1) o casamento misto ao longo das gerações ("se eu casasse com uma chinesa…", min 32); (2) a foto do sefaradi sem a kipá, que vira "um típico nordestino" (min 25 e 26); (3) o dedo para as estrelas e as "verrugas", como a memória do Shabat disfarçada em superstição (min 21 e 22); (4) o lixo varrido para o meio da sala como respeito à mezuzá ausente (min 22).
-- **g) Como confronta um erro:** pela imagem e pelo exemplo, não pela polêmica. Contra o "judeu é uma coisa só" mostra as fotos; contra o teste de DNA como prova, mostra que o mizrahi e o asquenazita diferem; contra a ideia de que crer em Yeshua tira o status judaico, diz que "nós sempre tivemos judeus que acreditaram em Yeshua como Mashiach", e distingue o Yeshua do "Jesus" romano.
-- **h) Tom:** de professor com mapa na mão: didático, repetitivo de propósito ("é óbvio que…", "diáspora, e diáspora, e diáspora"), com ironia leve ("o Brasil, como sempre, … os expulsa") e carga afetiva quando chega ao aluno brasileiro ("por que isso tem muito a ver com você?").
-- **i) Fechamento:** fecha com a resposta da alma ("elo inquebrável"), anuncia o próximo assunto (os judeus africanos) e "Shalom, shalom". Sem pedido de inscrição ou de contribuição.
-- **j) Novidade para a biblioteca de ensino:** o recurso de **fazer o aluno se enxergar na história** ("por que isso tem muito a ver com você?") antes de dar os dados; e o **uso do humor com a foto** para derrubar a imagem de que o judeu tem um rosto só.
+| Referência | O que diz | O que prova neste estudo |
+|---|---|---|
+| Obadias 1.20 | "os cativos de Jerusalém, que estão em Sefarad" | *Sefarad* é nome bíblico, depois aplicado à Península Ibérica |
+| Gênesis 10.3 | *Ashkenaz*, filho de Gomer | A origem do nome dado à região germânica e aos asquenazitas |
+| Gênesis 41.50-52 | Nascem Manassés e Efraim, filhos de Yosef | A tribo de que os *Bnei Menashe* dizem descender |
+| 2 Reis 17 | A Assíria deporta as dez tribos | A primeira diáspora, no mapa |
+| Jeremias 29 | A carta aos exilados na Babilônia | A segunda diáspora, no mapa |
 
----
+## Conceitos-chave
 
-## Frases do Rav Yosef
+- **[[Judeus Teimanim]] (תֵּימָנִים):** os judeus do Iêmen, "os do sul", levados a Israel na [[Operação Tapete Mágico]] (1949-1950).
+- **[[Jizya]]:** o tributo cobrado no islã dos "povos do livro" que mantinham a sua religião; os pobres, sem poder pagar, eram convertidos.
+- **[[Sefarad]] (סְפָרַד):** a Península Ibérica; *sefaradim* são os seus judeus.
+- **Ashkenaz (אַשְׁכְּנַז):** a região germânica e o leste europeu; *[[Asquenazitas]]* são os seus judeus.
+- **[[Mizrahim]] (מִזְרָחִים):** "orientais", judeus do Oriente Médio e da Pérsia, de DNA mais próximo do original.
+- **Anus, [[Bnei Anussim]] (אָנוּס, אֲנוּסִים):** os judeus forçados à conversão e os seus descendentes; em espanhol, *marranos*.
+- **[[Cristãos-Novos]]:** nome dado pelos católicos a todos os judeus convertidos.
+- **[[Criptojudaísmo]]:** manter em segredo a prática judaica sob a aparência católica.
+- **[[Bnei Menashe]] (בְּנֵי מְנַשֶּׁה):** os "filhos de Manassés" do nordeste da Índia.
+- **[[Judeus de Kaifeng]]:** a comunidade judaica histórica da China.
+- **[[Marcador na Alma]]:** a alma israelita que passa de geração em geração, mesmo quando o corpo muda.
 
-- [min 2] "Não existe, hoje, uma etnia judaica homogênea. Por quê? Por causa dessas diásporas, e diásporas, e diásporas."
-- [min 3] "É óbvio que os judeus que estão em Sefarad vão ter um DNA português e espanhol… os do Mizrahi, um DNA mais árabe, que, inclusive, é o DNA mais próximo do DNA original."
-- [min 4] "O teste de DNA nem sempre vai dar um resultado correto."
-- [min 4] "O teste genético não é fundamental para que a pessoa entenda essa descendência judaica. Esse ponto é muito importante."
-- [min 5] "Essa diáspora faz com que o povo de Israel seja peregrino e estrangeiro em qualquer lugar que ele esteja."
-- [min 5] "Você tem judeu ruivo, você tem judeu loiro, você tem judeu negro, você tem judeu árabe, você tem judeu espanhol."
-- [min 10] "Você tem diversas pessoas dentro do mundo islâmico que descendem do povo de Israel, tanto homens quanto mulheres. E isso é historicamente comprovado."
-- [min 17] "Quando chegam lá, não existiam os navios."
-- [min 18] "Nós sempre tivemos judeus que acreditaram em Yeshua como Mashiach, e isso em momento algum muda o seu status judaico."
-- [min 18] "O Yeshua que ele crê, o Mashiach que ele crê, não é o que o império romano transformou no personagem Jesus, que é uma pessoa completamente diferente do indivíduo original."
-- [min 19] "A maior parte dos brasileiros descende desses judeus que foram forçados à conversão ao catolicismo."
-- [min 25] "Se você tirar a kipá e olhar só para a face desse senhor, vamos ser sinceros, é um típico nordestino."
-- [min 25] "O Brasil tem DNA judaico e, acreditem em mim, não é pouco."
-- [min 27] "Então o Pernambuco deveria ser Nova Iorque."
-- [min 32] "A alma judaica continua sendo passada como um elo inquebrável de geração em geração."
+## Pontos essenciais
+
+1. A diáspora assíria levou as dez tribos para a Assíria; a babilônica levou Judá para a Babilônia; a romana espalhou o povo pelos quatro cantos.
+2. O mapa das regiões judeo-linguísticas por volta de 1100 mostra comunidades da Ibéria à China.
+3. Não existe hoje uma etnia judaica homogênea, por causa de cerca de 2.500 anos de diásporas, mais quase 2.000 da romana.
+4. Os sefaradim têm DNA ibérico; os asquenazim, russo e germânico; os do Magreb, africano; os mizrahim, árabe, o mais próximo do original.
+5. O teste de DNA nem sempre dá resultado correto e não é fundamental para entender a descendência judaica.
+6. O povo de Israel é peregrino e estrangeiro onde estiver.
+7. Há judeus ruivos, loiros, negros, árabes e espanhóis.
+8. Teimanim são os judeus do Iêmen; no século II a.E.C. já havia comunidades judaicas ali.
+9. Por volta de 390 E.C., o rei himiarita Abu Karib se converteu ao judaísmo com o seu exército.
+10. No islã, os "povos do livro" pagavam o *jizya* para manter a religião; os judeus pobres eram forçados a se converter.
+11. A maior parte dos teimanim foi levada a Israel de avião em 1949-1950, na Operação Tapete Mágico; resta um único judeu teimani no Iêmen, um rabino preso.
+12. Em 1965, a veste nupcial de Sana'a foi exposta no Museu de Israel, e as noivas iemenitas retomaram os seus estilos.
+13. *Sefarad* é a Península Ibérica; *Ashkenaz*, a região germânica e o leste europeu.
+14. A maior onda antiga para a Ibéria veio depois da Primeira Guerra Judaico-Romana.
+15. Em 1492, a Espanha expulsou os judeus: mais de 200 mil pessoas, talvez 10% a 20% da população.
+16. O rei de Portugal, casado com a filha dos reis da Espanha, prometeu navios e, em vez deles, impôs o batismo forçado.
+17. Depois do batismo, qualquer prática judaica (mezuzá, velas do Shabat, comida kasher, roupa nova na sexta) era heresia punida pela Inquisição.
+18. Sempre houve judeus que creram em Yeshua, sem perder o status judaico; o Yeshua original não é o "Jesus" romano.
+19. A maior parte dos brasileiros descende de judeus forçados à conversão (*anussim*).
+20. Não apontar o dedo para as estrelas ("dá verruga") e não varrer o lixo pela porta são costumes anusitas.
+21. A Inquisição durou cerca de 300 anos, de 1500 ao fim do século XIX; filhos de condenados eram dados a famílias católicas.
+22. Segundo Anita Novinsky (USP), de cada quatro pessoas que chegaram ao Brasil, uma era judia: 25%.
+23. Os que fugiram da Ibéria levaram a tradição sefardita ao norte da África e ao Oriente Médio.
+24. Os judeus do Pernambuco holandês, expulsos na retomada portuguesa, ajudaram a fundar Nova York.
+25. Os *Bnei Menashe* são mais de 9 mil, em Manipur e Mizorão; o movimento começou com o sonho de um pastor pentecostal em 1951; o nome foi dado pelo rabino Eliyahu Avichail; a sinagoga deles se chama Beit Shalom.
+26. Os judeus de Kaifeng chegaram a cerca de 2.500 pessoas e mantiveram as tradições por séculos.
+27. O corpo muda pela miscigenação, mas a alma judaica passa como um elo inquebrável de geração em geração.
+
+## Leitura comum e correção
+
+| O que se costuma pensar | O que a história mostra |
+|---|---|
+| O judeu tem uma aparência só (o asquenazita de chapéu) | Há judeus de todas as aparências, porque cada comunidade absorveu a população da sua diáspora |
+| Um teste de DNA decide quem descende de Israel | O DNA varia entre as próprias comunidades judaicas; o teste ajuda, mas não é o critério |
+| O Brasil não tem relação com o povo judeu | Cerca de 25% dos que chegaram eram judeus, e a maior parte dos brasileiros descende de *anussim* |
+| Crer em Yeshua faz o judeu deixar de ser judeu | Sempre houve judeus que creram em Yeshua sem perder o status judaico; o que os afastou foi o batismo forçado |
+
+## Aplicação prática
+
+- [ ] Rever o estudo com os três mapas ao lado: o do mundo antigo, o das regiões judeo-linguísticas e o das andanças.
+- [ ] Guardar as comunidades e a região de cada uma: teimanim (Iêmen), sefaradim (Ibéria), asquenazim (Europa central e oriental), mizrahim (Oriente Médio), Beta Israel (Etiópia), Bnei Menashe (Índia), Kaifeng (China).
+- [ ] Perguntar na família se há costumes de origem anusita: o dedo para as estrelas, o lixo no meio da sala, velas na sexta-feira, roupa nova no fim da semana.
+- [ ] Explicar a alguém, com a analogia do casamento misto, por que o rosto do judeu varia e a alma não.
+- [ ] Seguir para a [[kb-diasporas-judaicas-aula-3-judeus-africanos-samaritanos-e-asquenazitas|aula 3]], que continua com os judeus africanos.
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. Por que não existe hoje uma etnia judaica homogênea?
+   a) Porque as tribos nunca foram um só povo · b) Por causa de milênios de diásporas e da mistura com as populações locais · c) Por causa do Édito de Granada · d) Porque o DNA judaico se perdeu
+   **Gabarito: b.**
+2. Qual comunidade tem o DNA mais próximo do original, segundo o estudo?
+   a) Asquenazim · b) Sefaradim · c) Mizrahim · d) Judeus de Kaifeng
+   **Gabarito: c.**
+3. Quem eram os *teimanim*?
+   a) Os judeus da Etiópia · b) Os judeus do Iêmen · c) Os judeus da Pérsia · d) Os judeus da Índia
+   **Gabarito: b.**
+4. O que era o *jizya*?
+   a) Um decreto de expulsão · b) O tributo pago pelos "povos do livro" para manter a religião no islã · c) A veste nupcial iemenita · d) O batismo forçado
+   **Gabarito: b.**
+5. Como a maior parte dos teimanim chegou a Israel?
+   a) A pé, pelo deserto · b) De navio, em 1492 · c) De avião, na Operação Tapete Mágico, em 1949-1950 · d) Pela Índia
+   **Gabarito: c.**
+6. O que aconteceu com os judeus que foram ao porto português esperando navios?
+   a) Partiram para Amsterdã · b) Foram batizados à força · c) Foram para o Brasil · d) Foram vendidos como escravos
+   **Gabarito: b.**
+7. Segundo Anita Novinsky, que proporção dos que chegaram ao Brasil era judia?
+   a) 1 em 10 · b) 1 em 4 · c) metade · d) 1 em 100
+   **Gabarito: b.**
+8. Como começou o movimento dos *Bnei Menashe*?
+   a) Com um decreto do governo de Israel · b) Com o sonho de um pastor pentecostal em 1951 · c) Com um teste de DNA · d) Com a chegada de rabinos asquenazitas
+   **Gabarito: b.**
+
+**Verdadeiro ou falso**
+
+9. O teste de DNA é o critério decisivo para saber se alguém descende de Israel. **Falso:** ele nem sempre dá resultado correto e não é fundamental.
+10. "Não apontar o dedo para as estrelas" nasceu do medo de denunciar a observância do Shabat. **Verdadeiro.**
+11. A Inquisição durou cerca de 300 anos. **Verdadeiro.**
+12. Judeus que estavam no Pernambuco holandês ajudaram a fundar Nova York. **Verdadeiro.**
+13. A sinagoga dos *Bnei Menashe* se chama Beit Shalom. **Verdadeiro.**
+
+**Dissertativas**
+
+14. Explique por que a história dos sefaradim diz respeito aos brasileiros.
+    *Resposta esperada:* Expulsos da Espanha em 1492, muitos foram para Portugal, onde foram batizados à força e passaram a ser perseguidos pela Inquisição como hereges se mantivessem qualquer prática judaica. Esses *anussim*, ou cristãos-novos, vieram para o Brasil com as navegações e a colonização; segundo Anita Novinsky, eram 1 em cada 4 dos que chegaram. Por isso a maior parte dos brasileiros descende deles, e costumes de família guardam essa memória.
+15. Por que o teste de DNA não decide a descendência judaica?
+    *Resposta esperada:* Porque cada comunidade se misturou com a população da sua diáspora: sefaradim com ibéricos, asquenazim com russos e germânicos, mizrahim com árabes. Um mizrahi e um asquenazita têm grandes diferenças genéticas e ambos são judeus. O teste ajuda a entender a ancestralidade, mas não é o critério.
+16. Use a analogia do casamento para explicar por que o rosto do judeu muda e a alma não.
+    *Resposta esperada:* Um judeu que se casa com uma chinesa tem filhos mestiços; se os filhos se casam de novo com chineses, a aparência vai mudando a cada geração. O corpo muda, mas a alma judaica continua passando de geração em geração, como um elo inquebrável.
 
 ---
 
@@ -224,7 +268,7 @@ Ele encerra: "vamos falar agora um pouquinho dos judeus africanos, mas esse assu
 - [[kb-ciencia-confirma-40-milhoes-brasileiros-dna-abraao|A ciência e o DNA de Abraão: os brasileiros descendentes de cristãos-novos]] — a genética por trás do que Anita Novinsky diz pela história: a herança sefardita no Brasil.
 - [[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas? A restauração profética das ovelhas da Casa de Israel]] — o retorno dos dispersos (Bnei Menashe, anussim) como o cumprimento profético.
 - [[kb-o-que-a-biblia-previu-para-2026|O que a Bíblia previu para 2026: Efraim, as duas casas e o retorno dos dispersos]] — o mesmo retorno no tempo do fim.
-- [[kb-filho-de-jose-e-o-filho-de-david-jesus-e-yeshua|Mashiach ben Yosef e Mashiach ben David: José do Egito, Yeshua e o "Jesus" romano]] — o pilar Yeshua × "Jesus" romano que o Rav aplica ao judeu sefaradi que crê em Yeshua.
+- [[kb-filho-de-jose-e-o-filho-de-david-jesus-e-yeshua|Mashiach ben Yosef e Mashiach ben David: José do Egito, Yeshua e o "Jesus" romano]] — o pilar Yeshua × "Jesus" romano aplicado ao judeu sefaradi que crê em Yeshua.
 
 **Mini-glossário:**
 - *Teimanim* (תֵּימָנִים): judeus do Iêmen, "os do sul".
@@ -239,22 +283,6 @@ Ele encerra: "vamos falar agora um pouquinho dos judeus africanos, mas esse assu
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **As três diásporas espalharam o povo pelo mundo inteiro**, e por isso há comunidades israelitas em todos os continentes.
-2. **Não existe etnia judaica homogênea.** Dois mil e quinhentos anos de diáspora, mais quase dois mil da romana, misturaram o povo com todas as populações por onde passou.
-3. **O teste de DNA não é o critério.** Compara um mizrahi com um asquenazita e os resultados diferem; a descendência não depende do teste.
-4. **O povo de Israel é "peregrino e estrangeiro" onde estiver.** A diáspora não o encaixa por inteiro em nenhum território.
-5. **A conversão forçada deixou milhões de descendentes escondidos.** Muçulmanos no Iêmen e católicos na Ibéria e no Brasil descendem de judeus pobres ou perseguidos.
-6. **O Brasil é terra de anussim.** A maior parte dos brasileiros descende de judeus forçados à conversão, e os costumes da família guardam a memória (o dedo para as estrelas, o lixo para dentro).
-7. **Crer em Yeshua nunca tirou o status judaico**, desde que se distinga o Yeshua original do "Jesus" romano.
-8. **A alma é o elo.** O rosto muda; a *nefesh* israelita passa de geração em geração.
-
-**Checklist de Aplicação**
-- [ ] Rever a aula com os três mapas ao lado: o do mundo antigo, o das regiões judeo-linguísticas e o das andanças.
-- [ ] Guardar os nomes das comunidades e a região de cada uma: teimanim (Iêmen), sefaradim (Ibéria), asquenazim (Europa central e oriental), mizrahim (Oriente Médio), Beta Israel (Etiópia), Bnei Menashe (Índia), Kaifeng (China).
-- [ ] Perguntar na família se há costumes de origem anusita: o dedo para as estrelas, o lixo no meio da sala, velas na sexta-feira, a roupa nova no fim da semana.
-- [ ] Anotar o que o Rav diz sobre testes de DNA e aguardar a aula do módulo que trata do tema.
-- [ ] Explicar a um amigo, com a analogia do casamento misto, por que o rosto do judeu varia e a alma não.
-- [ ] Ir para a [[kb-diasporas-judaicas-aula-3-judeus-africanos-samaritanos-e-asquenazitas|Aula 3]], que continua com os judeus africanos.
+Vídeo de 33 minutos, aula expositiva com mapas e fotografias reais das comunidades. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/aula-2-mapas.txt`. Onde cada parte está no vídeo: o mapa antigo (min 0 a 2); o mapa das comunidades e a assimilação (min 2 a 4); as andanças (min 4 e 5); os teimanim (min 6 a 12); os sefaradim e o Brasil (min 12 a 27); os Bnei Menashe (min 27 a 30); Kaifeng (min 30 a 32); a conclusão da alma (min 32).

@@ -41,6 +41,11 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]] — quatro festas cumpridas na primeira vinda, três por cumprir na volta.
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — as festas de outono no Apocalipse, Azazel, o jubileu e o abrir e fechar de olhos.
 
+**Módulo Kashrut**
+- [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]] — o alimento como combustível do espírito, a Menorá do rosto e os animais permitidos.
+- [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]] — os quatro reinos, a queda, a arca com sete casais de limpos e Levítico 11.
+- [[kb-kashrut-aula-3-tipos-de-abates|Kashrut, aula 3: os tipos de abate, da roça ao frigorífico e à shechitá]] — quatro tipos de abate comparados e a shechitá.
+
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]
 

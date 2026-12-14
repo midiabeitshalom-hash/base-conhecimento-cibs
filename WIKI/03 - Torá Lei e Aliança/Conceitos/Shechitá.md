@@ -41,6 +41,9 @@ A ideia de que a proibição do sangue é "lei judaica" e não atinge os gentios
 
 A Shechitá funciona como uma devolução. Antes de comer, o homem devolve a D'us a parte que é dele, a vida que está no sangue. Só depois a carne vai à mesa.
 
+## A sangria e a alma do animal
+No abate a tiro, a marretadas ou por pistola pneumática, o animal cai desacordado, o coração diminui os batimentos e o sangue coagula na carne, que fica escura e com cheiro desagradável. Na shechitá, o corte amplo na garganta drena o sangue com o animal vivo; o brilho do olho se apaga e a alma se esvai, como manda Gênesis 9.4 ([[kb-kashrut-aula-3-tipos-de-abates|Kashrut, aula 3: os tipos de abate, da roça ao frigorífico e à shechitá]]).
+
 ## Relacionados
 
 [[Kashrut]] · [[Tum'ah]] · [[Taharah]] · [[Corbanot]] · [[Kapará]] · [[Corban Pessach]] · [[Noach]] · [[Bnei Noach]] · Levítico 1 · Êxodo 12 · [[Torá Cerimonial]]
@@ -50,3 +53,5 @@ A Shechitá funciona como uma devolução. Antes de comer, o homem devolve a D'u
 - [[kb-o-messias-e-a-serpente|O Messias e a serpente: Nechushtan, a guematria 358 e a expiação do justo]]
 - [[kb-lei-x-graca|Lei e Graça: a eternidade da Torá, a função dos sacrifícios e a graça que capacita]]
 - [[kb-o-alimento-proibido-da-biblia-kashrut|O alimento proibido da Bíblia: kashrut, idolatria e a validade das leis alimentares]]
+- [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]]
+- [[kb-kashrut-aula-3-tipos-de-abates|Kashrut, aula 3: os tipos de abate, da roça ao frigorífico e à shechitá]]

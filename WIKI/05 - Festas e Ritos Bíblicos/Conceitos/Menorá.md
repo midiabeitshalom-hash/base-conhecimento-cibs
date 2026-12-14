@@ -45,6 +45,9 @@ A Menorá é ainda a imagem que a base usa para o Messias. O [[Ein Sof]] é a fo
 
 Pendure a Menorá na parede como um calendário. Os três braços da direita já foram acesos na primeira vinda, o do meio ardeu em Atos 2, e os três da esquerda esperam a volta do Rei. Quem conhece a Menorá sabe em que ponto do relógio estamos, e sabe que a luz vem de um só azeite.
 
+## A Menorá do rosto
+O rosto humano tem sete hastes como a Menorá: a boca no centro, e de cada lado uma narina, um olho e um ouvido. Se para o candelabro D'us exigiu o azeite mais puro, por *kal vachomer* exige o melhor alimento para o homem, para que o rosto resplandeça ([[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]]).
+
 ## Relacionados
 
 [[Levítico 23]] · [[Moedim]] · [[Shalosh Regalim]] · [[Shavuot]] · [[Ner HaMa'aravi]] · [[Yoma 39b]] · [[Shechinah]] · [[Kli]] · [[Or HaGanuz]] · Apocalipse 1.12 · [[Segundo Templo]] · [[Mashiach ben Yosef]] · [[Mashiach ben David]]
@@ -55,3 +58,4 @@ Pendure a Menorá na parede como um calendário. Os três braços da direita já
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
+- [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]]

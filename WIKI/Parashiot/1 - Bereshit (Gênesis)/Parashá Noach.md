@@ -41,6 +41,8 @@ date_captured: 2026-10-05
 - [[kb-antiga-raca-gigantes-codigo-binario-ia|A antiga raça de gigantes e o código binário: inteligência artificial, Nefilim e a imagem da besta]] — Torá: Gênesis 11.1; Berit Hadashah: Mateus 24.37
 - [[kb-o-alimento-proibido-da-biblia-kashrut|O alimento proibido da Bíblia: kashrut, idolatria e a validade das leis alimentares]] — Torá: Gênesis 7.2, Gênesis 9.3
 - [[kb-o-que-foi-perdido-no-eden-e-como-restaurar|O que foi perdido no Éden e como restaurar: a Torá como código da criação]] — Torá: Gênesis 8.20
+- [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]] — Torá: Gênesis 7.1-4 e 9.1-3, os animais limpos na arca e a permissão da carne
+- [[kb-kashrut-aula-3-tipos-de-abates|Kashrut, aula 3: os tipos de abate, da roça ao frigorífico e à shechitá]] — Torá: Gênesis 9.4, não comer a carne com a sua alma, o sangue
 
 ## Sequência do ciclo
 

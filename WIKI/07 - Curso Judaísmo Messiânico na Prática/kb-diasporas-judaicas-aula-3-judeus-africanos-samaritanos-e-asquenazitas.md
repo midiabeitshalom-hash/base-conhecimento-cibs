@@ -16,155 +16,198 @@ knowledge_depth: exhaustive-academic
 
 # Diásporas judaicas, aula 3: os judeus africanos, os samaritanos, os asquenazitas e a judaicidade da alma
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Diásporas Judaicas · aula 3 de 4. Continua a [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|aula 2]] e prepara a [[kb-diasporas-judaicas-aula-4-etnias-judaicas-pelo-mundo|aula 4]].*
 
-**Tese Central:** Rav Yosef continua o módulo *Diásporas Judaicas* mostrando, com slides, a presença de comunidades israelitas na África (Somália, África Ocidental, Camarões, Gana, Nigéria, Zimbábue), os samaritanos e os judeus asquenazitas. A conclusão que ele tira das três partes é a mesma: o judaísmo é diverso porque as diásporas espalharam e miscigenaram o povo, e **o que define a judaicidade não é a aparência física, e sim a conexão da alma**, a *nefesh*, passada de geração em geração "como um elo inquebrável". Por isso há católicos, evangélicos e muçulmanos que são judeus assimilados e estão voltando; e por isso o curso existe: para que o aluno possa viver "uma vida 100% judaica", reconectar-se com a herança ancestral e fortalecer a comunidade judaico-messiânica do Brasil.
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a aula que fecha o panorama do módulo. Ela mostra concretamente o que a introdução anunciou como pergunta: o "marcador na alma" do israelita assimilado ([[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução]]). Ao mesmo tempo, desfaz a imagem de que "judeu" é só o judeu asquenazita de chapéu e barba, tão comum no Brasil.
-
-**Nível de Complexidade & Pré-requisitos:** introdutório. Ajuda ter visto a introdução do módulo e a aula sobre os judeus da Península Ibérica e do Iêmen, que o Rav lembra no começo.
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Aula 3 do módulo *Diásporas Judaicas* ([[Curso Judaísmo Messiânico na Prática]]).
-
-**Figuras bíblicas e históricas**
-- A tribo dos Yibir da Somália; os governantes Zuwa de Kukiya e [[Zuwa Alayaman]] (a fala diz "Zua Aliaman").
-- A família Kehat (Ka'ti), descendente de Ismael Enekot al-Yahudi, de Scheida (Marrocos), e os três povos que ela fundou perto de Tombuctu: Kirshamba, Haybomo e Kongougara.
-- Askia Muhammad (na tela, "AskiaMahoma"), que em 1492 exigiu que os judeus de Tombuctu se convertessem ao islã ou partissem.
-- O historiador Leão, o Africano (1526).
-- O rabino Yisrael Oriel (na tela, "YisraelOriel, ex-BodolNgimbus"), da tribo Ba-Saa, em Camarões, ordenado pelo grande rabino sefaradi.
-- O ator estadunidense Yaphet Kotto, filho de um judeu de Camarões.
-- O linguista francês Lilias Homburger e a língua Bankon.
-- Os samaritanos, os asquenazitas e os sefaraditas.
-
-**Escrituras**
-- Sem referência específica citada nesta aula. (A divisão do reino e a rivalidade entre Samaria e Judá, que o Rav retoma, vêm da introdução do módulo.)
-
-**Literatura rabínica e judaica**
-- Sem referência específica citada.
-
-**Literatura do Segundo Templo e historiadores**
-- [[Tarikh al-Sudan e Tarikh al-Fattash]]: crônicas de Tombuctu (século XVII) que registram comunidades judaicas nos impérios de Gana, Mali e Songai, entre elas a dos Bani Israel em 1402.
-- Leão, o Africano, *Descrição da África* (1526): o relato do rei Askia, "um inimigo declarado dos judeus".
-
-**Estudos acadêmicos e científicos**
-- Testes de DNA citados sem autor: a maior parte dos igbos testados, "geneticamente de linha paterna, descende da linhagem dos cohanim", e os lemba têm "traços genéticos comuns com outros grupos judeus". Como conexão, o estudo genético sobre brasileiros já na base ([[Adams et al. 2008]]).
-- Lilias Homburger, *The Negro-African Languages* (As línguas negro-africanas): a língua Bankon seria o *kum*.
-- Estimativas demográficas dos slides: 400.000 israelitas em Camarões em 1920 e 167.000 em 1962; cerca de 30.000 igbos em 2008, em 26 sinagogas; cerca de 820 samaritanos em 2019.
-
-**Ferramentas e modelos conceituais**
-- A diversidade judaica como efeito das diásporas.
-- A judaicidade como conexão da alma (*nefesh*), e não como traço físico ([[Marcador na Alma]]).
-- O retorno de assimilados ao judaísmo como cumprimento do plano de reunir os dispersos.
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Identificar as comunidades judaicas africanas e a região de cada uma: Yibir, Bani Israel de Tindirma, Zuwa de Kukiya, família Kehat, Ba-Saa e Bankon, Sefwi, igbos e lemba.
+2. Citar as fontes históricas da presença judaica na África Ocidental (*Tarikh al-Fattash*, *Tarikh al-Sudan*, Leão, o Africano) e o que cada uma registra.
+3. Explicar quem são os samaritanos e a sua ligação com o antigo reino do Norte.
+4. Explicar quem são os asquenazitas, de onde vieram e como chegaram ao Brasil, e por que o chapéu de pele não é um traje judaico de origem.
+5. Explicar por que muitos cristãos e muçulmanos de hoje são judeus assimilados.
+6. Afirmar e justificar que a judaicidade é definida pela alma, a *nefesh*, e não pela aparência física.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. Abertura: de onde viemos e para onde vamos (00:00)
+### 1. Os judeus que ninguém imagina
 
-"Shalom, shalom. Bem-vindos à nossa maravilhosa aula neste módulo das diásporas judaicas." Rav Yosef situa a aula na sequência: "dando continuidade a tudo que nós falamos nas aulas anteriores", em que se falou dos **judeus da Península Ibérica** e dos **judeus da Península Arábica, na região do Iêmen**, ele vai falar agora dos **judeus africanos**: "você vai ficar bem surpreso com essa aula". Os slides trazem fotografias reais de comunidades judaicas, e a parte escrita vem em texto na tela.
+Já vimos os judeus da Península Ibérica e os da Península Arábica, no Iêmen. Agora vamos à África, e você vai se surpreender. As fotografias destas comunidades são reais: homens de *talit* lendo a Torá, rolos sagrados guardados em aldeias africanas, comunidades que praticam o judaísmo e vivem a sua judaicidade hoje ([[Judeus Africanos]]).
 
-### 2. Somália: os Yibir (00:33)
+### 2. Somália: os Yibir
 
-[na tela: "JUDEUS AFRICANOS", foto antiga de uma comunidade com um rolo da Torá. Texto: "Somália — Yibir é uma tribo que vive na Somália, leste da Etiópia, Djibouti e norte do Quênia. Apesar de que foram muçulmanos durante séculos, afirmam que são descendentes de hebreus que chegaram ao Chifre da África muito antes dos nômades somalis. Dizem que *yibir* significa 'hebreu' em seu idioma."]
+Os **Yibir** são uma tribo que vive na Somália, no leste da Etiópia, em Djibuti e no norte do Quênia. Embora tenham sido muçulmanos durante séculos, afirmam descender de hebreus que chegaram ao Chifre da África muito antes dos nômades somalis, e dizem que *yibir*, na sua língua, significa "hebreu".
 
-Rav Yosef lê isso e faz o primeiro destaque da aula: "preste atenção nisso. **Lembra que eu disse? Muitos cristãos católicos são judeus e muitos muçulmanos são judeus.** E está acontecendo esse retorno de católicos para o judaísmo, de protestantes evangélicos para o judaísmo e de muitos muçulmanos também voltando, **porque são judeus que foram assimilados nesse período das diásporas que aconteceram ao longo dos séculos.**"
+Preste atenção nisso. **Muitos cristãos católicos são judeus, e muitos muçulmanos são judeus.** Está acontecendo um retorno de católicos, de protestantes evangélicos e de muitos muçulmanos ao judaísmo, **porque são judeus assimilados ao longo das diásporas dos séculos**.
 
-### 3. África Ocidental: o Bilad el-Sudan e as crônicas de Tombuctu (01:33)
+### 3. África Ocidental: o Bilad el-Sudan e as crônicas de Tombuctu
 
-[na tela: foto de um homem lendo a Torá com um talit; texto: "Bilad el-Sudan. Hoje em dia pode-se encontrar os descendentes destes judeus nos países da África ocidental, como Serra Leoa, Libéria, Senegal, Gana, Nigéria e muitas outras áreas. De acordo com o Tarikh al-Fattash do século XVII e o Tarikh al-Sudan, várias comunidades judaicas existiram como parte dos impérios de Gana, Mali e Songai. Uma destas comunidades foi formada por um grupo de judeus do Egito, que, supostamente, viajou pelo corredor do Sahel através do Chade em Mali."]
+Hoje se encontram descendentes de judeus em países da África Ocidental como Serra Leoa, Libéria, Senegal, Gana e Nigéria. Duas crônicas de Tombuctu do século XVII, o ***Tarikh al-Fattash*** e o ***Tarikh al-Sudan***, registram várias comunidades judaicas nos impérios de **Gana, Mali e Songai** ([[Tarikh al-Sudan e Tarikh al-Fattash]]). Uma delas teria sido formada por judeus do Egito que viajaram pelo corredor do Sahel, através do Chade, até o Mali.
 
-**Os Bani Israel de 1402.** "O manuscrito C do Tarikh al-Fattash descreve uma comunidade chamada os Bani Israel em 1402, que vivia em Tindirma, possuía **333 poços** e tinha **sete príncipes e um exército**." Rav Yosef: "é um documento histórico que faz essa menção da presença judaica nessa região da África". E as fotos são "atuais dessas comunidades que temos lá, praticando o judaísmo e vivendo a sua judaicidade" ([[Judeus Africanos]]).
+**Os Bani Israel de 1402.** O manuscrito C do *Tarikh al-Fattash* descreve uma comunidade chamada **Bani Israel** ("filhos de Israel") que vivia em **Tindirma** em 1402, com **333 poços, sete príncipes e um exército**. É um documento histórico da presença judaica nessa região da África.
 
-**Zuwa Alayaman (02:58).** [na tela: "Outra destas comunidades era a do governante Zuwa de Kukiya (localizada no rio Níger). Seu nome era conhecido só como Zuwa Alayaman, que significa 'Ele vem do Iêmen'. Segundo uma lenda local, Zuwa Alayaman era membro de uma das comunidades judaicas transportado desde o Iêmen pelos abissínios no século VI, depois da derrota de Dhu Nuwas. Dizia-se que Zuwa Alayaman tinha viajado à África ocidental junto com seu irmão. Eles estabeleceram uma comunidade em Kukiya, nas margens do rio Níger, rio abaixo de Gao. Segundo o Tarikh al-Sudan, depois de Zuwa Alayaman houve 14 governantes Zuwa em Gao antes do surgimento do islã na segunda metade do século XI."] Rav Yosef nota a conotação com os **judeus iemenitas** e "uma possível migração, por causa da perseguição, para essa região africana" ([[Zuwa Alayaman]]).
+**Zuwa Alayaman, "ele vem do Iêmen".** Outra comunidade era a do governante **Zuwa de Kukiya**, às margens do rio Níger. O seu nome era só **Zuwa Alayaman**, que significa "ele vem do Iêmen" ([[Zuwa Alayaman]]). Segundo uma lenda local, ele pertencia a uma das comunidades judaicas levadas do Iêmen pelos abissínios no século VI, depois da derrota de Dhu Nuwas, e viajou para a África Ocidental com o irmão. Os dois fundaram uma comunidade em Kukiya, rio abaixo de Gao. O *Tarikh al-Sudan* registra que, depois dele, houve **14 governantes Zuwa** em Gao antes da chegada do islã, na segunda metade do século XI. A ligação com os judeus iemenitas aponta uma possível migração, por causa da perseguição, para essa região africana.
 
-**Mali e a família Kehat (04:08).** [na tela: "Mali — Muitos mouros e judeus no século XIV, fugindo da perseguição na península ibérica, emigraram para o sul até a zona de Tombuctú, naquele momento parte do Império Songai. Entre eles estava a família Kehat (Ka'ti), descendente de Ismael Enekot Al-yahudi de Scheida (Marrocos). Os filhos desta proeminente família fundaram três povos que ainda existem perto de Tombuctú: Kirshamba, Haybomo e Kongougara."] Rav Yosef liga: "que é o que nós estudamos na história dos Sefaradim".
+**Mali e a família Kehat.** No século XIV, muitos mouros e judeus que fugiam da perseguição na Península Ibérica emigraram para o sul, até a região de Tombuctu, então parte do Império Songai. Entre eles estava a família **Kehat** (*Ka'ti*), descendente de Ismael Enekot al-Yahudi, de Scheida, no Marrocos. Os filhos dessa família fundaram três povoados que ainda existem perto de Tombuctu: **Kirshamba, Haybomo e Kongougara**. É a mesma história dos sefaradim que estudamos, agora do lado africano.
 
-**1492 e a perseguição (05:04).** [na tela: "Em 1492 AskiaMahoma chegou ao poder na região de Tombuctú, previamente tolerante, e decretou que os judeus deviam converter-se ao islã ou ir embora. O judaísmo tornou-se ilegal em Mali e também na Coroa de Castela nesse mesmo ano. Como escreveu o historiador Leão o Africano em 1526: 'O rei (Askia) é um inimigo declarado dos judeus. Ele não permitirá que nenhum viva na cidade. Se ouvir dizer que um comerciante bérbere os frequenta ou faz negócios com eles, ele confisca seus bens.'"] Para o Rav, "isso aqui é um relato histórico a respeito da intolerância religiosa que aconteceu nessa região da África quando se tornou muçulmano."
+**1492, também na África.** Em 1492, Askia Muhammad chegou ao poder em Tombuctu, uma região até então tolerante, e decretou que os judeus deviam se converter ao islã ou ir embora. O judaísmo tornou-se ilegal no Mali no mesmo ano em que se tornou ilegal na Coroa de Castela. O historiador **Leão, o Africano**, escreveu em 1526: "O rei (Askia) é um inimigo declarado dos judeus. Ele não permitirá que nenhum viva na cidade. Se ouvir dizer que um comerciante berbere os frequenta ou faz negócios com eles, ele confisca seus bens." É o relato histórico da intolerância religiosa que tomou essa região quando ela se tornou muçulmana.
 
-### 4. Camarões (05:54)
+### 4. Camarões: os Ba-Saa e os Bankon
 
-[na tela: "Camarões: O rabino Yisrael Oriel, ex-Bodol Ngimbus, nasceu na tribo Ba-Saa. Ele é quem diz que historicamente tinha judeus na região. Também afirmou que a palavra Ba-Saa provém do hebraico 'numa viagem' e significa 'bênção'. O rabino diz ser um levita descendente de Moisés. Segundo informa-se, o rabino Oriel fez aliá em 1988 e foi ordenado como rabino pelo grande rabino sefaradi, e nomeado rabino dos judeus nigerianos. O rabino Oriel afirmou que em 1920 tinha 400 000 israelitas em Camarões, mas em 1962 o número tinha diminuído para 167 000 devido às conversões ao cristianismo e ao islã. O pai de Yaphet Kotto, um ator estadunidense, era um judeu de Camarões. Kotto identifica-se como judeu."]
+O rabino **Yisrael Oriel**, antes chamado Bodol Ngimbus, nasceu na tribo **Ba-Saa**, em Camarões. Ele afirma que havia judeus na região historicamente, que a palavra *Ba-Saa* vem do hebraico, "numa viagem", e significa "bênção", e diz ser levita, descendente de Moisés. Fez *aliá* em 1988, foi ordenado rabino pelo grande rabino sefaradi e nomeado rabino dos judeus nigerianos. Segundo ele, em **1920 havia 400.000 israelitas em Camarões**, e em **1962 eram 167.000**, por causa das conversões ao cristianismo e ao islã. Parte dessa comunidade conseguiu fazer *aliá* e vive hoje em Israel. O pai do ator norte-americano Yaphet Kotto era um judeu de Camarões, e Kotto se identifica como judeu.
 
-Rav Yosef acrescenta que parte da comunidade "conseguiu fazer *aliá* e retornar para Israel e hoje vive em Israel" ([[Judeus Africanos]]).
+Os **Bankon** (também Abaw, Abo, Bo ou Bon) são uma tribo aparentada com os Basaa e os Rombi, ao norte de Duala, no litoral de Camarões. *Bankon* significaria "filho do príncipe" em assírio, um dialeto aramaico. Na obra *The Negro-African Languages*, o estudioso francês Lilias Homburger concluiu que a língua bankon é o ***kum***. E *kum* (קוּם), em hebraico, significa "levanta-te"; os assírios chamavam a Casa de Israel de *Kumri*. Na foto, outra comunidade africana: a sinagoga Moses da congregação Abayudaya, em Nabugoye, Uganda.
 
-**Os Bankon (07:24).** [na tela: "Bankon (Abaw, Abo, Bo, Bon) é uma tribo relacionada com grupos Basaa e Rombi, localizada no norte da cidade de Duala, subdivisão Abo, uma comuna Bonalea, na região litoral de Camarões. A palavra Bankon significa 'filho do príncipe' em assírio, um dialeto aramaico. Em sua obra *The Negro-African Languages*, o erudito francês Lilias Homburger concluiu que a linguagem Bankon é o Kum. A palavra Kum significa 'levanta-te' em hebraico; os assírios chamavam a casa de Israel pelo nome de Kumri."] Foto: a Abayudaya Congregation Moses Synagogue, em Nabugoye. "Mais uma das muitas regiões africanas."
+### 5. Gana, Nigéria e Zimbábue
 
-### 5. Gana, Nigéria e Zimbábue (08:28)
+**Gana.** A comunidade da Casa de Israel de **Sefwi Wiawso** e **Sefwi Sui**, no oeste de Gana, afirma que os seus antepassados descendem de judeus que migraram para o sul pela Costa do Marfim.
 
-**Gana.** [na tela: "A comunidade da Casa de Israel de Sefwi Wiawso e Sefwi Sui, na região ocidental de Gana, afirmam que seus antepassados Sefwi são descendentes de judeus que emigraram ao sul através da Costa do Marfim."]
+**Nigéria: os igbos.** Não se sabe quantos igbos se identificam como judeus, mas a comunidade tem **26 sinagogas** de vários tamanhos, e estima-se que uns **30.000 igbos** praticavam alguma forma de judaísmo em 2008. Testes de DNA mostraram que a maior parte deles, **pela linha paterna, descende dos *cohanim***: tem o mesmo DNA da linhagem sacerdotal.
 
-**Nigéria, os igbos.** "Não se conhece o número de igbos na Nigéria que se identificam como judeus. A comunidade tem **26 sinagogas** de diferentes tamanhos, e estima-se que uns **30 mil igbos** praticavam alguma forma de judaísmo em 2008." O Rav acrescenta o dado genético: "foi feito um teste de DNA… e constatou que a maior parte deles, geneticamente de linha paterna, **descende da linhagem dos cohanim**. Ou seja, tem o mesmo DNA da linhagem sacerdotal. Isso, geneticamente, você tem em alguns estudos."
+**Zimbábue: os lemba.** Muitos lemba praticam o cristianismo, mas conservam rituais e costumes de origem judaica, e se descobriu que têm **traços genéticos comuns com outros grupos judeus**, o que reforça a sua afirmação de antiga ascendência judaica.
 
-**Zimbábue, os lemba.** [na tela: "Descobriu-se que os lemba, muitos dos quais praticam o cristianismo, mas que conservam alguns rituais e costumes que se consideram de origem judaica, têm traços genéticos comuns com outros grupos judeus, o que reforça suas afirmações de antiga ascendência judaica."] E fecha: "tanto os lemba quanto os igbos têm essa ancestralidade judaica, embora sejam pessoas que vivam na região da África, como você está vendo aqui nessas imagens reais."
+Tanto os igbos quanto os lemba têm ancestralidade judaica, embora vivam na África. Isto é uma síntese; no próximo estudo do módulo, vídeos dessas comunidades vão impressionar você.
 
-**Aviso sobre o método.** "Eu estou fazendo aqui uma síntese. **Eu vou mostrar na próxima aula alguns vídeos, que vocês vão ficar muito impressionados.**"
+### 6. Os samaritanos
 
-### 6. Os samaritanos (10:25)
+Os **samaritanos**, que se chamam a si mesmos de israelitas, são um pequeno grupo étnico-religioso originário do antigo **reino de Israel**, o reino do Norte ([[Samaritanos]]). Samaria é o nome histórico e bíblico da região montanhosa em torno da antiga capital desse reino, Samaria, rival do vizinho reino do Sul, Judá, como vimos na introdução do módulo ([[Casa de Israel]], [[Casa de Judá]]). Um estudo de 2019 feito pela própria comunidade estima que sejam **820 pessoas**, que vivem hoje em **Holon**, perto de Tel Aviv, e em **Nablus**, na Cisjordânia. São também israelitas.
 
-[na tela: "SAMARITANOS — Os samaritanos, também conhecidos como israelitas, são um pequeno grupo étnico-religioso originários do Reino de Israel, conhecidos pelos atuais judeus como Samaria. A Samaria é o nome histórico e bíblico de uma região montanhosa do Oriente Médio, constituída pelo antigo reino de Israel, situado em torno de sua antiga capital, Samaria, e rival do vizinho reino do sul, o reino de Judá. Um estudo de 2019 produzido pela comunidade samaritana estima o seu número em 820 pessoas. Atualmente, habitam no distrito de Holon, em Tel Aviv, e Nablus, na Cisjordânia, situadas em Israel e na Palestina."]
+### 7. Os asquenazitas
 
-Rav Yosef: "os samaritanos, eles são conhecidos como israelitas… **Lembra que na introdução desses módulos nós falamos a respeito disso?** [a rivalidade entre o reino do Norte e o reino de Judá]. Então, esses são os samaritanos, também israelitas" ([[Samaritanos]]).
+**Sefarad e Ashkenaz.** Nas diásporas, uma parte do povo foi para *Sefarad*, e daí vêm os **sefaradim**; outra foi para *Ashkenaz*, a Alemanha, e daí vêm os **ashkenazim** ([[Sefarad]], [[Asquenazitas]]).
 
-### 7. Os asquenazitas (11:22)
+Qual é o ponto? Hoje, quando se fala de judaísmo, principalmente no **Brasil**, as pessoas só pensam na comunidade asquenazita, e acham que judeu e judaísmo são só aquela imagem. Mas, como vimos, há uma diversidade enorme, fruto das diásporas.
 
-**Sefarad e Ashkenaz.** "Lembra que nas diásporas eles foram para a região de **Sefarad**, você tem os judeus **sefaradim**, e alguns foram para a região de **Ashkenaz**, que é a Alemanha, e esses são os judeus **ashkenazim**." O ponto: "hoje, quando você vai falar de judaísmo, principalmente no **Brasil**, as pessoas só têm a associação à comunidade ashkenazita. Então acha que judeu e judaísmo é somente essa imagem aqui, muito característica do judaísmo como é conhecido no Brasil. Mas, como nós mostramos, você tem **uma diversidade enorme** através das diásporas que nós tivemos" ([[Asquenazitas]]; [[Sefarad]]).
+**Quem são.** Os judeus asquenazes são um grupo étnico e cultural que, a partir do século VII, se estabeleceu ao longo do rio Reno, na França e na Alemanha, e se espalhou para o norte e o leste da Europa durante a Idade Média. Descendem dos judeus que começaram a se fixar na Europa Ocidental depois da destruição do Primeiro Templo pelo Império Babilônico, em 586 a.E.C. Na Idade Média, a palavra hebraica *Ashkenaz* (אשכנז) foi equiparada à "Germânia", a região da atual Alemanha, dos Países Baixos, do leste da França e de parte da Áustria e da República Tcheca. As perseguições na Europa Ocidental, que se intensificaram com a **Primeira Cruzada, em 1096**, empurraram as comunidades asquenazes para o leste do continente, onde a maioria ficou até o século XX.
 
-**O plano do Criador (12:09).** "Quando nós entendemos essas diásporas e o plano do Criador, que nós vamos falar um pouquinho mais para frente a respeito da **reunião desses dispersos**, você consegue entender todas essas diásporas e **todas essas miscigenações étnicas** que aconteceram." Compara rostos: um israelita do Oriente, "muito mais parecido com o árabe", um judeu de **Kaifeng**, "um judeu chinês, que tem uma face diferente". E enumera: "os asquenazitas têm a característica da região de Ashkenaz, os sefaraditas da região de Sefarad, os **teimanim** da região do Iêmen, os africanos da região da África."
+**O chapéu.** Olhe a foto do judeu de chapéu de pele, a imagem que muita gente acha ser a única forma do judeu. **Esse chapéu não é judaico.** Essa característica não vem do Oriente Médio; vem do leste europeu.
 
-**A judaicidade (12:53).** "**Não é a característica física que determina a judaicidade do indivíduo.** O que determina a judaicidade do indivíduo é essa **conexão da alma, essa *nefesh*** [na fala, *nefesh de Yehud*], **que é passada de geração em geração como um elo inquebrável.** Isso é que determina a judaicidade da pessoa, e, obviamente, viver o judaísmo, que é o propósito, inclusive, deste curso" ([[Marcador na Alma]]).
+**No Brasil.** A presença asquenazita no Brasil começou a tomar forma no fim do século XIX, quando as perseguições na Europa Central e Oriental forçaram muitas comunidades a emigrar para a América. O processo se intensificou até a metade do século XX e chegou ao auge no início da Segunda Guerra, com a invasão da Polônia pelo Terceiro Reich. A **Polônia** é a origem da maioria dos asquenazitas brasileiros; Alemanha, Ucrânia, Países Baixos e Bálcãs também são origens comuns. A maioria se estabeleceu em **São Paulo e no Rio de Janeiro**, que até hoje concentram a maior parte dos judeus brasileiros. O judeu que o brasileiro tem na cabeça, o de Higienópolis e do Rio, é esse. Mas ele é **uma comunidade**: há a comunidade sefaradi e muitas outras que estão se levantando e se fortalecendo com o **retorno das diásporas**.
 
-**O propósito do curso e a esperança (13:16).** "Que todos vocês que estão assistindo possam, de forma livre, independente e autônoma, **viver uma vida 100% judaica**, se reconectar com as suas tradições, com a sua herança ancestral… E, dentro dessa reconexão, se reconectar com outras pessoas, e que a **comunidade judaico-messiânica do Brasil** possa crescer e se tornar grandiosa. E eu espero, tenho essa esperança, que seja **a maior comunidade do mundo. Que o judaísmo messiânico ganhe o mundo.**"
+### 8. O que define o judeu: a alma
 
-**Quem são os asquenazitas (13:53).** [na tela: "JUDEUS ASHKENAZIM — Os judeus asquenazes são um grupo étnico e cultural que, a partir do século VII, se estabeleceu ao longo do rio Reno, na França e na Alemanha, e se espalhou para o norte e leste europeu ao longo da Idade Média. Eles descendem dos judeus que começaram a se estabelecer na Europa Ocidental após a destruição do Primeiro Templo de Jerusalém pelas mãos do Império Babilônico, no ano 586 AEC (antes da Era Comum)." / "Durante a Idade Média, a palavra hebraica Ashkenaz (אשכנז) foi equiparada à 'Germânia', que é o nome histórico para a região que compreende a atual Alemanha, os Países Baixos, a porção oriental da França e parte da Áustria e da República Tcheca. Apesar de originalmente habitarem às margens do Reno, as perseguições aos judeus na Europa ocidental que se intensificaram com o começo da Primeira Cruzada, no ano de 1096, promoveram a migração das comunidades asquenazes para o leste do continente, onde permaneceram, em sua maioria, até o século XX."]
+Quando entendemos as diásporas e o plano do Criador para a **reunião dos dispersos**, entendemos todas essas miscigenações. O israelita do Oriente se parece muito mais com o árabe; o judeu de Kaifeng, um judeu chinês, tem outro rosto. Os asquenazitas têm as características de Ashkenaz, os sefaraditas as de Sefarad, os *teimanim* as do Iêmen, os africanos as da África.
 
-**O chapéu (15:03).** Diante da foto do judeu de chapéu de pele: "uma imagem bem característica do judaísmo que as pessoas conhecem, achando que é a única forma judaica. Se você analisar, **obviamente esse chapéu não é judaico**, e essa característica não é a característica originária do Oriente Médio. É a característica originária da região do leste europeu."
+Então guarde isto: **não é a característica física que determina a judaicidade de uma pessoa.** O que determina a judaicidade é a **conexão da alma**, a ***nefesh*** (נֶפֶשׁ), **que é passada de geração em geração como um elo inquebrável** ([[Marcador na Alma]]). E, junto com ela, viver o judaísmo, que é justamente o propósito deste curso.
 
-**No Brasil (15:23).** [na tela: "A presença de judeus asquenazes no Brasil começou a tomar forma no final do século XIX, quando constantes perseguições sofridas na Europa Central e Oriental forçaram inúmeras comunidades judaicas a buscarem a emigração para a América. Esse processo se intensificou à medida que o mundo se aproximava da metade do século XX, atingindo seu ápice no início da Segunda Guerra, quando a Polônia foi invadida pelas forças nazistas do Terceiro Reich." / "A Polônia é o país de origem da maioria dos ashkenazim brasileiros, mas a Alemanha, a Ucrânia, os Países Baixos e os Balcãs também são origens comuns. A maioria desses imigrantes se estabeleceu nos estados de São Paulo e Rio de Janeiro, locais que até hoje concentram a maior quantidade dos judeus brasileiros."] O Rav: o judeu brasileiro que se tem na imagem, de Higienópolis e do Rio, "é esse tipo de judeu. Mas precisa lembrar que é **uma comunidade**, a comunidade asquenazita, e nós temos a comunidade sefaradim e muitas outras comunidades que estão se levantando e se fortalecendo ao longo desse **retorno das diásporas**."
+O nosso desejo é que cada aluno possa, de forma livre, independente e autônoma, **viver uma vida 100% judaica**, reconectar-se com as suas tradições e a sua herança ancestral, e, nessa reconexão, unir-se a outras pessoas, para que a **comunidade judaico-messiânica do Brasil** cresça e se torne grandiosa. Temos a esperança de que seja a maior comunidade do mundo, e de que o judaísmo messiânico ganhe o mundo.
 
-### 8. Conclusão do módulo (16:39)
-
-"O que eu gostaria de deixar aqui para vocês na conclusão deste módulo: **no próximo módulo vocês vão ver alguns vídeos que vão deixar vocês muito emocionados e muito impactados, no sentido da alma**, para vocês entenderem o que é esse judaísmo e **a reunião desses israelitas exilados, dessas diásporas e dessa reconexão que acontece no tempo final**. Aqui nós temos para vocês todo um panorama." Despede-se: "Shalom, shalom."
+No próximo estudo, os vídeos dessas comunidades vão tocar a alma e mostrar o que é a **reunião dos israelitas exilados e a reconexão que acontece no tempo final** ([[Diásporas Judaicas]], [[Zera Israel]]).
 
 ---
 
-## Assinatura de ensino desta aula
+## Textos-base
 
-- **a) Abertura:** "Shalom, shalom. Bem-vindos à nossa maravilhosa aula nesse módulo das diásporas judaicas" (00:00); liga à aula anterior ("dando continuidade a tudo que nós falamos") e já anuncia o interesse ("você vai ficar bem surpreso com essa aula", 00:27).
-- **b) Ordem do raciocínio:** panorama por regiões, cada uma com um slide de texto e foto: Somália (00:33) → África Ocidental e Tombuctu (01:33) → Camarões (05:54) → Gana, Nigéria e Zimbábue (08:28) → samaritanos (10:25) → asquenazitas (11:22) → a judaicidade da alma (12:53) → o propósito do curso (13:16) → história e Brasil dos asquenazitas (13:53 a 16:39) → conclusão e anúncio do próximo módulo (16:39).
-- **c) Como lê o texto:** não lê versículo. Lê em voz alta o texto dos slides, parafraseia e comenta. Cita as crônicas históricas (Tarikh al-Fattash e al-Sudan, Leão, o Africano) e os nomes em hebraico (*aliá*, *nefesh*, *sefaradim*, *ashkenazim*, *teimanim*).
-- **d) Perguntas:** poucas; a pergunta-guia ("Qual que é o ponto?", 11:41) e o retorno à pergunta do módulo, respondida no meio da aula (a judaicidade da alma).
-- **e) Transições e pedidos de atenção:** "Preste atenção nisso" (01:03); "Lembra que eu disse?" (01:05); "Lembra que na introdução desses módulos nós falamos a respeito disso?" (11:00); "E agora nós vamos falar um pouquinho a respeito dos judeus Ashkenazim" (11:22); "Mas vamos falar um pouquinho sobre os judeus Ashkenazim" (13:50); "É importante falar sobre essa comunidade" (09:11); "Obviamente, gente, que eu estou fazendo aqui uma síntese" (10:16).
-- **f) Analogias:** nenhuma; a força está no material visual (fotos reais de comunidades).
-- **g) Como confronta um erro:** corrige a imagem de que judeu é só o asquenazita ("acha que judeu e judaísmo é somente essa imagem", 11:50; "obviamente esse chapéu não é judaico", 15:12), sem agressão e com ar didático.
-- **h) Tom:** didático e entusiasmado, na primeira pessoa do plural; mistura informação histórica e esperança: "que o judaísmo messiânico ganhe o mundo" (13:47).
-- **i) Fechamento:** conclusão do módulo, anúncio do módulo seguinte ("vídeos que vão deixar vocês muito emocionados e muito impactados, no sentido da alma") e "Shalom, shalom". Sem pedido de inscrição ou contribuição.
+Este estudo não se apoia na leitura de versículos, e sim em fontes históricas e dados das comunidades.
 
----
+| Fonte | O que registra | O que prova neste estudo |
+|---|---|---|
+| *Tarikh al-Fattash* (manuscrito C) | Os Bani Israel de Tindirma em 1402: 333 poços, sete príncipes e um exército | Presença judaica organizada na África Ocidental |
+| *Tarikh al-Sudan* | Zuwa Alayaman e 14 governantes Zuwa em Gao antes do islã | Comunidades vindas do Iêmen na região do Níger |
+| Leão, o Africano, *Descrição da África* (1526) | Askia é "inimigo declarado dos judeus" | A perseguição de 1492 também atingiu a África |
+| Lilias Homburger, *The Negro-African Languages* | A língua bankon é o *kum* | Vestígio linguístico hebraico em Camarões |
+| Testes genéticos (igbos e lemba) | Linhagem paterna dos *cohanim* nos igbos; traços comuns com grupos judeus nos lemba | Ancestralidade judaica em populações africanas |
+| Estudo da comunidade samaritana (2019) | 820 samaritanos, em Holon e Nablus | A sobrevivência dos israelitas do Norte |
 
-## Frases do Rav Yosef
+## Conceitos-chave
 
-- [00:27] "Nós vamos falar um pouquinho sobre os judeus africanos e você vai ficar bem surpreso com essa aula."
-- [01:05] "Muitos cristãos católicos são judeus e muitos muçulmanos são judeus."
-- [01:13] "Está acontecendo esse retorno de católicos para o judaísmo, de protestantes evangélicos para o judaísmo e de muitos muçulmanos também voltando para o judaísmo, porque são judeus que foram assimilados nesse período das diásporas que aconteceram ao longo dos séculos."
-- [02:38] "É um documento histórico que faz essa menção da presença judaica nessa região da África."
-- [09:29] "Geneticamente de linha paterna, descendem da linhagem dos cohanim. Ou seja, tem o mesmo DNA da linhagem sacerdotal."
-- [11:42] "Hoje, quando você vai falar de judaísmo, principalmente no Brasil, as pessoas só têm a associação à comunidade ashkenazim."
-- [12:53] "Não é a característica física que determina a judaicidade do indivíduo. O que determina é essa conexão da alma, essa *nefesh*, que é passada de geração em geração, como um elo inquebrável."
-- [13:22] "Viver uma vida 100% judaica, se reconectar com as suas tradições, com a sua herança ancestral."
-- [13:47] "Que o judaísmo messiânico ganhe o mundo."
-- [15:12] "Obviamente esse chapéu não é judaico, e essa característica não é a característica originária do Oriente Médio."
-- [16:30] "Muitas outras comunidades que estão se levantando e se fortalecendo ao longo desse retorno das diásporas."
+- **[[Judeus Africanos]]:** comunidades de origem israelita na África, da Somália a Camarões, Gana, Nigéria e Zimbábue.
+- **[[Zuwa Alayaman]]:** "ele vem do Iêmen"; governante de Kukiya, às margens do Níger, ligado aos judeus iemenitas.
+- **[[Tarikh al-Sudan e Tarikh al-Fattash]]:** crônicas de Tombuctu do século XVII que registram comunidades judaicas nos impérios de Gana, Mali e Songai.
+- **[[Samaritanos]]:** israelitas do antigo reino do Norte, hoje cerca de 820 pessoas.
+- **[[Asquenazitas]]:** judeus de *Ashkenaz*, a região germânica, que migraram para o leste europeu e, de lá, para o Brasil.
+- **Nefesh (נֶפֶשׁ):** a alma; a alma israelita que se transmite de geração em geração e define a judaicidade ([[Marcador na Alma]]).
+- **Aliá (עֲלִיָּה):** "subida"; a imigração de judeus para Israel.
+
+## Pontos essenciais
+
+1. Muitos cristãos católicos, evangélicos e muçulmanos de hoje são judeus assimilados nas diásporas, e há um retorno em curso.
+2. Os Yibir vivem na Somália, no leste da Etiópia, em Djibuti e no norte do Quênia; *yibir* significaria "hebreu".
+3. O *Tarikh al-Fattash* e o *Tarikh al-Sudan* (século XVII) registram comunidades judaicas em Gana, Mali e Songai.
+4. Em 1402, os Bani Israel de Tindirma tinham 333 poços, sete príncipes e um exército.
+5. Zuwa Alayaman significa "ele vem do Iêmen"; depois dele houve 14 governantes Zuwa em Gao antes do islã.
+6. A família Kehat, vinda da Ibéria pelo Marrocos, fundou Kirshamba, Haybomo e Kongougara, perto de Tombuctu.
+7. Em 1492, Askia Muhammad obrigou os judeus de Tombuctu a se converter ou sair, no mesmo ano da expulsão em Castela.
+8. Leão, o Africano (1526) chamou Askia de "inimigo declarado dos judeus".
+9. O rabino Yisrael Oriel, da tribo Ba-Saa, fez *aliá* em 1988; segundo ele, havia 400.000 israelitas em Camarões em 1920 e 167.000 em 1962.
+10. A língua bankon seria o *kum*, que em hebraico significa "levanta-te"; os assírios chamavam a Casa de Israel de *Kumri*.
+11. Os Sefwi de Gana dizem descender de judeus que vieram pela Costa do Marfim.
+12. Os igbos da Nigéria têm 26 sinagogas, e cerca de 30.000 praticavam alguma forma de judaísmo em 2008; muitos têm DNA paterno dos *cohanim*.
+13. Os lemba do Zimbábue têm traços genéticos comuns com outros grupos judeus.
+14. Os samaritanos são israelitas do antigo reino do Norte; eram 820 em 2019, em Holon e Nablus.
+15. Os asquenazitas se fixaram no Reno a partir do século VII e foram para o leste depois da Primeira Cruzada (1096).
+16. O chapéu de pele não é judaico de origem: vem do leste europeu.
+17. Os asquenazitas chegaram ao Brasil do fim do século XIX à Segunda Guerra, sobretudo da Polônia, e se fixaram em São Paulo e no Rio.
+18. A judaicidade não é definida pela aparência, e sim pela *nefesh*, a alma passada de geração em geração como um elo inquebrável.
+19. O propósito do curso é viver uma vida 100% judaica e fazer crescer a comunidade judaico-messiânica do Brasil.
+
+## Leitura comum e correção
+
+| O que se costuma pensar | O que a história mostra |
+|---|---|
+| Judeu é o asquenazita de chapéu e barba | Os asquenazitas são uma comunidade entre muitas, e o chapéu de pele vem do leste europeu |
+| Não há judeus na África | Crônicas, línguas, sinagogas e testes genéticos mostram comunidades israelitas antigas em várias regiões africanas |
+| Quem é cristão ou muçulmano não tem nada a ver com Israel | Muitos são judeus assimilados nas diásporas, e estão voltando |
+| A aparência física define o judeu | A judaicidade é definida pela alma, a *nefesh*, e pela vida judaica |
+
+## Aplicação prática
+
+- [ ] Rever a introdução do módulo com os mapas das diásporas ao lado.
+- [ ] Guardar os nomes e as regiões: Yibir (Somália), Bani Israel de Tindirma (1402), Kehat de Tombuctu, Zuwa de Kukiya, Ba-Saa e Bankon (Camarões), Sefwi (Gana), igbos (Nigéria), lemba (Zimbábue), samaritanos (Holon e Nablus).
+- [ ] Distinguir sefaradim, asquenazitas, *teimanim* e africanos quando alguém disser que "judeu é um tipo só".
+- [ ] Levar ao próximo estudo a pergunta: o que é a *nefesh* que liga o assimilado ao seu povo?
+- [ ] Viver o judaísmo de forma livre, independente e autônoma, como propõe o curso.
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. O que significa, segundo os próprios Yibir, a palavra *yibir*?
+   a) Filho do príncipe · b) Hebreu · c) Levanta-te · d) Bênção
+   **Gabarito: b.**
+2. Que crônicas de Tombuctu registram comunidades judaicas em Gana, Mali e Songai?
+   a) Talmud e Midrash · b) *Tarikh al-Fattash* e *Tarikh al-Sudan* · c) Antiguidades de Josefo · d) Crônicas de Leão, o Africano
+   **Gabarito: b.**
+3. O que significa o nome Zuwa Alayaman?
+   a) Filho de Israel · b) Ele vem do Iêmen · c) Rei do Níger · d) Sacerdote do Egito
+   **Gabarito: b.**
+4. Em que ano o judaísmo se tornou ilegal em Tombuctu e na Coroa de Castela?
+   a) 1096 · b) 1402 · c) 1492 · d) 1526
+   **Gabarito: c.**
+5. Que dado genético se encontrou em muitos igbos da Nigéria?
+   a) DNA asquenazita · b) Linhagem paterna dos *cohanim* · c) DNA samaritano · d) Nenhum vínculo judaico
+   **Gabarito: b.**
+6. Quem são os samaritanos?
+   a) Judeus convertidos na Ibéria · b) Israelitas do antigo reino do Norte · c) Uma seita do Segundo Templo sem ligação étnica com Israel · d) Judeus do Iêmen
+   **Gabarito: b.**
+7. De que país vem a maioria dos asquenazitas brasileiros?
+   a) Alemanha · b) Ucrânia · c) Polônia · d) Países Baixos
+   **Gabarito: c.**
+8. O que determina a judaicidade de uma pessoa, segundo este estudo?
+   a) A aparência física · b) O teste de DNA · c) A conexão da alma, a *nefesh*, e a vida judaica · d) A língua materna
+   **Gabarito: c.**
+
+**Verdadeiro ou falso**
+
+9. O chapéu de pele é um traje judaico originário do Oriente Médio. **Falso:** vem do leste europeu.
+10. Os Bani Israel de Tindirma tinham, em 1402, 333 poços, sete príncipes e um exército. **Verdadeiro.**
+11. Em Camarões, o número de israelitas caiu de 400.000 (1920) para 167.000 (1962) por causa das conversões. **Verdadeiro.**
+12. Os samaritanos somam hoje cerca de 82.000 pessoas. **Falso:** eram cerca de 820 em 2019.
+
+**Dissertativas**
+
+13. Por que muitos cristãos e muçulmanos de hoje podem ser judeus? Dê um exemplo africano.
+    *Resposta esperada:* Porque nas diásporas muitos judeus foram assimilados, convertidos à força ou por pressão (como o decreto de Askia Muhammad em 1492, ou a queda dos israelitas de Camarões de 400.000 para 167.000 por conversões). Os Yibir, muçulmanos há séculos, dizem descender de hebreus; os lemba, muitos cristãos, guardam costumes judaicos e traços genéticos comuns com judeus.
+14. Explique por que a aparência física não define o judeu.
+    *Resposta esperada:* As diásporas misturaram o povo com as populações locais: o israelita do Oriente parece árabe, o de Kaifeng parece chinês, o asquenazita tem traços europeus, o africano traços africanos. O que define a judaicidade é a alma, a *nefesh*, passada de geração em geração como um elo inquebrável, junto com a vida judaica.
 
 ---
 
 ## Glossário e Rede de Conexões
 
-[[Diásporas Judaicas]] · [[Diáspora Assíria]] · [[Diáspora Romana]] · [[Judeus Africanos]] · [[Zuwa Alayaman]] · [[Samaritanos]] · [[Asquenazitas]] · [[Sefarad]] · [[Marcador na Alma]] · [[Yehudim]] · [[Casa de Israel]] · [[Casa de Judá]] · [[Bnei Anussim]] · [[Zera Israel]] · [[Tarikh al-Sudan e Tarikh al-Fattash]] · [[Curso Judaísmo Messiânico na Prática]]
+[[Diásporas Judaicas]] · [[Diáspora Assíria]] · [[Diáspora Romana]] · [[Judeus Africanos]] · [[Zuwa Alayaman]] · [[Samaritanos]] · [[Asquenazitas]] · [[Sefarad]] · [[Marcador na Alma]] · [[Yehudim]] · [[Casa de Israel]] · [[Casa de Judá]] · [[Bnei Anussim]] · [[Zera Israel]] · [[Tarikh al-Sudan e Tarikh al-Fattash]] · [[Adams et al. 2008]] · [[Curso Judaísmo Messiânico na Prática]]
 
 **Notas relacionadas na base:**
 - [[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução: as três dispersões de Israel e o marcador na alma]] — a introdução do módulo: a divisão do reino, as três diásporas e a pergunta do marcador na alma, que esta aula responde.
@@ -187,21 +230,6 @@ Rav Yosef: "os samaritanos, eles são conhecidos como israelitas… **Lembra que
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **Os israelitas se espalharam por todos os continentes**, e comunidades de origem israelita existem na África, na Ásia, na Europa e nas Américas.
-2. **Muitos que hoje se dizem cristãos ou muçulmanos descendem de judeus assimilados**, e há um retorno em curso.
-3. **A identidade se transmite pela alma.** A *nefesh* israelita passa de geração em geração "como um elo inquebrável".
-4. **A aparência não define o judeu.** Africanos, asquenazitas, sefaraditas, iemenitas e chineses são judeus de rostos diferentes.
-5. **O judeu "de chapéu" é uma comunidade entre muitas.** O traje asquenazita vem da Europa Oriental, e não do Oriente Médio.
-6. **Os samaritanos são israelitas**, do antigo reino do Norte.
-7. **O retorno das diásporas é parte do plano do Criador.** As comunidades "estão se levantando e se fortalecendo".
-8. **O objetivo do curso é viver uma vida judaica completa**, reconectar-se com a herança e crescer a comunidade judaico-messiânica.
-
-**Checklist de Aplicação**
-- [ ] Rever a introdução do módulo com os mapas das diásporas ao lado.
-- [ ] Guardar os nomes e as regiões: Yibir (Somália), Bani Israel de Tindirma (1402), Kehat de Tombuctu, Zuwa de Kukiya, Basaa e Bankon (Camarões), Sefwi (Gana), igbos (Nigéria), lemba (Zimbábue), samaritanos (Holon e Nablus).
-- [ ] Distinguir sefaradim, asquenazitas, teimanim e africanos na conversa com quem acha que "judeu é só um tipo".
-- [ ] Levar ao próximo módulo a pergunta: o que é a *nefesh* que conecta o assimilado ao seu povo?
-- [ ] Aplicar o propósito do curso: viver o judaísmo "de forma livre, independente e autônoma".
+Vídeo de 17 minutos, aula expositiva com slides de texto e fotografias reais das comunidades. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/aula-3.txt`. Onde cada parte está no vídeo: abertura (min 0); Somália (min 0 e 1); África Ocidental e Tombuctu (min 1 a 5); Camarões (min 5 a 8); Gana, Nigéria e Zimbábue (min 8 a 10); samaritanos (min 10); asquenazitas e a judaicidade da alma (min 11 a 16); conclusão do módulo (min 16).

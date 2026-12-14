@@ -16,68 +16,60 @@ knowledge_depth: exhaustive-academic
 
 # Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Calendário Bíblico · aula 4 de 4 (a parte prática). Continua a [[kb-calendario-biblico-aula-3-profecias-dos-moedim|aula 3]]; ajuda ter feito a [[kb-calendario-biblico-aula-1-relogio-da-criacao|aula 1]] (dias e meses em hebraico) e a [[kb-calendario-biblico-aula-2-tempos-determinados|aula 2]] (as datas das festas).*
 
-**Tese Central:** o calendário bíblico se lê **junto com o civil**, na mesma página: as colunas e os números são os do calendário comum, e por cima deles vêm o ano hebraico, o nome do mês em hebraico e em transliteração, o dia hebraico escrito com letras, os horários de acender as luzes do [[Shabat]] e da [[Havdalá]], o [[Rosh Chodesh]] e as festas. Rav Yosef ensina a usar o calendário impresso da Congregação Israelita Beit Shalom pelo exemplo de abril de 2025 (Nissan e Iyar de 5785), escolhido por ser o mês do [[Pessach]]: o dia 1º de abril é 3 de Nissan, a busca do *chametz* cai em 13 de Nissan, o Pessach começa ao fim do Shabat de 14 de Nissan, o primeiro dia de [[Chag HaMatzot]] é o domingo 15, e Rosh Chodesh Iyar começa ao anoitecer de 28 de abril. Para quem não lê hebraico, a chave são duas tabelas: a dos dias e meses e a dos números hebraicos (letras que valem números).
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a quarta e última aula do módulo *Calendário Bíblico*, a parte prática. As três primeiras ensinaram o porquê (o relógio da criação, os tempos determinados, as profecias); esta ensina o como, para que o aluno passe a viver o ano pelo calendário de D'us. O calendário apresentado é uma produção da equipe de voluntários da Beit Shalom, em versão impressa e digital.
-
-**Nível de Complexidade & Pré-requisitos:** introdutório e prático. Ajuda ter feito a [[kb-calendario-biblico-aula-1-relogio-da-criacao|Aula 1]] (dias da semana e meses em hebraico) e a [[kb-calendario-biblico-aula-2-tempos-determinados|Aula 2]] (as datas das festas).
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Aula 4 do módulo *Calendário Bíblico* ([[Curso Judaísmo Messiânico na Prática]]).
-
-**Figuras bíblicas e históricas**
-- Sem figuras citadas. A [[Congregação Israelita Beit Shalom]] e a sua equipe de voluntários aparecem como autoras do calendário.
-
-**Escrituras (Torá · Nevi'im · Ketuvim · Berit Hadashah)**
-- Sem referência específica citada. A aula aplica as datas de Levítico 23 apresentadas na [[kb-calendario-biblico-aula-2-tempos-determinados|Aula 2]].
-
-**Literatura rabínica e judaica**
-- Sem referência específica citada. Práticas citadas: o acendimento das luzes de Shabat, o *Kidush*, a *Havdalá*, a busca do *chametz* (*bedikat chametz*), o *Kabalat Shabat* e o *Sêder de Pessach*.
-
-**Literatura do Segundo Templo e historiadores**
-- Sem referência específica citada.
-
-**Estudos acadêmicos e científicos**
-- Sem referência específica citada.
-
-**Ferramentas e modelos conceituais**
-- O **calendário impresso e digital da Beit Shalom** (uma página por mês, com hebraico, transliteração e português).
-- A **tabela "Dias da semana no calendário judaico"** e a **tabela "Meses do calendário judaico"** (hebraico, transliteração e período gregoriano).
-- A **"Tabela dos números hebraicos"**, de א (1) a ל (30).
-- O **método de comparar a forma das letras**, para quem não lê hebraico.
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Ler, numa página do calendário da Beit Shalom, a data civil e a hebraica lado a lado.
+2. Identificar o ano hebraico e o mês hebraico de cada dia, mesmo sem ler hebraico, comparando a forma das letras.
+3. Converter as letras do dia hebraico em números pela tabela dos números hebraicos (de א, 1, a ל, 30).
+4. Encontrar na página os horários de acender as luzes do Shabat e da Havdalá, e o Rosh Chodesh.
+5. Montar, com o calendário, a semana do Pessach: busca do *chametz*, Sêder e os sete dias de Matzot.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. Abertura: o calendário bíblico junto com o civil (min 0)
+As três etapas anteriores mostraram o porquê: o relógio da criação, os tempos determinados e as profecias. Agora vem o como: ler o [[Calendário Bíblico]] **junto com o calendário civil**, o que usamos normalmente, para viver o ano pelo calendário de D'us. O material é o calendário da [[Congregação Israelita Beit Shalom]], feito pela equipe de voluntários, em versão impressa e digital, com uma página por mês em hebraico, transliteração e português.
 
-"*Shalom, shalom.* Bem-vindos a uma maravilhosa aula." O tema: "como manusear o calendário bíblico", isto é, "como que eu leio esse calendário bíblico em conjunção com o calendário civil, que é o que nós utilizamos normalmente". O slide de abertura, sobre a roda dourada do relógio, diz: "Como ler o calendário".
+Vamos aprender pelo exemplo de **abril de 2025**, escolhido de propósito: é o mês de Nissan, o mês do [[Pessach]]. Assim você aprende a ferramenta e a festa ao mesmo tempo. Siga os passos com o calendário aberto.
 
-### 2. As duas tabelas de apoio: dias e meses (min 0 a 1)
+### Passo 1. Tenha à mão as duas tabelas de apoio: dias e meses
 
-A primeira tela mostra duas tabelinhas. A dos **dias da semana** tem o hebraico, a transliteração e o português: "como que escreve *Yom Rishon*? *Yom Rishon* vai estar escrito assim e domingo está escrito aqui". No calendário digital, explica, há o hebraico, "algumas coisas, poucas coisas na verdade" transliteradas e o português. A dos **meses** traz o hebraico, a transliteração e o período gregoriano aproximado, começando por *Tishrei*, *Cheshvan*, *Kislev*, *Tevet*. "Esses meses também vão estar junto com os meses do calendário civil."
+O calendário vem com duas tabelinhas. A dos **dias da semana** traz o hebraico, a transliteração e o português: por exemplo, como se escreve *Yom Rishon* em hebraico e, ao lado, "domingo". No calendário digital estão o hebraico, poucas coisas transliteradas e o português.
 
-### 3. A página de abril de 2025: primeiro, a leitura civil (min 1 a 3)
+| Hebraico | Transliteração | Português |
+|---|---|---|
+| יוֹם רִאשׁוֹן | Yom Rishon | domingo |
+| יוֹם שֵׁנִי | Yom Sheni | segunda-feira |
+| יוֹם שְׁלִישִׁי | Yom Shlishi | terça-feira |
+| יוֹם רְבִיעִי | Yom Revi'i | quarta-feira |
+| יוֹם חֲמִישִׁי | Yom Chamishi | quinta-feira |
+| יוֹם שִׁשִּׁי | Yom Shishi | sexta-feira |
+| יוֹם שַׁבָּת | Yom Shabat | sábado |
 
-O exemplo é uma página do calendário "desenvolvido pela Congregação Israelita Beit Shalom", o mês de abril, "porque é o mês do Pessach". O topo da página: "5785, נִיסָן – אִיָּר, Nisan, Iyar, abril 2025", com as colunas *Yom Rishon* a *Yom Shabat* em hebraico e em português.
+A dos **meses** traz o hebraico, a transliteração e o período gregoriano aproximado, começando por *Tishrei*, *Cheshvan*, *Kislev* e *Tevet* (a lista completa está na [[kb-calendario-biblico-aula-1-relogio-da-criacao|aula 1]]). Os meses hebraicos aparecem no calendário junto com os meses civis.
 
-"A parte do numeral, não há dificuldade, porque vocês vão ler igual a um calendário normal." As colunas vão de domingo a sábado, e "essa coluna são os dias do Shabat". O Rav percorre: 1º de abril de 2025 é terça-feira, e 8, 15, 22 e 29 também; 5, 12, 19 e 26 de abril são Shabat. "Acredito que sem novidades para todos vocês."
+### Passo 2. Leia primeiro a parte civil: não há novidade
 
-### 4. O ano e o mês hebraicos (min 3 a 5)
+O topo da página de exemplo diz: **"5785, נִיסָן – אִיָּר, Nisan, Iyar, abril 2025"**, com as colunas de *Yom Rishon* a *Yom Shabat* em hebraico e em português.
 
-"Agora a gente vai para a principal parte": "se aqui eu tenho abril de 2025, no calendário judaico, qual é o ano que eu estou?" A página responde: **5785**, "a contagem no calendário judaico".
+A parte dos numerais não tem dificuldade: você lê igual a um calendário normal. As colunas vão de domingo a sábado, e a última coluna é a dos dias de [[Shabat]]. Em abril de 2025, o dia 1º é uma terça-feira, e as terças são 1, 8, 15, 22 e 29. Os Shabatot são 5, 12, 19 e 26 de abril.
 
-Os meses: o hebraico se lê da direita para a esquerda, "mas o calendário você vai usar normalmente da esquerda para a direita, que é como você está habituado". No topo estão *Nisan* (נִיסָן) e *Iyar* (אִיָּר), porque "dentro desse mês de abril você vai ter a mudança do mês no calendário judaico". Por que pôr o nome transliterado ao lado do hebraico? Para o aluno comparar: "mesmo que você não saiba ler, você consegue comparar e ver que é a mesma escrita". Assim ele identifica, em cada quadradinho, a que mês hebraico o dia pertence. "Dia 1º de abril, dentro do calendário hebraico, cai dentro do mês de Nissan."
+### Passo 3. Ache o ano hebraico
 
-### 5. Os números hebraicos: letras que valem números (min 5 a 7)
+Se a página é abril de 2025, qual é o ano no calendário judaico? A própria página responde, no topo: **5785**, a contagem do calendário judaico (o ano 5785 vai de Tishrei de 2024 a Elul de 2025).
 
-O dia hebraico também vem escrito "com caracteres hebraicos", e para isso o material traz a "Tabela dos números hebraicos", que vai até o 30 e pode ser baixada. "O *Alef* vale 1, o *Bet* vale 2, o *Guimel* vale 3." A comparação do Rav: "quando eu vou dizer 1, é como se eu usasse a letra A; 2, a letra B; 3, a letra C. Entenderam? Então é assim que nós escrevemos os números no hebraico, usando as letras."
+### Passo 4. Ache o mês hebraico de cada dia, comparando a forma das letras
+
+O hebraico se lê da direita para a esquerda, mas o calendário você usa normalmente, da esquerda para a direita, como está habituado.
+
+No topo estão dois meses, *Nisan* (נִיסָן) e *Iyar* (אִיָּר), porque **dentro de um mesmo mês civil há uma virada de mês hebraico.** Por que o nome transliterado vem ao lado do hebraico? Para você comparar: **mesmo sem saber ler, você compara e vê que é a mesma escrita.** Assim identifica, em cada quadradinho, a que mês hebraico o dia pertence. O dia 1º de abril, por exemplo, cai dentro do mês de Nissan.
+
+### Passo 5. Leia o dia hebraico: letras que valem números
+
+Em cada quadradinho, o dia hebraico vem escrito com caracteres hebraicos. Para isso o material traz a **"Tabela dos números hebraicos"**, que vai até 30 e pode ser baixada. No hebraico, os números se escrevem com letras: o *Alef* vale 1, o *Bet* vale 2, o *Guimel* vale 3. É como se, em português, para dizer 1 usássemos a letra A; para 2, a letra B; para 3, a letra C ([[Guematria]]).
 
 | Letra | Valor | Letra | Valor | Letra | Valor |
 |---|---|---|---|---|---|
@@ -92,64 +84,147 @@ O dia hebraico também vem escrito "com caracteres hebraicos", e para isso o mat
 | ט | 9 | יח | 18 | כז | 27 |
 | | | | | כח, כט, ל | 28, 29, 30 |
 
-(O 15 e o 16 se escrevem טו e טז, e não יה e יו, que formariam o Nome.)
+Atenção a um detalhe: o 15 e o 16 se escrevem טו (9+6) e טז (9+7), e não יה e יו, que formariam o Nome.
 
-A leitura na página: no quadradinho de 1º de abril está a letra ג, *Guimel*, que vale 3: "dia 1 de abril, no calendário hebraico, é dia 3 de Nissan". Daí em diante: 2 de abril = 4 de Nissan; 3 de abril = 5; 4 de abril = 6. "Óbvio que você está olhando e, se não conhece o hebraico, vai falar: poxa, mas como…? É porque o *Dalet* eu sei que é 4, o *He* eu sei que é 5, o *Vav* eu sei que é 6. Mas você usando a tabelinha, você consegue sem dificuldade nenhuma." O Shabat de 5 de abril é **7 de Nissan**.
+Agora leia a página. No quadradinho de 1º de abril está a letra ג, *Guimel*, que vale 3: **1º de abril é 3 de Nissan.** Daí em diante: 2 de abril = 4 de Nissan (ד, *Dalet*); 3 de abril = 5 (ה, *He*); 4 de abril = 6 (ו, *Vav*). E o Shabat de 5 de abril é **7 de Nissan** (ז). Se você não conhece hebraico, vai olhar e pensar: "mas como?". Com a tabelinha, consegue sem dificuldade nenhuma.
 
-### 6. Os horários do Shabat: luzes e Havdalá (min 7 a 8)
+### Passo 6. Encontre os horários do Shabat: luzes e Havdalá
 
-Na sexta-feira, véspera do Shabat, a página traz "início do Shabat, 17h42", com o desenho de dois castiçais, um pão e uma taça de *Kidush*. "Esse é o horário que você faz o acendimento da luz de Shabat", e a preparação da mesa, "para quem celebra nos moldes judaicos". Nas semanas seguintes: 17h36, 17h34. Na coluna do sábado, o término: 18h35, 18h29, "o horário que o dia sagrado termina", "quando nós fazemos a *Havdalá*, que é a cerimônia de separação". "Nós fazemos o acendimento da luz para recebimento do Shabat, e no término do Shabat nós fazemos uma cerimônia de separação do dia sagrado, recebendo ele na véspera e se despedindo dele quando ele finaliza." Essas informações vêm em todos os meses.
+Na sexta-feira, véspera do Shabat, a página traz **"início do Shabat, 17h42"**, com o desenho de dois castiçais, um pão e uma taça de *Kidush* (קִדּוּשׁ). É o horário de acender as luzes do Shabat e preparar a mesa, para quem celebra nos moldes judaicos. Nas semanas seguintes: 17h36, 17h34.
 
-### 7. Rosh Chodesh: quando o mês vira (min 8 a 10)
+Na coluna do sábado está o término: 18h35, 18h29. É a hora em que o dia sagrado termina e fazemos a ***Havdalá*** (הַבְדָּלָה), a cerimônia de separação ([[Havdalá]]). Acendemos a luz para receber o Shabat na véspera e, quando ele termina, fazemos a cerimônia de separação do dia sagrado: **recebemos o Shabat na véspera e nos despedimos dele quando ele finaliza.** Essas informações vêm em todos os meses.
 
-O calendário marca o *Rosh Chodesh*, "quando que é a lua nova, ou seja, quando que o mês vira". No exemplo, 28 de abril é **30 de Nissan**. "Ao anoitecer, na segunda-feira, você tem início ao novo mês, que é o mês de *Iyar*." Os quadradinhos seguintes mostram *Iyar* em hebraico, e o dia marcado com א, *Alef*: "dia 1 de Iyar", e depois "dia 2 de Iyar". Quando se celebra Rosh Chodesh? "No anoitecer da segunda-feira, dia 30 de Nissan, 28 de abril, e durante o dia de 29 de abril ou dia 1º de Iyar." "Uma informação importante que vai agregar muito conhecimento para quem utiliza esse maravilhoso calendário."
+### Passo 7. Marque o Rosh Chodesh: quando o mês vira
 
-### 8. A semana de Pessach de 5785 na página (min 10 a 13)
+O calendário marca o ***Rosh Chodesh*** (רֹאשׁ חֹדֶשׁ), a "cabeça do mês": a lua nova, ou seja, quando o mês vira ([[Rosh Chodesh]]). No exemplo, 28 de abril é **30 de Nissan**. Ao anoitecer dessa segunda-feira começa o novo mês, *Iyar*. Os quadradinhos seguintes mostram *Iyar* em hebraico, com o dia marcado por א, *Alef*: dia 1 de Iyar; depois, dia 2 de Iyar.
 
-"E aí por isso que nós pegamos o mês de abril, que é o mês de Nissan, onde nós celebramos o Pessach." A semana dos preparativos, como o Rav a lê na página:
+Então, quando se celebra o Rosh Chodesh? **Do anoitecer da segunda-feira, 30 de Nissan (28 de abril), até o fim do dia 29 de abril, que é 1º de Iyar.** O dia hebraico começa ao anoitecer, e por isso o mês novo começa na noite anterior ao dia civil.
+
+### Passo 8. Monte a semana do Pessach
+
+É por isso que escolhemos abril, o mês de Nissan, em que se celebra o Pessach. Veja a semana dos preparativos na página de 5785:
 
 | Civil | Hebraico | O que acontece |
 |---|---|---|
-| Sexta, 11 de abril | 13 de Nissan | véspera de Shabat; a busca e a inspeção do *chametz*: vasculhar a casa e tirar "todo e qualquer *chametz*", que não pode mais permanecer na posse nem ser usado |
+| Sexta, 11 de abril | 13 de Nissan | véspera de Shabat; a busca e a inspeção do *chametz* (*bedikat chametz*): vasculhar a casa e tirar todo e qualquer *chametz*, que não pode mais permanecer na posse nem ser usado |
 | Sexta ao anoitecer | — | *Kabalat Shabat* normal, às 17h36 |
-| Sábado, 12 de abril | 14 de Nissan | Shabat; ao terminar o Shabat semanal, "inicia-se então o Pessach": o *Sêder de Pessach*, o jantar cerimonial, de 14 para 15 |
-| Domingo, 13 de abril | 15 de Nissan | feriado religioso, "o primeiro dia dos pães ázimos", *Chag HaMatzot* |
-| 13 a 19 de abril | 15 a 21 de Nissan | sete dias sem fermento: "completamente proibidos de comer ou possuir levedura"; marcados com a imagem de três *matzot* |
-| Sábado, 19 de abril | 21 de Nissan | outro Shabat; "no final do Shabat termina essa semana do *Chag HaMatzot*" |
+| Sábado, 12 de abril | 14 de Nissan | Shabat; quando termina o Shabat semanal, ao anoitecer do sábado, começa o Pessach: o *Sêder de Pessach*, o jantar cerimonial, de 14 para 15 |
+| Domingo, 13 de abril | 15 de Nissan | feriado religioso, o primeiro dia dos pães ázimos, *Chag HaMatzot* |
+| 13 a 19 de abril | 15 a 21 de Nissan | sete dias sem fermento: completamente proibido comer ou possuir levedura; marcados com a imagem de três *matzot* |
+| Sábado, 19 de abril | 21 de Nissan | outro Shabat; no fim desse Shabat termina a semana de *Chag HaMatzot* |
 
-### 9. Os feriados de Israel e o fechamento (min 13 a 14)
+Repare em duas coisas. Primeiro, **a festa começa antes, na preparação**: a busca do *chametz* na véspera faz parte do calendário ([[Chag HaMatzot]]). Segundo, **o dia hebraico começa ao anoitecer**: por isso o [[Sêder de Pessach]] de 5785 foi ao fim do Shabat de 14 de Nissan, e o feriado caiu no domingo, 15.
 
-O calendário traz também "feriados judaicos, feriados na terra de Israel". O exemplo: *Yom HaShoah*, "o dia da lembrança do Holocausto", em 25 de abril ou 27 de Nissan, "um feriado israelense". Enquanto as outras páginas passam na tela, o Rav destaca que o calendário "tem uma infinidade de utilidades, porque todos os meses trazem essas informações e essas maravilhosas imagens também que tornam o calendário muito, muito bonito". E fecha: "esperamos que vocês possam fazer um maravilhoso uso desse precioso calendário, elaborado com muito cuidado e com muito carinho por toda a equipe de voluntários aqui da Beit Shalom. *Shalom, shalom.*"
+### Passo 9. Note os feriados de Israel
 
----
+O calendário traz também os feriados da terra de Israel. No exemplo: ***Yom HaShoah*** (יוֹם הַשּׁוֹאָה), o dia da lembrança do Holocausto, em **25 de abril, 27 de Nissan**, um feriado israelense.
 
-## Assinatura de ensino desta aula
-
-- **a) Abertura:** "*Shalom, shalom.* Bem-vindos a uma maravilhosa aula" (min 0), seguida do objetivo prático em uma frase ("como manusear o calendário bíblico").
-- **b) Ordem do raciocínio:** do conhecido ao novo. Primeiro o que não muda (as colunas e os números civis, "sem novidades para todos vocês"), depois o ano hebraico, o mês, o dia em letras, os horários do Shabat, o Rosh Chodesh e, por fim, a semana da festa. Cada camada é lida no mesmo exemplo de página.
-- **c) Como lê o texto:** aqui o "texto" é a página do calendário, e ele a lê com o cursor, quadradinho por quadradinho, nomeando a data civil e a hebraica lado a lado ("dia 11 de abril é o dia 13 de Nissan").
-- **d) Perguntas:** "Se aqui eu tenho abril de 2025, no calendário judaico, qual é o ano que eu estou?" (min 3); "Por que é importante?" (min 4); "Então, que dia que é aqui?" (min 6); "Entenderam?" (min 5); "Então, o que isso está indicando para vocês?" (min 7); "Quando que eu celebro Rosh Chodesh?" (min 9).
-- **e) Transições e pedidos de atenção:** "Só para contextualizar" (min 0); "Dito isso, agora a gente vai para a principal parte" (min 3); "Outra informação importante que esse calendário traz" (min 7, 8 e 10); "Essa informação é muito importante" (min 9); "está vendo aqui?" e "tá vendo?" (min 4 e 9).
-- **f) Analogias:** as letras hebraicas que valem números como se, em português, A valesse 1, B valesse 2 e C valesse 3 (min 5); o Shabat recebido na véspera e despedido no fim, como uma visita (min 8).
-- **g) Como confronta um erro:** antecipa a dificuldade do aluno e a desarma ("Óbvio que você está olhando aqui, se não conhece o hebraico, você vai falar: poxa, mas como…? Mas usando a tabelinha, você consegue sem dificuldade nenhuma").
-- **h) Tom:** de tutorial paciente e de apresentação orgulhosa de um material da comunidade ("esse maravilhoso calendário, diga-se de passagem").
-- **i) Fechamento:** voto de bom uso e agradecimento à equipe de voluntários da Beit Shalom, com "*Shalom, shalom*".
-- **j) Novidade para a biblioteca de ensino:** a **aula-tutorial sobre um material da congregação**, lida ao vivo na tela; o **método de comparar a forma das letras** para quem não lê hebraico; e a escolha de um **mês-exemplo pelo valor da festa** (abril, por ser Nissan e Pessach), que permite ensinar a ferramenta e a festa ao mesmo tempo.
+Todos os meses trazem essas informações e imagens que tornam o calendário muito bonito. Ele tem uma infinidade de utilidades: faça bom uso desse material, preparado com muito cuidado e carinho pela equipe de voluntários da Beit Shalom.
 
 ---
 
-## Frases do Rav Yosef
+## Textos-base
 
-- [min 0] "Nós vamos ensinar vocês como manusear o calendário bíblico."
-- [min 1] "A parte do numeral, não há dificuldade, porque vocês vão ler igual a um calendário normal."
-- [min 3] "Se aqui eu tenho abril de 2025, no calendário judaico, qual é o ano que eu estou?"
-- [min 4] "Mesmo que você não saiba ler, você consegue comparar e ver que é a mesma escrita."
-- [min 5] "Quando eu vou dizer 1, é como se eu usasse a letra A."
-- [min 6] "Dia 1 de abril, no calendário hebraico, é dia 3 de Nissan."
-- [min 8] "Recebendo ele na véspera e se despedindo dele quando ele finaliza."
-- [min 8] "Quando que é a lua nova, ou seja, quando que o mês vira."
-- [min 11] "Quando terminar o Shabat, que é o Shabat semanal, ao anoitecer do sábado, inicia-se então o Pessach."
-- [min 14] "Elaborado com muito cuidado e com muito carinho por toda a equipe de voluntários aqui da Beit Shalom."
+| Referência | O que diz | O que prova neste estudo |
+|---|---|---|
+| Levítico 23.5-6 (ver [[kb-calendario-biblico-aula-2-tempos-determinados|aula 2]]) | Pessach no dia 14; pães ázimos do 15 ao 21 | As datas que a página de abril de 2025 mostra |
+| Levítico 23.3 | O sétimo dia, Shabat do Eterno | A coluna do Shabat e os horários de entrada e saída |
+
+Este estudo é prático: não traz novas passagens, mas aplica ao calendário as datas de Levítico 23 dos estudos anteriores ([[Moedim]]).
+
+## Conceitos-chave
+
+- **Calendário bíblico junto com o civil:** a mesma página traz as duas contagens; os números civis se leem como sempre.
+- **Números hebraicos:** os dias do mês se escrevem com letras (א = 1, ב = 2, ג = 3… ל = 30); 15 e 16 são טו e טז ([[Guematria]]).
+- **[[Rosh Chodesh]] (רֹאשׁ חֹדֶשׁ):** a lua nova, a virada do mês; começa ao anoitecer do último dia do mês anterior.
+- **[[Havdalá]] (הַבְדָּלָה):** a cerimônia de separação no fim do Shabat.
+- **Kabalat Shabat (קַבָּלַת שַׁבָּת):** o recebimento do Shabat, com o acendimento das luzes na véspera.
+- **Bedikat chametz (בְּדִיקַת חָמֵץ):** a busca do fermento na véspera do Pessach.
+
+## Pontos essenciais
+
+1. O calendário bíblico se lê junto com o civil, na mesma página.
+2. O calendário da Beit Shalom é impresso e digital, com hebraico, transliteração e português, uma página por mês.
+3. Duas tabelas de apoio: a dos dias da semana e a dos meses (hebraico, transliteração, período gregoriano).
+4. As colunas vão de domingo a sábado; a última é a do Shabat.
+5. Em abril de 2025, o dia 1º é terça-feira, e os Shabatot são 5, 12, 19 e 26.
+6. Abril de 2025 corresponde ao ano hebraico 5785.
+7. Num mês civil pode haver dois meses hebraicos; em abril de 2025, Nisan e Iyar.
+8. Quem não lê hebraico compara a forma das letras com o nome transliterado.
+9. Os dias hebraicos se escrevem com letras: Alef = 1, Bet = 2, Guimel = 3; a tabela vai até 30.
+10. 15 e 16 se escrevem טו e טז, para não formar o Nome.
+11. 1º de abril de 2025 = 3 de Nissan (ג); 5 de abril = 7 de Nissan.
+12. A página dá o horário de acender as luzes (17h42, 17h36, 17h34) e o fim do Shabat (18h35, 18h29).
+13. O Shabat é recebido na véspera e despedido na Havdalá.
+14. 28 de abril = 30 de Nissan; ao anoitecer começa Rosh Chodesh Iyar, que vai até o fim de 29 de abril (1º de Iyar).
+15. A busca do *chametz* foi na sexta, 11 de abril (13 de Nissan).
+16. O Sêder foi ao fim do Shabat de 12 de abril (14 de Nissan), de 14 para 15.
+17. O primeiro dia de Matzot foi o domingo, 13 de abril (15 de Nissan); a semana terminou no fim do Shabat de 19 de abril (21 de Nissan).
+18. *Yom HaShoah* caiu em 25 de abril, 27 de Nissan.
+
+## Leitura comum e correção
+
+| O que se costuma pensar | O que o calendário mostra |
+|---|---|
+| Para usar o calendário bíblico é preciso ler hebraico | Basta comparar a forma das letras e usar a tabela dos números |
+| Cada mês civil corresponde a um mês hebraico | Num mesmo mês civil o mês hebraico vira; em abril de 2025, Nisan e Iyar |
+| O dia hebraico começa à meia-noite, como o civil | Começa ao anoitecer: o Rosh Chodesh e o Sêder começam na noite anterior ao dia civil |
+| A festa começa no dia do feriado | Começa na preparação: a busca do *chametz* na véspera está no calendário |
+
+## Aplicação prática
+
+- [ ] Pegar o calendário da Beit Shalom (impresso ou digital) e localizar o mês atual em hebraico.
+- [ ] Descobrir, pela tabela dos números, que dia do mês hebraico é hoje.
+- [ ] Anotar o horário de acender as luzes do próximo Shabat e o da Havdalá.
+- [ ] Marcar o próximo Rosh Chodesh e observar a lua nova nessa noite.
+- [ ] Localizar no calendário o próximo Pessach e montar a semana dos preparativos (busca do *chametz*, Sêder, Matzot).
+- [ ] Rever as aulas 1 a 3 do módulo com o calendário aberto ao lado.
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. Que ano hebraico corresponde a abril de 2025?
+   a) 5782 · b) 5784 · c) 5785 · d) 5789
+   **Gabarito: c.**
+2. Que letra hebraica vale 3?
+   a) א · b) ב · c) ג · d) ד
+   **Gabarito: c.**
+3. Num quadradinho de abril de 2025 aparece ז. Que dia de Nissan é esse, e que dia civil?
+   a) 5 de Nissan, 3 de abril · b) 7 de Nissan, 5 de abril · c) 7 de Nissan, 7 de abril · d) 17 de Nissan, 15 de abril
+   **Gabarito: b.**
+4. Como se escreve o dia 15 em hebraico?
+   a) יה · b) טו · c) יו · d) טז
+   **Gabarito: b.**
+5. Na página, ao lado de "início do Shabat, 17h42", o que se faz nesse horário?
+   a) A Havdalá · b) O acendimento das luzes do Shabat · c) A busca do *chametz* · d) O Rosh Chodesh
+   **Gabarito: b.**
+6. 28 de abril de 2025 é 30 de Nissan. Quando começa o Rosh Chodesh Iyar?
+   a) À meia-noite de 29 de abril · b) Ao anoitecer de 28 de abril · c) Ao amanhecer de 30 de abril · d) No Shabat seguinte
+   **Gabarito: b.**
+7. Em 5785, em que dia civil foi a busca do *chametz*?
+   a) Quinta, 10 de abril · b) Sexta, 11 de abril · c) Sábado, 12 de abril · d) Domingo, 13 de abril
+   **Gabarito: b.**
+8. Em 5785, quando foi o Sêder de Pessach?
+   a) Sexta, 11 de abril, ao anoitecer · b) Ao fim do Shabat de 12 de abril (14 de Nissan) · c) Domingo, 13 de abril, ao meio-dia · d) Sábado, 19 de abril
+   **Gabarito: b.**
+
+**Verdadeiro ou falso**
+
+9. Para usar o calendário, é preciso ler o hebraico da direita para a esquerda em toda a página. **Falso:** o calendário se usa normalmente, da esquerda para a direita; o hebraico se reconhece pela forma.
+10. Num mesmo mês civil podem aparecer dois meses hebraicos. **Verdadeiro.**
+11. A Havdalá marca o fim do Shabat. **Verdadeiro:** é a cerimônia de separação do dia sagrado.
+12. Os sete dias de Matzot em 5785 foram de 13 a 19 de abril. **Verdadeiro:** 15 a 21 de Nissan.
+13. *Yom HaShoah* é uma festa de Levítico 23. **Falso:** é um feriado israelense, o dia da lembrança do Holocausto (27 de Nissan).
+
+**Dissertativas**
+
+14. Descreva, passo a passo, como descobrir a data hebraica de um dia qualquer no calendário da Beit Shalom, sem saber ler hebraico.
+    *Resposta esperada:* localizar o dia civil na página, lida normalmente; ver no topo o ano hebraico; comparar a forma das letras do mês no quadradinho com os nomes transliterados do topo para saber o mês; ler a letra do dia e convertê-la pela tabela dos números hebraicos (ex.: ג = 3). Assim, 1º de abril de 2025 = 3 de Nissan de 5785.
+15. Explique por que o Rosh Chodesh e o Sêder começam na noite anterior ao dia civil, usando os exemplos de abril de 2025.
+    *Resposta esperada:* o dia hebraico começa ao anoitecer. O Rosh Chodesh Iyar começa ao anoitecer de 28 de abril (30 de Nissan) e vai até o fim de 29 de abril (1º de Iyar). O Sêder começa ao fim do Shabat de 12 de abril (14 de Nissan), de 14 para 15, e o feriado de Matzot é o domingo, 13 de abril (15 de Nissan).
+16. Com o calendário, monte a semana do Pessach de 5785, da preparação ao fim de Matzot.
+    *Resposta esperada:* sexta, 11 de abril (13 de Nissan): busca do *chametz* e Kabalat Shabat às 17h36; sábado, 12 de abril (14 de Nissan): no fim do Shabat, o Sêder; domingo, 13 de abril (15 de Nissan): primeiro dia de Chag HaMatzot; 13 a 19 de abril (15 a 21 de Nissan): sete dias sem levedura; no fim do Shabat de 19 de abril (21 de Nissan), termina a semana.
 
 ---
 
@@ -177,21 +252,6 @@ O calendário traz também "feriados judaicos, feriados na terra de Israel". O e
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **O calendário bíblico se vive junto com o civil.** A mesma página traz as duas contagens.
-2. **O hebraico se reconhece pela forma.** Quem não lê compara o nome transliterado com a escrita.
-3. **Os dias hebraicos se escrevem com letras.** Alef = 1, Bet = 2, Guimel = 3; a tabela vai até 30.
-4. **O Shabat tem horário de entrada e de saída.** Luzes na véspera, Havdalá no fim: receber e despedir.
-5. **O mês vira na lua nova.** Rosh Chodesh começa ao anoitecer do último dia do mês anterior.
-6. **O dia hebraico começa ao anoitecer.** Por isso o Sêder de 5785 foi ao fim do Shabat de 14 de Nissan, e o feriado, no domingo, 15.
-7. **A festa começa antes, na preparação.** A busca do *chametz* na véspera faz parte do calendário.
-
-**Checklist de Aplicação**
-- [ ] Pegar o calendário da Beit Shalom (impresso ou digital) e localizar o mês atual em hebraico.
-- [ ] Descobrir, pela tabela dos números, que dia do mês hebraico é hoje.
-- [ ] Anotar o horário de acender as luzes do próximo Shabat e o da Havdalá.
-- [ ] Marcar o próximo Rosh Chodesh e observar a lua nova nessa noite.
-- [ ] Localizar no calendário o próximo Pessach e montar a semana dos preparativos (busca do *chametz*, Sêder, Matzot).
-- [ ] Rever as aulas 1 a 3 do módulo com o calendário aberto ao lado.
+Vídeo de 15 minutos, tutorial lido ao vivo sobre a página de abril de 2025 (Nissan e Iyar de 5785) do calendário da Beit Shalom, com as tabelas de dias, meses e números hebraicos na tela. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/calendario-aula-4-como-utilizar.txt`. Onde cada parte está no vídeo: tabelas de apoio (min 0 e 1); leitura civil (min 1 a 3); ano e mês hebraicos (min 3 a 5); números hebraicos (min 5 a 7); horários do Shabat (min 7 e 8); Rosh Chodesh (min 8 a 10); a semana de Pessach (min 10 a 13); feriados de Israel e fechamento (min 13 e 14).

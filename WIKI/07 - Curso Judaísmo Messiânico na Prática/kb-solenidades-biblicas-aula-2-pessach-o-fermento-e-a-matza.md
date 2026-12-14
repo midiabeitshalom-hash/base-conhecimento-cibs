@@ -16,152 +16,244 @@ knowledge_depth: exhaustive-academic
 
 # Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Solenidades Bíblicas · aula 2 de 5. Continua a [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|aula 1]] e prepara a [[kb-solenidades-biblicas-aula-3-resumo-das-festas|aula 3]].*
 
-**Tese Central:** o fermento de Pessach é uma figura do **pecado que passa de geração em geração**. Adão é o primeiro pão: D'us amassou o pó com água, deu forma e soprou vida; a serpente pôs o veneno na massa, e esse fermento passou, como a massa de ontem passa para a de hoje, a filhos, netos e bisnetos. Por isso, no Pessach, D'us manda queimar o fermento e comer só *matzá* por sete dias: tirar o fermento da casa é tirar o pecado da vida. Quando [[Yeshua]], 1.500 anos depois do Egito, senta à mesa do *sêder* com os discípulos e diz do pão "isto é o meu corpo", o pão é *matzá*: Ele, o "último Adão", é o pão sem fermento que o Pai deu para tirar o pecado do mundo. Daí a conclusão prática: **a ceia com pão fermentado contradiz o que o mandamento ensina**, porque o pão fermentado representa o corpo de Adão caído e não o corpo do Mashiach. É o que Sha'ul ensina em 1 Coríntios 11 (comer "sem discernir o corpo") e 1 Coríntios 5 ("um pouco de fermento leveda toda a massa").
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a aula 2 do módulo *Solenidades Bíblicas*, continuação direta da aula 1, que parou no meio do exemplo da massa velha. Ela liga Êxodo 12, Mateus 26 e as cartas de Sha'ul numa linha só e corrige três práticas: celebrar a ceia com pão fermentado, transformá-la em rito mensal desligado da data, e reduzi-la a um recorte de 20 minutos de uma cerimônia judaica de três horas. Explica também por que esse conhecimento se perdeu: quando o cristianismo expulsou os judeus, o conhecimento foi embora com eles.
-
-**Nível de Complexidade & Pré-requisitos:** introdutório. Pressupõe a aula anterior ([[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1]]). Ajuda conhecer [[Pessach]], [[Chag HaMatzot]] e [[Sêder de Pessach]], e a leitura da semana da paixão em [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua]].
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Aula 2 do módulo *Solenidades Bíblicas* ([[Curso Judaísmo Messiânico na Prática]]).
-
-**Figuras bíblicas e históricas**
-- [[Adam HaRishon]], o primeiro "pão", feito do pó e da água, em quem a serpente pôs o veneno.
-- [[Yeshua]], o "último Adão", que no *sêder* toma a *matzá* e o cálice como símbolos do seu corpo e do seu sangue.
-- [[Moshe Rabenu]], que transmite as instruções do Pessach no Egito.
-- [[Sha'ul HaShaliach]] (Paulo), que ensina às congregações a ceia com *matzá* e a remoção do "fermento velho".
-- Os *talmidim* que perguntam "onde queres que preparemos o Pessach?".
-
-**Escrituras (Torá · Nevi'im · Ketuvim · Berit Hadashah)**
-- Torá: Gênesis 2.7 (o homem formado do pó e o sopro de vida); Gênesis 3 (a serpente); Êxodo 12 (o cordeiro, a *matzá*, a pena de ser cortado do povo); [[Levítico 23|Levítico 23.6]] (sete dias de pães ázimos, de 15 a 21).
-- Berit Hadashah: Mateus 26.2 ("daqui a dois dias é o Pessach, e o Filho do Homem será entregue"); Mateus 26.17; Mateus 26.26; 1 Coríntios 11.23-30; 1 Coríntios 5.6-8; e a figura do "último Adão" ([[1 Coríntios 15.45]]).
-
-**Literatura rabínica e judaica**
-- "O que nossos sábios vão nos ensinar": o pão representa a humanidade, e a massa fermentada, o primeiro homem. Sem obra citada nominalmente.
-- A regra dos 18 minutos para a *matzá*; a queima do *chametz*; o *Sêder* de Pessach de cerca de três horas.
-
-**Literatura do Segundo Templo e historiadores**
-- Sem referência específica citada.
-
-**Estudos acadêmicos e científicos**
-- Sem referência específica citada.
-
-**Ferramentas e modelos conceituais**
-- **Adão como o primeiro pão**: farinha (pó) + água + mãos que amassam + sopro = homem; serpente = veneno; pecado = fermento.
-- **A massa que passa de geração em geração**: o mesmo fermento na massa de hoje, de ontem e de anteontem, como o pecado de Adão nos descendentes.
-- **O egípcio que imita sem entender**: prática sem conhecimento (sangue de cachorro na porta) não protege.
-- **"Quem fez o convite veio participar"**: Yeshua à mesa do *sêder* como o dono da festa que comparece.
-- **O recorte de 20 minutos de uma cerimônia de três horas**: a ceia cristã como pedaço do *Sêder*.
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Explicar o que é o *chametz* e o que a Torá manda fazer com ele no Pessach, com a pena de quem desobedece.
+2. Descrever a *matzá*: ingredientes, tempo de preparo e quando ela é comida.
+3. Mostrar, por Gênesis 2.7, por que o pão representa o homem e o fermento representa o pecado que passa de geração em geração.
+4. Provar por Mateus 26 que o pão que Yeshua chamou de "meu corpo" era *matzá*, e explicar por que Ele é o "último Adão", o pão sem fermento.
+5. Explicar 1 Coríntios 11.23-30 ("sem discernir o corpo") e 1 Coríntios 5.6-8 ("um pouco de fermento") à luz do Pessach.
+6. Distinguir o que é tolerável na prática da ceia (a frequência) do que é grave (o pão fermentado), e dizer por que esse conhecimento se perdeu.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. O *chametz* e a massa que vem de ontem (min 0 e 1)
+### 1. O fermento de ontem e a ordem de queimar
 
-A aula retoma o exemplo da aula anterior: "Tá, Rabi, entendi. O que isso significa? O que isso simboliza?" A massa fermentada guardada para fazer fermento "no hebraico nós chamamos de ***chametz***". O ano inteiro, "se eu quiser comer pão de manhã, preciso do fermento de ontem para comer o pão de hoje". "Não existia padaria; você tinha que fazer o seu pão em casa. É assim que a humanidade viveu durante muito tempo: o povo judeu, os egípcios, todos os povos." No Pessach, Hashem diz: "essa massa fermentada que veio da massa de ontem, que é da massa de anteontem, de ante-anteontem, que vocês estão guardando todo esse tempo, vocês vão pegar e jogar fora. **Vão queimar no fogo.**" ([[Chametz]]).
+Para entender o Pessach, comece pela cozinha. Durante quase toda a história, ninguém comprava pão: cada família fazia o seu em casa, todos os dias, e assim viveram o povo judeu, os egípcios e todos os povos. Para o pão crescer, guardava-se um pedaço da massa do dia anterior, já fermentada, e misturava-se esse pedaço à massa nova. Quem queria pão de manhã precisava do fermento de ontem para comer o pão de hoje. E o fermento de ontem tinha vindo da massa de anteontem, que tinha vindo da massa do dia anterior, numa corrente sem fim.
 
-### 2. A *matzá* dos 18 minutos e a pena de ser cortado (min 1 a 3)
+Essa massa fermentada, no hebraico, chama-se ***chametz*** (חָמֵץ) ([[Chametz]]). E é exatamente ela que Hashem manda eliminar no Pessach: a massa que veio de ontem, de anteontem e de muito antes, que vocês guardaram todo esse tempo, vocês vão pegar e jogar fora. **Vão queimar no fogo.**
 
-O pão de Pessach: farinha e água, "mexer a massa bem rapidinho, abrir, fazer um pão bem fininho e pôr para assar em seguida"; "você tem que fazer isso em **no máximo 18 minutos**. Esse pão é *matzá*, é ázimo, é sem fermento, e esse é o pão que vocês vão comer junto com o cordeiro." Comer outro pão com o cordeiro "é cometer uma profanação". **Por quanto tempo:** Levítico manda comer *matzá* "do primeiro dia, que é o décimo quinto dia, da festa de *Chag HaMatzot*, até o dia 21", sete dias. "Eu sou proibido de ter pão fermentado, de comer pão fermentado e de ter pão fermentado dentro da minha casa", e também "aquela bolinha de fermento que eu tinha guardado no pote, eu tenho que jogar no fogo e queimar". E a pena: "se vocês tiverem fermento durante esses sete dias, eu vou cortar vocês do povo. Vão ser banidos, extirpados do meio do povo" ([[Chag HaMatzot]]).
+### 2. A matzá, o pão dos 18 minutos
 
-### 3. O mandamento vem sem explicação; a bênção está na prática (min 3 a 6)
+No lugar do pão fermentado, a Torá manda fazer outro pão. Ele leva só farinha e água. A massa é mexida bem rápido, aberta bem fina e vai ao forno em seguida, tudo em **no máximo 18 minutos**, antes que a fermentação comece. Esse pão é a ***matzá*** (מַצָּה), o pão ázimo, sem fermento, e é ele que se come junto com o cordeiro: "e comerão a carne naquela noite, assada no fogo, com pães ázimos" (Êxodo 12.8). Pôr outro pão na mesa do cordeiro é profanar a festa.
 
-"Todo mandamento da Torá tem um motivo por trás. Porém, no mandamento não se explica o motivo." Em Êxodo 12 o povo obedeceu "mesmo sem compreender", e foi abençoado: nenhum morto entre os filhos de Israel, "uma multidão de mortos no meio dos egípcios". "Então não precisa entender muito, precisa praticar, porque **a bênção está na prática, não na compreensão**." O exemplo de quem só ouviu: "ouviu todas as instruções que Moshe deu, entendeu, compreendeu, mas não praticou. Quando o anjo da morte viesse de noite, ia ter morto na casa dele, sim ou não?" A regra: "a bênção e a maldição não estão ligadas a ouvir; estão ligadas a praticar. Quando eu deixo de praticar, sabendo que deveria, eu sou amaldiçoado."
+Por quanto tempo? Levítico 23.6 manda comer *matzá* durante sete dias, do dia 15 do primeiro mês, que abre a festa de ***Chag HaMatzot*** (חַג הַמַּצּוֹת), a Festa dos Pães Ázimos, até o dia 21 ([[Chag HaMatzot]], [[Levítico 23]]). Nesses sete dias é proibido comer pão fermentado e é proibido **ter** pão fermentado dentro de casa. Até a bolinha de fermento guardada no pote tem de ir para o fogo.
 
-**O contrapeso:** "ter conhecimento é importante, mas prática é mais importante ainda. Mas eu preciso do conhecimento para praticar certo. Não adianta também prática sem conhecimento." **O egípcio que imita:** viu os hebreus passando sangue na porta e jantando, "mata um cachorro, passa sangue na porta e vai comer uma outra comida. Ele vai ser protegido? Está praticando, mas com as coisas erradas, da forma errada, que não é a instrução que Deus deu."
+E a pena é séria: quem tiver fermento em casa durante esses sete dias será **cortado do povo**, banido, extirpado do meio de Israel (Êxodo 12.15). É o *karet* (כָּרֵת).
 
-### 4. 1.500 anos depois: o Pessach de Mateus 26 (min 6 a 12)
+### 3. O mandamento vem sem explicação, e a bênção está na prática
 
-A festa foi celebrada todo ano desde a saída do Egito: dia 14, o cordeiro; dia 15 à noite, o cordeiro com pão ázimo, "durante séculos, durante milênios". A pergunta à turma: "eu poderia celebrar o Pessach com um pão fermentado? Respondam aí com o dedo." Não, "porque é muito claro o mandamento bíblico".
+Todo mandamento da Torá tem um motivo por trás, mas o mandamento em si não explica o motivo. Em Êxodo 12, Israel não recebeu uma aula sobre o simbolismo do fermento: recebeu a ordem. E obedeceu mesmo sem compreender. O resultado foi que, naquela noite, não houve nenhum morto entre os filhos de Israel e houve uma multidão de mortos entre os egípcios.
 
-O Rav abre Mateus (*Matityahu*) 26, "aproximadamente 1.500 anos depois do êxodo do Egito": o povo celebra "na mesma data, na mesma época, do mesmo jeito". Yeshua diz aos *talmidim*: "vocês sabem que daqui a dois dias é Pessach, e o Filho do Homem será entregue" (Mateus 26.2). O paralelo, por perguntas: o cordeiro do Egito "ficou separado quatro dias" e no dia 14 foi sacrificado, para que os de dentro da casa "tivessem vida". "Lá, 1.500 anos atrás, onde foi colocado o sangue do cordeiro? **No madeiro.** 1.500 anos depois, onde o Mashiach vai ser colocado? Na Páscoa, no Pessach, no madeiro."
+Daí uma regra que vale para toda a Torá: **a bênção está na prática, não na compreensão.** Imagine alguém que ouviu todas as instruções de Moshe, entendeu tudo, mas não praticou. Quando o anjo da morte passasse de noite, haveria um morto na casa dele? Haveria. A bênção e a maldição não estão ligadas a ouvir; estão ligadas a praticar. Quem deixa de praticar, sabendo que deveria, atrai a maldição.
 
-### 5. O jantar e o pão (min 12 a 15)
+Mas há um contrapeso, e ele é igualmente importante: **a prática precisa de conhecimento**. Ter conhecimento é importante; praticar é mais importante ainda; e é preciso conhecimento para praticar certo. Pense no egípcio que viu os hebreus passando sangue na porta e jantando. Ele resolve imitar: mata um cachorro, passa o sangue na porta e janta uma outra comida. Ele está praticando, mas com as coisas erradas e do jeito errado, fora da instrução que D'us deu. Estará protegido? Não. Prática sem conhecimento não protege. Guarde esse egípcio: ele vai voltar no fim deste estudo.
 
-Mateus 26.17: "No primeiro dia da festa dos pães ázimos, chegaram os discípulos a Yeshua, dizendo: Onde queres que façamos os preparativos para comer o Pessach?" "O que Yeshua vai celebrar? Ele vai sentar na mesa com os seus discípulos para fazer um jantar: o jantar do Pessach, com cordeiro e pão ázimo, porque esse é o mandamento bíblico." Mateus 26.26: "E quando comiam (comiam o jantar de Pessach), Yeshua tomou o pão e, abençoando, o partiu, deu aos discípulos e disse: Tomai, comei, este é o meu corpo." **A pergunta que fixa:** "que pão é esse? Bisnaguinha Seven Boys, pão Pullman, pão sovado, pão caseiro, ou *matzá*, pão ázimo?" A turma responde: *matzá*. Alguém mostra na câmera uma caixa de *matzá*: "é esse pão aí, já vi a caixa aí. É esse pão."
+### 4. Mil e quinhentos anos depois: o Pessach de Mateus 26
 
-### 6. Quem fez o convite veio participar (min 15 a 18)
+Desde a saída do Egito, Israel celebrou o Pessach todos os anos: no dia 14, o cordeiro; na noite do dia 15, o cordeiro com pão ázimo. Durante séculos, durante milênios. Alguém poderia celebrar o Pessach com pão fermentado? Não, porque o mandamento é claríssimo.
 
-"Durante 1.500 anos, todos os anos é feito. Só que agora Yeshua vai sentar na mesa e dizer: essa festa que foi dada há 1.500 anos, o meu Pai disse, é um tempo determinado, uma santa convocação. **Hoje eu vim cumprir esse tempo determinado.** Durante 1.500 anos vocês celebraram essa festa como convidados; hoje, aquele que fez o convite veio participar." Na mesa, Ele explica o simbolismo: "assim como aquele cordeiro morreu para que o nosso povo fosse liberto do Egito e não morresse, esse cordeiro aqui, que sou eu, precisa morrer para que o nosso povo seja liberto de uma vez por todas da **escravidão do pecado**." Daí em diante, todo ano, os discípulos fariam o Pessach lembrando: o pão "representa o Mashiach que foi pendurado no madeiro para nos libertar"; o cálice "representa o sangue do nosso Mashiach. Assim como o sangue do cordeiro estava no umbral e quem estava dentro foi preservado, todos os que bebem desse cálice vão ser preservados, não vão morrer, mas vão receber a vida eterna." É assim que as festas ajudam "a entender melhor o Mashiach e os compromissos de Deus para a humanidade" ([[Moedim]], [[Corban Pessach]]).
+Agora abra *Matityahu*, o Evangelho de Mateus, no capítulo 26. Passaram-se aproximadamente **1.500 anos** desde o êxodo, e o povo continua celebrando na mesma data, na mesma época, do mesmo jeito. Yeshua diz aos seus *talmidim*: "Bem sabeis que daqui a dois dias é a Páscoa [Pessach], e o Filho do Homem será entregue para ser crucificado" (Mateus 26.2).
 
-### 7. Por que pão, e por que sem fermento: Adão, o primeiro pão (min 18 a 23)
+Veja o paralelo. No Egito, o cordeiro ficou separado quatro dias e, no dia 14, foi sacrificado, e o seu sangue foi posto na porta para que os que estavam dentro da casa tivessem vida. Onde foi posto o sangue daquele cordeiro, 1.500 anos atrás? **No madeiro** da porta. E 1.500 anos depois, onde o Mashiach vai ser posto? No Pessach, no madeiro.
 
-"Esses símbolos são dados por motivos específicos. Por que ele mandou comer pão? Por que não mandou comer tapioca, bolo de milho, feijão?" **O ensino dos sábios:** "o pão representa a humanidade. Essa massa de pão fermentada representa o primeiro homem." O trigo é plantado por D'us, "mas quem colocou o veneno na massa? O adversário".
+### 5. Que pão estava na mesa?
 
-**A imagem da criação (Gênesis 2.7):** "quando eu vou fazer pão, pego a farinha, coloco água, amasso com a mão e dou forma. Quando Hashem vai criar o homem, ele pega o pó da terra, coloca água, põe as mãos e amassa, **e faz um pão grande. Quem é esse pão? Adão.** E Hashem vai soprar dentro do pão um sopro santo", e o homem se torna alma vivente. Depois, "a serpente vai pôr veneno dentro dessa massa, que é o pecado" ([[Adam HaRishon]], [[Nachash]]).
+Mateus 26.17: "E, no primeiro dia da festa dos pães ázimos, chegaram os discípulos junto de Yeshua, dizendo: Onde queres que façamos os preparativos para comeres a Páscoa?" O que Yeshua vai celebrar? Ele vai sentar à mesa com os discípulos para o jantar do Pessach, com cordeiro e pão ázimo, porque esse é o mandamento.
 
-**A transmissão (min 21 e 22).** Volta ao exemplo da massa: "o fermento da massa antiga vai para a massa nova, que vai para a nova massa… a massa vai passando de geração em geração, **mas o fermento é o mesmo**." "Adão tem um fermento chamado pecado. Quando ele tem um filho, esse fermento passa para o filho, então os filhos já nascem caídos no pecado." Netos e bisnetos, igualmente. "O homem representa essa massa fermentada que está passando o pecado de geração em geração."
+Mateus 26.26: "E, quando comiam, Yeshua tomou o pão, e, abençoando-o, o partiu, e o deu aos discípulos, e disse: Tomai, comei, isto é o meu corpo." Quando comiam o quê? O jantar de Pessach. Então pergunte com honestidade: que pão é esse? Bisnaguinha, pão de forma, pão sovado, pão caseiro? Ou *matzá*, o pão ázimo? Não há outra resposta possível: **é a *matzá***, o único pão permitido naquela mesa.
 
-**O sentido do mandamento (min 22 e 23).** No dia do Pessach, no Egito, D'us diz: "eu quero mudar essa massa. Eu quero que o povo de Israel remova o pecado do seu meio." Como o pão fermentado é símbolo de Adão, "o primeiro pão do mundo, e esse pão fermentou", D'us manda tirar o fermento de casa; "**o simbolismo de tirar o fermento da casa é tirar o pecado da vida**".
+### 6. Aquele que fez o convite veio participar
 
-### 8. O último Adão, o pão sem fermento (min 23 e 24)
+Durante 1.500 anos, todo ano, Israel fez essa festa. Só que agora Yeshua senta à mesa e, em essência, diz: esta festa que o meu Pai deu há 1.500 anos é um tempo determinado, uma santa convocação. **Hoje eu vim cumprir esse tempo determinado.** Durante 1.500 anos vocês celebraram esta festa como convidados; hoje, aquele que fez o convite veio participar.
 
-"Quando Yeshua senta na mesa, por que o pão tem que ser *matzá*? Porque Yeshua vai pegar aquele pão ázimo e dizer: está vendo esse pão sem fermento? Adão, o primeiro homem, representa o pão que tem pecado, o pão fermentado. **Eu, que sou o último Adão, represento esse pão novo que o meu Pai deu para vocês, e esse pão novo foi dado para tirar o pecado do mundo.**" Por isso, "todas as vezes que comerdes deste pão, vocês têm a vida eterna, porque o pecado está sendo removido, e o pão que era fermentado passa a ser um pão sem fermento, ou seja, um pão sem pecado" ([[1 Coríntios 15.45]]).
+E ali, à mesa, Ele explica o símbolo: assim como aquele cordeiro morreu para que o nosso povo fosse liberto do Egito e não morresse, este cordeiro, que sou eu, precisa morrer para que o nosso povo seja liberto de uma vez por todas da **escravidão do pecado**. A partir daquela noite, todo ano, os discípulos fariam o Pessach lembrando disso. O pão representa o Mashiach, que foi pendurado no madeiro para nos libertar. O cálice representa o sangue do Mashiach: assim como o sangue do cordeiro estava no umbral e quem estava dentro da casa foi preservado, todos os que bebem desse cálice serão preservados, não morrerão, mas receberão a vida eterna ([[Corban Pessach]]).
 
-### 9. A ceia: a data, a frequência e o pão (min 24 a 26)
+É para isso que servem as festas: elas nos ajudam a entender melhor o Mashiach e os compromissos de D'us com a humanidade ([[Moedim]]).
 
-"Depois o cristianismo vai pegar o Pessach, que é uma vez por ano, e vai transformar numa celebração mensal. Quanto a isso, não estou criticando nem questionando, mas o mandamento bíblico é uma vez por ano": no dia 14 do primeiro mês, de noite, "eu celebro essa festa e faço um memorial do Mashiach". "O cristianismo, dependendo, faz uma vez por mês. Não tem problema. Não é esse o ponto." **O ponto grave:** "o que tem, na minha opinião, um grau de severidade muito grande é fazer com o **pão fermentado**. Aí eu tiro toda a conexão da santidade que tem nesse ato e introduzo, sem conhecimento, o contrário daquilo que o mandamento bíblico quer ensinar." "Lembram que eu disse que não é só praticar? Eu preciso saber o jeito certo de praticar, e ele está na Sagrada Escritura. O pão tem que ser *matzá*, seja para o Pessach, seja para o que é chamado de ceia."
+### 7. Por que pão? Adão, o primeiro pão
 
-### 10. 1 Coríntios 11: "sem discernir o corpo" (min 26 a 30)
+Os símbolos das festas não são aleatórios. Por que D'us mandou comer pão, e não tapioca, bolo de milho ou feijão? Nossos sábios ensinam que **o pão representa a humanidade**, e que a massa fermentada representa o primeiro homem. O trigo, quem plantou foi D'us; mas quem pôs o veneno na massa foi o adversário.
 
-Sha'ul HaShaliach, "que ensinou várias congregações", em 1 Coríntios 11.23-24: "o Senhor Yeshua, na noite em que foi traído, tomou o pão; e, tendo feito uma *brachá*, uma bênção, partiu e disse: Tomai, comei, isto é o meu corpo, que é partido por vós; fazei isto em memória de mim." O parêntese: "foi a noite em que ele foi traído. Não foi a noite em que ele estava comendo pão no *sêder* de Pessach? E era pão ázimo. Então, que pão é esse mencionado por Sha'ul? A *matzá*." E a lógica: "o pão fermentado é um símbolo do corpo de Adão; então o pão ázimo é um símbolo do corpo do Mashiach. **Se eu usar o pão fermentado, ele não representa o corpo do Mashiach; ele representa o corpo da humanidade caída por causa do pecado.**" "Se eu fizer com pão fermentado, tem problema? Tem, porque a Torá é clara em dizer que é proibido."
+Olhe para Gênesis 2.7: "E formou o Senhor Deus o homem do pó da terra, e soprou em suas narinas o fôlego da vida; e o homem foi feito alma vivente." Quando você faz pão, pega a farinha, põe água, amassa com as mãos e dá forma. Quando Hashem cria o homem, pega o pó da terra, põe água, põe as mãos, amassa e dá forma: **faz um pão grande. E quem é esse pão? Adão.** Depois Hashem sopra dentro desse pão um sopro santo, e o homem passa a ser alma vivente ([[Adam HaRishon]]).
 
-Versículos 27-30: "qualquer que comer este pão ou beber o cálice indignamente será culpado do corpo e do sangue do Senhor. Examine-se, pois, o homem a si mesmo… porque quem come e bebe indignamente, come e bebe para sua própria condenação, **não discernindo o corpo**." "Ou seja, não tem entendimento do que está fazendo no ato cerimonial. **Quem faz sem entendimento faz para a condenação; quem faz com entendimento faz para a salvação.**" É o egípcio de novo. E o versículo 30: "por causa disso há entre vós muitos fracos e doentes, e muitos que dormem", porque participam "sem ter compreensão do que o ato significa".
+Então vem Gênesis 3: a serpente põe veneno dentro dessa massa. Esse veneno é o pecado ([[Nachash]]).
 
-### 11. 1 Coríntios 5: o fermento no meio da congregação (min 30 a 34)
+### 8. O fermento que passa de geração em geração
 
-"O senhor pode provar que o povo de Corinto celebrava com *matzá*? Posso." Em 1 Coríntios 5, Sha'ul trata de uma pessoa em pecado na congregação. "Uma pessoa em pecado representa o quê? Um pão fermentado. Os discípulos de Yeshua não podem mais ser pão fermentado; eles têm que ser pão ázimo, santos." Versículo 6: "Não sabeis que um pouco de fermento faz levedar toda a massa?" "Se você deixar uma pessoa em pecado no meio da congregação, toda a congregação vai ser contaminada." E a correspondência: "o que eu tinha que fazer com o pão fermentado quando ia celebrar o Pessach? Lançar no fogo. O que tem que fazer com a pessoa que está em pecado no meio do povo? Tirá-la do meio da congregação." "Não, mas esse discurso é muito duro, Rabi. Mas é o que está escrito na Bíblia." Versículos 7-8: "Purificai-vos do fermento velho, para que sejais uma nova massa, assim como estais sem fermento. Porque o Mashiach, nossa Páscoa, foi sacrificado por nós. Por isso façamos a festa, não com o fermento velho, nem com o fermento da maldade e da malícia, mas com os ázimos da sinceridade e da verdade." O Rav lembra que "festa", aqui, é *Chag HaMatzot*.
+Volte agora à cozinha do item 1. O fermento da massa antiga vai para a massa nova, que vai para a próxima, e assim por diante. A massa muda todos os dias, **mas o fermento é o mesmo**.
 
-### 12. Por que o conhecimento se perdeu (min 34 a 36)
+Com a humanidade aconteceu o mesmo. Adão recebeu um fermento chamado pecado. Quando ele tem um filho, esse fermento passa para o filho, e por isso os filhos já nascem caídos. Passa para os netos, para os bisnetos, para cada geração. O homem é essa massa fermentada que vai passando o pecado de geração em geração.
 
-"Faz sentido celebrar a ceia com um pão que não seja *matzá*? Não faz sentido. Não é bíblico. Mas acontece, e algumas congregações celebram. Está errado. Estão fazendo por maldade? Não; eu acredito que, se souberem o certo, vão fazer o certo. Mas para isso precisam de conhecimento." **A causa:** "quando o cristianismo se separou do judaísmo, ele expulsou os judeus: judeus não podem mais estar no meio dos cristãos, não são bem-vindos. Junto com a expulsão dos judeus, esses conhecimentos foram embora, porque esses conhecimentos estão com o povo judeu, que pratica isso há mais tempo e pratica até hoje."
+Agora o mandamento do Egito se explica. No dia do Pessach, D'us diz, em essência: eu quero mudar essa massa; quero que o povo de Israel remova o pecado do seu meio. Como o pão fermentado é o símbolo de Adão, o primeiro pão do mundo, que fermentou, D'us manda tirar o fermento de casa. **Tirar o fermento da casa é tirar o pecado da vida.**
 
-**O *Sêder* da Beit Shalom:** "na nossa sinagoga nós fazemos o Pessach todo ano, com pão ázimo, fazemos o *Sêder*, a ordem, a refeição, o memorial do Mashiach, dentro de uma cerimônia longa, de três horas aproximadamente". Numa parte dela, Yeshua pega o pão. "O judaísmo faz toda a cerimônia de três horas; **o cristianismo faz a cerimônia de 20 minutos, que é só o recorte da cerimônia toda**", porque "mandou os judeus embora e foi perdendo esse conhecimento" ([[Sêder de Pessach]]). E o detalhe final: "se assustem com o que eu vou dizer: o catolicismo romano sabe que não pode ser pão fermentado. Tanto é que **a hóstia é sem fermento**. Mas no protestantismo o pão fermentado é usado, porque perdeu essa conexão, perdeu essa tradição."
+### 9. O último Adão, o pão sem fermento
+
+E por que, na mesa de Yeshua, o pão tinha de ser *matzá*? Porque Yeshua pega aquele pão ázimo e mostra: estão vendo este pão sem fermento? Adão, o primeiro homem, é o pão com pecado, o pão fermentado. **Eu, que sou o último Adão, sou este pão novo que o meu Pai deu a vocês, e este pão novo foi dado para tirar o pecado do mundo.** É a linguagem de Sha'ul: "O primeiro homem, Adão, foi feito em alma vivente; o último Adão em espírito vivificante" ([[1 Coríntios 15.45]]).
+
+Por isso, todas as vezes que comemos deste pão, recebemos a vida eterna: o pecado é removido, e o pão que era fermentado passa a ser pão sem fermento, isto é, sem pecado.
+
+### 10. A ceia: a data, a frequência e o pão
+
+Mais tarde, o cristianismo tomou o Pessach, que é anual, e o transformou numa celebração mensal. Não é esse o ponto que nos preocupa. O mandamento bíblico é uma vez por ano, no dia 14 do primeiro mês, à noite, quando celebramos a festa e fazemos o memorial do Mashiach; se uma igreja faz isso todo mês, não há problema nisso.
+
+O que é grave é outra coisa: **fazer a ceia com pão fermentado**. Aí se tira toda a ligação de santidade que existe nesse ato e se introduz, sem conhecimento, o contrário do que o mandamento quer ensinar. Lembre-se do item 3: não basta praticar, é preciso praticar do jeito certo, e o jeito certo está na Escritura. **O pão tem de ser *matzá***, seja no Pessach, seja no que se chama de ceia.
+
+### 11. "Sem discernir o corpo" (1 Coríntios 11)
+
+[[Sha'ul HaShaliach]], que ensinou muitas congregações, escreve em 1 Coríntios 11.23-24: "o Senhor Yeshua, na noite em que foi traído, tomou o pão; e, tendo dado graças [feito a *brachá*], o partiu e disse: Tomai, comei; isto é o meu corpo que é partido por vós; fazei isto em memória de mim."
+
+Pare em "na noite em que foi traído". Que noite era aquela? A noite em que Ele comia o *sêder* de Pessach com os discípulos. E que pão havia no *sêder*? Pão ázimo. Logo, o pão de que Sha'ul fala é a *matzá*.
+
+Agora junte as peças. Se o pão fermentado é o símbolo do corpo de Adão, o pão ázimo é o símbolo do corpo do Mashiach. **Quem usa pão fermentado não representa o corpo do Mashiach: representa o corpo da humanidade caída pelo pecado.** E além disso a Torá proíbe expressamente o fermento na festa.
+
+Leia os versículos 27 a 30: "Portanto, qualquer que comer este pão, ou beber o cálice do Senhor indignamente, será culpado do corpo e do sangue do Senhor. Examine-se, pois, o homem a si mesmo, e assim coma deste pão e beba deste cálice. Porque o que come e bebe indignamente, come e bebe para sua própria condenação, **não discernindo o corpo** do Senhor. Por causa disto há entre vós muitos fracos e doentes, e muitos que dormem."
+
+"Não discernindo o corpo" é não ter entendimento do que se está fazendo no ato. **Quem faz sem entendimento faz para condenação; quem faz com entendimento faz para salvação.** É o egípcio do item 3 de novo: pratica, mas não sabe o que pratica. E o versículo 30 mostra a consequência: muitos fracos, doentes e mortos, por participarem sem compreender o que o ato significa.
+
+### 12. Um pouco de fermento leveda toda a massa (1 Coríntios 5)
+
+Dá para provar que a congregação de Corinto celebrava com *matzá*? Dá. Em 1 Coríntios 5, Sha'ul trata de um homem que vivia em pecado dentro da congregação. O que uma pessoa em pecado representa? Um pão fermentado. E os discípulos de Yeshua não podem mais ser pão fermentado: têm de ser pão ázimo, santos.
+
+Versículo 6: "Não sabeis que um pouco de fermento faz levedar toda a massa?" Se uma pessoa em pecado é deixada no meio da congregação, toda a congregação é contaminada. E a correspondência com o Pessach é direta: o que se faz com o pão fermentado antes da festa? Lança-se no fogo. O que se faz com quem permanece em pecado no meio do povo? Tira-se do meio da congregação. O discurso parece duro, mas é o que está escrito.
+
+Versículos 7 e 8: "Alimpai-vos, pois, do fermento velho, para que sejais uma nova massa, assim como estais sem fermento. Porque Mashiach, nossa páscoa, foi sacrificado por nós. Por isso façamos a festa, não com o fermento velho, nem com o fermento da maldade e da malícia, mas com os ázimos da sinceridade e da verdade." A "festa" de que Sha'ul fala aqui é *Chag HaMatzot*. Uma congregação de gentios e judeus em Corinto, anos depois da ressurreição, ainda é instruída a celebrar a Festa dos Pães Ázimos sem fermento.
+
+### 13. Por que esse conhecimento se perdeu
+
+Faz sentido celebrar a ceia com um pão que não seja *matzá*? Não faz. Não é bíblico. Mesmo assim, muitas congregações fazem. Fazem por maldade? Não. Nós acreditamos que, sabendo o certo, farão o certo. Mas para isso precisam de conhecimento.
+
+E por que esse conhecimento se perdeu? Porque, quando o cristianismo se separou do judaísmo, expulsou os judeus do seu meio: judeus não eram mais bem-vindos entre os cristãos. **Junto com os judeus foi embora o conhecimento**, porque ele estava com o povo que pratica essas coisas há mais tempo e as pratica até hoje ([[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4]]).
+
+Na nossa sinagoga, todo ano, fazemos o Pessach com pão ázimo: o *Sêder* (סֵדֶר, "ordem"), a refeição, o memorial do Mashiach, numa cerimônia longa, de cerca de três horas. Em uma parte dela, Yeshua tomou o pão. O judaísmo faz a cerimônia inteira, de três horas; **o cristianismo faz uma cerimônia de 20 minutos, que é só um recorte dela**, porque mandou os judeus embora e foi perdendo o conhecimento ([[Sêder de Pessach]]).
+
+Um último detalhe, que costuma assustar: o catolicismo romano sabe que o pão não pode ser fermentado, e por isso **a hóstia é sem fermento**. É no protestantismo que o pão fermentado passou a ser usado, porque ali se perdeu essa ligação e essa tradição.
 
 ---
 
-## Assinatura de ensino desta aula
+## Textos-base
 
-- **a) Abertura:** retoma a pergunta que o aluno faria ao fim da aula anterior: "Tá, Rabi, entendi. O que isso significa? O que isso simboliza?" (min 0).
-- **b) Ordem do raciocínio:** o *chametz* do dia a dia → a ordem de queimar e a *matzá* de 18 minutos → mandamento sem explicação e bênção na prática → o egípcio que imita → 1.500 anos depois, Mateus 26 → que pão é esse → quem fez o convite veio → por que pão: Adão, o primeiro pão → o fermento que passa de geração em geração → o último Adão, o pão novo → a ceia (data, frequência, pão) → 1 Coríntios 11 → 1 Coríntios 5 → por que o conhecimento se perdeu.
-- **c) Como lê o texto:** pede que a turma abra a Bíblia ("se não tiver Bíblia fácil, acompanhe a leitura e depois confere na sua"), lê o versículo e para numa palavra ("comiam o quê?"), interrompendo a leitura com um parêntese ("e aqui eu vou fazer um parêntese: foi a noite em que ele foi traído…").
-- **d) Perguntas:** a turma responde em voz e "com o dedo": "eu poderia celebrar o Pessach com pão fermentado?" (min 8); "onde foi colocado o sangue do cordeiro?" (min 11); "que pão é esse? Bisnaguinha, pão sovado, ou *matzá*?" (min 14); "por que ele não mandou comer tapioca?" (min 18); "quem vai estar protegido?" (min 30).
-- **e) Transições e pedidos de atenção:** "Até aqui todo mundo conseguiu compreender? Baruch Hashem? Amém?" (min 3); "Vocês compreenderam o exemplo que eu estou dando?" (min 6); "Todo mundo acompanhou a linha de raciocínio que eu fiz até aqui?" (min 12); "Agora eu quero que vocês analisem, olhem para mim e prestem atenção" (min 14 e 33); "Vou te explicar" (min 20); "E eu já caminho para a gente concluir" (min 24); "Se assustem com o que eu vou dizer" (min 36).
-- **f) Analogias:** Adão como um pão grande que D'us amassou e soprou (min 20); o veneno da serpente na massa (min 21); a massa que passa o mesmo fermento de geração em geração (min 21); o egípcio que mata um cachorro e passa o sangue na porta (min 6); o dono da festa que comparece à própria festa (min 15); a pessoa em pecado como pão fermentado no meio da congregação (min 31); o recorte de 20 minutos de uma cerimônia de três horas (min 36).
-- **g) Como confronta um erro:** separa o que tolera do que considera grave ("quanto a isso não estou criticando nem questionando… não tem problema, não é esse o ponto"; "o que tem, na minha opinião, um grau de severidade muito grande é…"), presume boa-fé ("estão fazendo por maldade? Não; se souberem o certo, vão fazer o certo") e dá a causa histórica do erro. Antecipa a objeção ("esse discurso é muito duro, Rabi. Mas é o que está escrito na Bíblia").
-- **h) Tom:** de aula ao vivo, interativo, com a turma respondendo e mostrando a caixa de *matzá* na câmera; firme no mandamento e sereno com quem erra sem saber.
-- **i) Fechamento:** termina com o dado que choca ("a hóstia é sem fermento") e o "Baruch Hashem?" de confirmação; a aula seguinte é o resumo do módulo.
-- **j) Novidade para a biblioteca de ensino:** **Adão como o primeiro pão** (pó + água + mãos + sopro) e o **pecado como fermento que passa de massa em massa**, que amarra Gênesis, Êxodo 12, Mateus 26 e 1 Coríntios numa imagem só; a tríade **ouvir × praticar × praticar certo** com o egípcio que imita; e a crítica que **gradua o erro** (frequência tolerada, pão fermentado grave).
+| Referência | O que diz | O que prova neste estudo |
+|---|---|---|
+| Gênesis 2.7 | D'us forma o homem do pó e sopra nele o fôlego da vida | Adão é o "primeiro pão": pó, água, mãos e sopro |
+| Gênesis 3 | A serpente engana o homem | O veneno posto na massa é o pecado |
+| Êxodo 12.8 | O cordeiro é comido com pães ázimos | A *matzá* é o pão da mesa do cordeiro |
+| Êxodo 12.15 | Quem comer fermento nos sete dias será cortado de Israel | A pena do *karet* |
+| [[Levítico 23]].6 | Sete dias de pães ázimos a partir do dia 15 | A duração de *Chag HaMatzot* (15 a 21) |
+| Mateus 26.2 | "daqui a dois dias é a Páscoa, e o Filho do Homem será entregue" | Yeshua liga a sua morte ao Pessach |
+| Mateus 26.17 | "no primeiro dia da festa dos pães ázimos" | A última ceia é o jantar de Pessach |
+| Mateus 26.26 | "Tomai, comei, isto é o meu corpo" | O pão chamado de corpo é a *matzá* |
+| [[1 Coríntios 15.45]] | "o último Adão em espírito vivificante" | Yeshua é o pão novo, sem fermento |
+| 1 Coríntios 11.23-30 | A ceia "na noite em que foi traído"; comer "não discernindo o corpo" | O pão da ceia é *matzá*; praticar sem entendimento condena |
+| 1 Coríntios 5.6-8 | "um pouco de fermento leveda toda a massa"; "façamos a festa… com os ázimos" | O fermento é figura do pecado; Corinto celebrava *Chag HaMatzot* |
 
----
+## Conceitos-chave
 
-## Frases do Rav Yosef
+- **[[Chametz]] (חָמֵץ):** massa ou alimento fermentado; o fermento guardado de um dia para o outro. Figura do pecado que passa de geração em geração.
+- **Matzá (מַצָּה):** pão de farinha e água, pronto em até 18 minutos, sem fermentar. Comido com o cordeiro e nos sete dias da festa. Figura do corpo do Mashiach, sem pecado.
+- **[[Chag HaMatzot]] (חַג הַמַּצּוֹת):** a Festa dos Pães Ázimos, do dia 15 ao 21 do primeiro mês.
+- **Karet (כָּרֵת):** ser cortado do povo; a pena de quem tem fermento em casa nos sete dias.
+- **[[Sêder de Pessach]] (סֵדֶר):** "ordem"; a refeição ritual da noite de Pessach, de cerca de três horas, da qual a ceia cristã é um recorte.
+- **Último Adão:** título do Mashiach em 1 Coríntios 15.45; o pão novo que substitui a massa fermentada do primeiro Adão.
+- **Discernir o corpo:** saber o que o pão representa ao participar da ceia (1 Coríntios 11.29).
 
-- [min 0] "Eu preciso do fermento de ontem para comer o pão de hoje."
-- [min 1] "Vocês vão pegar essa massa e vão jogar fora. Vão queimar no fogo."
-- [min 3] "Todo mandamento da Torá tem um motivo por trás. Porém, no mandamento não se explica o motivo."
-- [min 4] "Não precisa entender muito, precisa praticar, porque a bênção está na prática, não na compreensão."
-- [min 5] "A bênção e a maldição não estão ligadas a ouvir. A bênção e a maldição estão ligadas ao praticar."
-- [min 6] "Não adianta também eu ter prática sem conhecimento."
-- [min 11] "Lá, 1.500 anos atrás, onde foi colocado o sangue do cordeiro? No madeiro."
-- [min 15] "Durante 1.500 anos vocês celebraram essa festa como convidados. Hoje, aquele que fez o convite veio participar."
-- [min 19] "O pão representa a humanidade. Essa massa de pão fermentada representa o primeiro homem."
-- [min 20] "Hashem pega o pó da terra, coloca água, põe as mãos e amassa, e faz um pão grande. Quem é esse pão? Adão."
-- [min 21] "A massa vai passando de geração em geração, mas o fermento é o mesmo."
-- [min 23] "O simbolismo de tirar o fermento da casa é tirar o pecado da vida."
-- [min 23] "Eu, que sou o último Adão, represento esse pão novo que o meu Pai deu para vocês."
-- [min 28] "Se eu usar o pão fermentado, ele não representa o corpo do Mashiach. Ele representa o corpo da humanidade caída por causa do pecado."
-- [min 29] "Quem faz sem entendimento faz para a condenação. Quem faz com entendimento faz para a salvação."
-- [min 32] "Os discípulos de Yeshua não podem mais ser pão fermentado."
-- [min 35] "Junto com a expulsão dos judeus, esses conhecimentos foram embora."
-- [min 36] "O judaísmo faz toda a cerimônia de três horas. O cristianismo faz a cerimônia de 20 minutos."
-- [min 36] "O catolicismo romano sabe que não pode ser pão fermentado. Tanto é que a hóstia é sem fermento."
+## Pontos essenciais
+
+1. O *chametz* é a massa fermentada guardada de um dia para outro para fazer o pão crescer.
+2. No Pessach, todo o *chametz* deve ser tirado de casa e queimado.
+3. A *matzá* leva só farinha e água e deve ficar pronta em no máximo 18 minutos.
+4. Come-se *matzá* por sete dias, do dia 15 ao 21 do primeiro mês (*Chag HaMatzot*).
+5. É proibido comer e também ter fermento em casa nesses sete dias; a pena é ser cortado do povo (*karet*).
+6. A bênção está na prática, não na compreensão; mas a prática precisa de conhecimento para ser certa.
+7. O egípcio que passa sangue de cachorro na porta ilustra a prática sem conhecimento, que não protege.
+8. Entre o êxodo e a última ceia passaram-se cerca de 1.500 anos.
+9. O cordeiro do Egito ficou separado quatro dias e foi sacrificado no dia 14; seu sangue foi posto no madeiro da porta.
+10. A última ceia foi o jantar de Pessach (Mateus 26.17), e o pão que Yeshua chamou de "meu corpo" era *matzá* (Mateus 26.26).
+11. "Durante 1.500 anos vocês foram convidados; hoje, aquele que fez o convite veio participar."
+12. Os sábios ensinam que o pão representa a humanidade e a massa fermentada, o primeiro homem.
+13. Gênesis 2.7: D'us fez de Adão um "pão grande" (pó, água, mãos e sopro); a serpente pôs o veneno (o pecado) na massa.
+14. O fermento é o mesmo em todas as massas, como o pecado de Adão em todas as gerações.
+15. Tirar o fermento da casa é tirar o pecado da vida.
+16. Yeshua é o último Adão (1 Coríntios 15.45), o pão sem fermento dado para tirar o pecado do mundo.
+17. Celebrar a ceia todo mês não é o problema; o grave é usar pão fermentado.
+18. Pão fermentado na ceia representa o corpo da humanidade caída, não o corpo do Mashiach.
+19. "Na noite em que foi traído" (1 Coríntios 11.23) é a noite do *sêder*, logo o pão era *matzá*.
+20. Comer "não discernindo o corpo" é participar sem entendimento, e isso traz condenação, fraqueza e doença (1 Coríntios 11.29-30).
+21. "Um pouco de fermento leveda toda a massa": a pessoa em pecado contamina a congregação e deve ser tirada do meio dela, como o *chametz* é lançado no fogo (1 Coríntios 5.6-7).
+22. A "festa" de 1 Coríntios 5.8 é *Chag HaMatzot*; Corinto celebrava com pães ázimos.
+23. O conhecimento se perdeu quando o cristianismo expulsou os judeus do seu meio.
+24. O *Sêder* da Beit Shalom dura cerca de três horas; a ceia cristã é um recorte de uns 20 minutos.
+25. A hóstia católica é sem fermento; o pão fermentado na ceia é prática protestante.
+
+## Leitura comum e correção
+
+| O que se costuma pensar | O que o texto mostra |
+|---|---|
+| O pão da ceia pode ser qualquer pão | O pão da última ceia era *matzá*, o único permitido no Pessach (Mateus 26.17, 26) |
+| A ceia é um rito cristão novo, sem data | A ceia nasce do jantar de Pessach, no dia 14 do primeiro mês, como memorial anual |
+| Basta ter fé no que o pão significa | É preciso praticar do jeito que a Escritura manda; prática errada é como o sangue de cachorro na porta |
+| "Comer indignamente" é só uma questão moral | É também comer sem discernir o corpo, sem entender o que o pão representa (1 Coríntios 11.29) |
+| O fermento de 1 Coríntios 5 é só uma metáfora solta | É a linguagem do Pessach: Sha'ul manda celebrar *Chag HaMatzot* "com os ázimos da sinceridade e da verdade" |
+
+## Aplicação prática
+
+- [ ] Reler Mateus 26.17-29 perguntando, a cada versículo, que noite é aquela e que pão está na mesa.
+- [ ] Reler 1 Coríntios 5.6-8 e 11.23-30 com a imagem da massa fermentada em mente.
+- [ ] Usar *matzá* no memorial do Mashiach, e celebrá-lo na noite de Pessach.
+- [ ] Antes do Pessach, retirar e queimar o *chametz* de casa, e fazer o mesmo exame no coração.
+- [ ] Participar do *Sêder* completo da congregação.
+- [ ] Seguir para a [[kb-solenidades-biblicas-aula-3-resumo-das-festas|aula 3]].
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. O que é o *chametz*?
+   a) O pão sem fermento do Pessach · b) A massa fermentada guardada de um dia para o outro · c) O cordeiro do sacrifício · d) As ervas amargas
+   **Gabarito: b.**
+2. Em quanto tempo, no máximo, a *matzá* deve ficar pronta?
+   a) 7 minutos · b) 12 minutos · c) 18 minutos · d) 40 minutos
+   **Gabarito: c.**
+3. Por quantos dias se come *matzá* em *Chag HaMatzot*, e em que datas?
+   a) 1 dia, no dia 14 · b) 7 dias, do 15 ao 21 · c) 8 dias, do 14 ao 21 · d) 7 dias, do 1 ao 7
+   **Gabarito: b.**
+4. Qual é a pena para quem tem fermento em casa durante a festa?
+   a) Uma oferta pela culpa · b) Jejum de um dia · c) Ser cortado do povo · d) Nenhuma
+   **Gabarito: c.**
+5. Segundo Gênesis 2.7 lido à luz do Pessach, o que Adão representa?
+   a) O cordeiro · b) O primeiro pão, feito de pó, água, mãos e sopro · c) O cálice · d) O fermento
+   **Gabarito: b.**
+6. Em Mateus 26.26, que pão Yeshua chama de "meu corpo"?
+   a) Pão fermentado comum · b) Pão de cevada · c) *Matzá*, o pão ázimo · d) Não é possível saber
+   **Gabarito: c.**
+7. Por que Yeshua é chamado de "último Adão" neste estudo?
+   a) Porque foi o último profeta · b) Porque é o pão novo, sem fermento, que tira o pecado do mundo · c) Porque nasceu no último mês · d) Porque é descendente direto de Adão
+   **Gabarito: b.**
+8. Na avaliação deste estudo, o que é grave na prática cristã da ceia?
+   a) Fazê-la todo mês · b) Fazê-la de manhã · c) Fazê-la com pão fermentado · d) Fazê-la em casa
+   **Gabarito: c.**
+
+**Verdadeiro ou falso**
+
+9. A bênção está ligada a ouvir e compreender o mandamento. **Falso:** está ligada a praticar.
+10. A prática sem conhecimento também pode ser errada e não proteger. **Verdadeiro:** é o caso do egípcio que passa sangue de cachorro na porta.
+11. Entre o êxodo e a última ceia passaram-se cerca de 1.500 anos. **Verdadeiro.**
+12. A "festa" de 1 Coríntios 5.8 é *Chag HaMatzot*. **Verdadeiro.**
+13. A hóstia católica é feita com fermento. **Falso:** é sem fermento.
+
+**Dissertativas**
+
+14. Explique, com Gênesis 2.7 e o exemplo da massa guardada, por que o fermento é figura do pecado.
+    *Resposta esperada:* D'us formou Adão como quem faz pão (pó, água, mãos, sopro); a serpente pôs veneno na massa, o pecado. Como a massa guardada passa o mesmo fermento para a massa nova todos os dias, Adão passou o pecado aos filhos, netos e todas as gerações. Por isso tirar o fermento de casa no Pessach é tirar o pecado da vida.
+15. Prove pelas Escrituras que o pão da última ceia era *matzá*.
+    *Resposta esperada:* Mateus 26.17 situa a ceia "no primeiro dia da festa dos pães ázimos", no jantar de Pessach; o mandamento (Êxodo 12.8, 15; Levítico 23.6) só permite *matzá* nessa mesa; 1 Coríntios 11.23 situa a ceia "na noite em que foi traído", a noite do *sêder*; e 1 Coríntios 5.7-8 manda celebrar a festa "com os ázimos".
+16. O que significa comer "não discernindo o corpo" (1 Coríntios 11.29), e como isso se liga ao egípcio de Êxodo 12?
+    *Resposta esperada:* É participar sem entender o que o pão representa (o corpo do último Adão, sem pecado). Quem usa pão fermentado representa o corpo caído de Adão. Como o egípcio que imita com sangue de cachorro, pratica-se sem conhecimento, e isso leva à condenação, à fraqueza e à doença (versículo 30).
 
 ---
 
@@ -179,33 +271,16 @@ Versículos 27-30: "qualquer que comer este pão ou beber o cálice indignamente
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]] — o "fermento" como acréscimo, e a venda do *chametz*.
 
 **Mini-glossário:**
-- *Chametz* (חָמֵץ): massa ou alimento fermentado; o fermento guardado de um dia para o outro.
+- *Chametz* (חָמֵץ): massa ou alimento fermentado.
 - *Matzá* (מַצָּה), plural *matzot*: pão não fermentado, pronto em até 18 minutos.
 - *Chag HaMatzot* (חַג הַמַּצּוֹת): a Festa dos Pães Ázimos, de 15 a 21 do primeiro mês.
 - *Sêder* (סֵדֶר): "ordem", a refeição ritual da noite de Pessach.
 - *Brachá* (בְּרָכָה): bênção.
 - *Talmidim* (תַּלְמִידִים): discípulos.
-- *Karet* (כָּרֵת): ser "cortado" do povo, a pena de quem tem fermento nos sete dias.
+- *Karet* (כָּרֵת): ser "cortado" do povo.
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **O fermento é figura do pecado**, que passa de Adão aos descendentes como a massa velha passa para a nova.
-2. **Adão é o primeiro pão**: pó, água, mãos e sopro; a serpente pôs o veneno na massa.
-3. **Tirar o fermento da casa é tirar o pecado da vida.**
-4. **A bênção está na prática, e a prática precisa de conhecimento.** Ouvir sem praticar não protege; praticar errado também não.
-5. **Yeshua cumpriu o Pessach à mesa do *sêder*:** o dono do convite compareceu, e o cordeiro foi ao madeiro.
-6. **O pão da ceia é *matzá*:** o corpo do último Adão, sem pecado. O pão fermentado representa o corpo caído.
-7. **Comer sem discernir o corpo é comer para condenação** (1 Coríntios 11.29-30).
-8. **Um pouco de fermento leveda toda a massa:** o pecado tolerado contamina a congregação (1 Coríntios 5.6-8).
-9. **O conhecimento das festas se perdeu quando os judeus foram expulsos** do meio cristão; a ceia virou um recorte de 20 minutos do *Sêder*.
-
-**Checklist de Aplicação**
-- [ ] Reler Mateus 26.17-29 perguntando, a cada versículo, que pão e que noite são aqueles.
-- [ ] Reler 1 Coríntios 5.6-8 e 11.23-30 com a imagem da massa fermentada.
-- [ ] Usar *matzá* no memorial do Mashiach, e celebrá-lo na noite de Pessach.
-- [ ] Antes de Pessach, retirar e queimar o *chametz* de casa, e fazer o mesmo exame do coração.
-- [ ] Participar do *Sêder* completo da congregação.
-- [ ] Seguir para a [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Aula 3]].
+Vídeo de 37 minutos, gravado com turma ao vivo. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/solenidades-aula-2-pessach.txt`. Onde cada parte está no vídeo: *chametz* e *matzá* (min 0 a 3); bênção na prática (min 3 a 6); Mateus 26 (min 6 a 18); Adão, o primeiro pão (min 18 a 24); a ceia e 1 Coríntios 11 (min 24 a 30); 1 Coríntios 5 (min 30 a 34); por que o conhecimento se perdeu (min 34 a 36).

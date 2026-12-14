@@ -16,88 +16,121 @@ knowledge_depth: exhaustive-academic
 
 # Diásporas judaicas, aula 4: diferentes etnias judaicas espalhadas pelo mundo, em imagens
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Diásporas Judaicas · aula 4 de 4. Continua a [[kb-diasporas-judaicas-aula-3-judeus-africanos-samaritanos-e-asquenazitas|aula 3]] e fecha o módulo; a próxima etapa do curso são as [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|denominações judaicas]].*
 
-**Tese Central:** a aula que fecha o módulo *Diásporas Judaicas* é uma **galeria de vídeos de comunidades judaicas reais**, abertas por um versículo: Ezequiel 37.21, "Eis que eu tomarei os filhos de Israel dentre os gentios, para onde eles foram, e os congregarei de todas as partes, e os levarei à sua terra". Cada vídeo mostra um povo que ora, canta o *Shemá* ou lê a Torá em lugares distantes do Oriente Médio: Nova Guiné, África, Nigéria, Etiópia, os mizrahim, o Irã, os sefaradim, a Indonésia, os Bnei Menashe, Kaifeng, os iemenitas, os asquenazitas e a **Sinagoga Beit Shalom, no Brasil**. A tese está no encadeamento: o que as aulas anteriores explicaram com mapas e histórias (as diásporas, a assimilação, o rosto que muda e a alma que fica) aparece aqui como imagem, sob a promessa de Ezequiel de que o Criador reúne o povo "de todas as partes".
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a quarta aula do módulo, a que traduz a teoria em rostos. Depois da introdução ([[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução]]), dos mapas ([[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Aula 2]]) e do panorama da África, dos samaritanos e dos asquenazitas ([[kb-diasporas-judaicas-aula-3-judeus-africanos-samaritanos-e-asquenazitas|Aula 3]]), ela mostra que as comunidades de que o Rav falou existem e rezam. E fecha o módulo no Brasil, colocando a congregação dentro da galeria.
-
-**Nível de Complexidade & Pré-requisitos:** introdutório. Convém ter feito as aulas anteriores do módulo, para reconhecer cada comunidade.
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Aula 4 do módulo *Diásporas Judaicas* ([[Curso Judaísmo Messiânico na Prática]]). A aula é uma montagem em que as imagens e as legendas dos vídeos carregam o conteúdo; a nota registra o que aparece na tela e o que o áudio e as legendas dizem.
-
-**Figuras bíblicas e históricas**
-- [[Profeta Ezequiel]], autor da promessa de Ezequiel 37.
-- Pessoas que aparecem nos vídeos: Anderson Ikechukwu Harim Obidi (Nigéria); Michael Malakon, que dirige uma oração em Isfahan, no Irã; Oral Bollegraf, "judeu indonésio"; o rabino Jacob Baruch (Sulawesi, Indonésia), que relata ameaças; Tzvi (Svi) Khauta, que conduz jovens Bnei Menashe a Israel.
-
-**Escrituras (Torá · Nevi'im · Ketuvim · Berit Hadashah)**
-- Nevi'im: [[Ezequiel 37|Ezequiel 37.21]], a promessa de reunir os filhos de Israel dentre as nações.
-- Torá: o *Shemá* ([[Shemá Israel]]), recitado pela tribo da vila de Jambitange, na Nova Guiné (legenda "Escucha Shemá").
-- Ketuvim e Berit Hadashah: Sem referência específica citada.
-
-**Literatura rabínica e judaica**
-- Sem referência específica citada. Um dos vídeos traz uma liturgia cantada nas festas e em *Hoshana Rabá*, "o último dia da Festa dos Tabernáculos", com a explicação de que há evidências de que assim era cantada nos dias do Templo (ver [[Sucot]]).
-
-**Literatura do Segundo Templo e historiadores**
-- Sem referência específica citada.
-
-**Estudos acadêmicos e científicos**
-- Sem referência específica citada. Na reportagem do Irã, a legenda diz que há judeus ali "por mais de 2.500 anos" e que os números caíram depois da revolução islâmica de 1979, mas se estabilizaram.
-
-**Ferramentas e modelos conceituais**
-- A **galeria como argumento**: a legenda de cada vídeo nomeia a comunidade, e a sequência vai do mais distante ao mais próximo do aluno.
-- O **retorno dos dispersos** ([[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas?]]).
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Citar Ezequiel 37.21 e explicar as suas duas partes: a dispersão "dentre os gentios" e o retorno "à sua terra".
+2. Reconhecer as comunidades judaicas mostradas e a região de cada uma, da Nova Guiné ao Brasil.
+3. Identificar o que se repete em todas elas (*Shemá*, *talit*, *tefilin*, *siddur*, Torá) e explicar o que isso prova.
+4. Relacionar cada comunidade ao estudo do módulo que a explica.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. O versículo de abertura: Ezequiel 37.21
+### 1. A promessa: Ezequiel 37.21
 
-O primeiro slide traz o título **"Diferentes etnias judaicas espalhadas pelo mundo"** e, abaixo, Ezequiel 37.21: "Assim diz o Senhor D'us: Eis que eu tomarei os filhos de Israel dentre os gentios, para onde eles foram, e os congregarei de todas as partes, e os levarei à sua terra." A promessa tem duas partes que a aula mostra juntas: **"dentre os gentios, para onde eles foram"** (a dispersão pelo mundo, que as imagens documentam) e **"os levarei à sua terra"** (o retorno, que vários vídeos mostram em curso). É o mesmo capítulo dos dois paus (Judá e Efraim) que a base usa para o retorno da [[Casa de Israel]] ([[Ezequiel 37]]).
+Este estudo fecha o módulo com imagens, e começa por um versículo:
 
-### 2. A galeria de comunidades, uma a uma
+> "Assim diz o Senhor D'us: Eis que eu tomarei os filhos de Israel dentre os gentios, para onde eles foram, e os congregarei de todas as partes, e os levarei à sua terra." (Ezequiel 37.21)
 
-A sequência, na ordem em que aparece, com as legendas dos slides:
+Repare nas duas partes da promessa ([[Profeta Ezequiel]]). **"Dentre os gentios, para onde eles foram"** é a dispersão pelo mundo, que as imagens a seguir documentam. **"Os levarei à sua terra"** é o retorno, que vários desses vídeos mostram em curso. É o mesmo capítulo dos dois paus, Judá e Efraim, que lemos para entender o retorno da [[Casa de Israel]] ([[Ezequiel 37|Ezequiel 37.21]], [[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas?]]).
 
-1. **Tribo da vila "Jambitange", Nova Guiné, recitando o Shemá Israel.** O vídeo mostra uma multidão com trajes tradicionais de folhas e mãos levantadas, com a legenda "Escucha Shemá". É a imagem mais distante da Terra Prometida.
-2. **Comunidades judaicas na África.** Homens de *talit* e chapéu rezando em pé numa sinagoga (a Aula 3 detalha a África: [[Judeus Africanos]]).
-3. **Comunidades judaicas de Madagascar.** Um braço com *tefilin*. O áudio conta a história de uma pessoa que levou à "primeira comunidade de Madagascar internacionalmente conhecida", movida por "algo mais profundo do que apenas um desejo".
-4. **Comunidades judaicas na Nigéria.** Reportagem sobre a comunidade judaica da Nigéria, com Anderson Ikechukwu Harim Obidi na tela.
-5. **Comunidades judaicas da Etiópia.** Um jovem etíope de kipá em canto. É a comunidade dos *Beta Israel* ([[Beta Israel]]).
-6. **Comunidades judaicas mizrachi.** Um homem de camisa branca à frente do microfone em sinagoga ([[Mizrahim]]).
-7. **Comunidades judaicas do Irã.** Reportagem da CNN: "Os judeus do Irã não se abalam com o conflito com Israel". Michael Malakon dirige uma oração em Isfahan, no centro do Irã: "parece quase qualquer outra oração judaica no mundo", diz o repórter, num país que ameaçou aniquilar Israel; e Michael diz que não tem problemas com os vizinhos muçulmanos, que tem muitos amigos muçulmanos, e que há judeus no Irã "há mais de 2.500 anos". Os números caíram depois da revolução islâmica de 1979, "mas já estabilizaram". A legenda lembra a coexistência: "alguns gostam de nós, outros não, mas a maioria nos oferece tolerância porque estamos aqui há muito tempo" ([[Judeus do Irã]]).
+### 2. As comunidades, uma a uma
+
+Veja as comunidades na ordem em que aparecem, cada uma com o nome que a legenda lhe dá:
+
+1. **Tribo da vila de Jambitange, Nova Guiné, recitando o *Shemá Israel*.** Uma multidão com trajes tradicionais de folhas e mãos levantadas, sob a legenda "Escucha Shemá" ([[Shemá Israel]]). É a imagem mais distante da Terra Prometida.
+2. **Comunidades judaicas na África.** Homens de *talit* e chapéu rezando de pé numa sinagoga, as mesmas comunidades que vimos no estudo anterior ([[Judeus Africanos]]).
+3. **Comunidades judaicas de Madagascar.** Um braço com *tefilin*. O relato conta a história de quem chegou à "primeira comunidade de Madagascar internacionalmente conhecida", movido por "algo mais profundo do que apenas um desejo".
+4. **Comunidades judaicas na Nigéria.** Uma reportagem sobre a comunidade judaica nigeriana, com Anderson Ikechukwu Harim Obidi.
+5. **Comunidades judaicas da Etiópia.** Um jovem etíope de *kipá* cantando: a comunidade dos *Beta Israel* ([[Beta Israel]]).
+6. **Comunidades judaicas mizrahi.** Um homem de camisa branca diante do microfone numa sinagoga ([[Mizrahim]]).
+7. **Comunidades judaicas do Irã.** Uma reportagem da CNN: "Os judeus do Irã não se abalam com o conflito com Israel" ([[Judeus do Irã]]). Michael Malakon dirige uma oração em Isfahan, no centro do país, que "parece quase qualquer outra oração judaica no mundo", num país que ameaçou aniquilar Israel. Michael diz que não tem problemas com os vizinhos muçulmanos, que tem muitos amigos muçulmanos e que há judeus no Irã **há mais de 2.500 anos**. Os números caíram depois da revolução islâmica de **1979**, "mas já estabilizaram". E resume a convivência: alguns gostam deles, outros não, mas a maioria oferece tolerância "porque estamos aqui há muito tempo".
 8. **Comunidades judaicas sefarditas.** Homens rezando de pé, em fila, numa sinagoga com a arca de madeira e a árvore da vida na parede ([[Sefarad]]).
-9. **Comunidades judaicas na Indonésia.** Reportagem da TRT World. Oral Bollegraf, "judeu indonésio", diz que os judeus se estabeleceram ali "porque se sentem seguros". Em outro trecho, o rabino Jacob Baruch relata ameaças de morte ao visitar um shopping de Jacarta "simplesmente por causa do que é", e explica que o conflito entre Israel e a Palestina "é uma guerra em algumas partes do mundo e nós vivemos em outras partes".
-10. **Comunidades judaicas Ben Menashe.** Jovens em *talit* e *tefilin* lendo o *siddur*. O áudio traz o relato de Tzvi Khauta, que guia os jovens "tão devotamente": é a terceira vez que a organização **Shavei Israel** o envia à Índia para trazer jovens a Israel; eles vão viver num **kibutz religioso no norte** e estudar hebraico e judaísmo **como parte do processo de conversão** ([[Bnei Menashe]]).
+9. **Comunidades judaicas na Indonésia.** Uma reportagem da TRT World. Oral Bollegraf, "judeu indonésio", diz que os judeus se fixaram ali "porque se sentem seguros". O rabino Jacob Baruch, de Sulawesi, conta que recebeu ameaças de morte ao visitar um shopping de Jacarta "simplesmente por causa do que é", e explica que o conflito entre Israel e a Palestina "é uma guerra em algumas partes do mundo e nós vivemos em outras partes".
+10. **Comunidades judaicas Bnei Menashe.** Jovens de *talit* e *tefilin* lendo o *siddur*. Tzvi Khauta, que os guia "tão devotamente", conta que é a terceira vez que a organização **Shavei Israel** o envia à Índia para trazer jovens a Israel. Eles vão viver num **kibutz religioso no norte** e estudar hebraico e judaísmo como parte do **processo de conversão** ([[Bnei Menashe]]).
 11. **Comunidades judaicas em Kaifeng, China.** Chineses lendo o *siddur* e um grupo diante do Muro Ocidental ([[Judeus de Kaifeng]]).
-12. **Comunidades judaicas iemenitas.** Famílias à porta de casa (cena de reportagem da AP) e imagens antigas; a legenda registra o canto na sinagoga "em feriados". Um trecho diz que o canto é recitado "em *Hoshana Rabá*, o último dia da Festa dos Tabernáculos", e que há "evidências de que assim era cantado nos dias do Templo" ([[Judeus Teimanim]]).
-13. **Comunidades judaicas asquenazitas.** Homens de preto e chapéu ao redor de uma mesa de Shabat; jovens de *talit* de prata ([[Asquenazitas]]).
-14. **Comunidade judaica no Brasil: Sinagoga Beit Shalom.** O último vídeo, em formato vertical, mostra a congregação em oração, com um homem de *talit* diante da arca da Torá. É o fecho do módulo: a [[Congregação Israelita Beit Shalom]] aparece como mais uma comunidade da galeria.
+12. **Comunidades judaicas iemenitas.** Famílias à porta de casa (cena de reportagem da AP) e imagens antigas, com o canto na sinagoga "em feriados". Esse canto é recitado em ***Hoshana Rabá***, "o último dia da Festa dos Tabernáculos", e há "evidências de que assim era cantado nos dias do Templo" ([[Judeus Teimanim]], [[Sucot]]).
+13. **Comunidades judaicas asquenazitas.** Homens de preto e chapéu ao redor de uma mesa de Shabat e jovens de *talit* com bordado de prata ([[Asquenazitas]]).
+14. **Comunidade judaica no Brasil: Sinagoga Beit Shalom.** O último quadro mostra a nossa congregação em oração, com um homem de *talit* diante da arca da Torá. A [[Congregação Israelita Beit Shalom]] entra na galeria como mais uma comunidade da diáspora que volta.
 
-### 3. O que a ordem ensina
+### 3. O que a sequência ensina
 
-A sequência não tem comentário falado do Rav; ela argumenta pela **justaposição**. A Nova Guiné e a Nigéria, o Irã e a Indonésia, a China e a Índia, os sefaradim e os asquenazitas, e por fim o Brasil. Os rostos mudam em cada vídeo; o que se repete é o *talit*, o *tefilin*, o *Shemá*, o *siddur* e a Torá. É a resposta em imagem ao que a Aula 2 disse: "o rosto muda, a alma judaica continua passando como um elo inquebrável" ([[Marcador na Alma]]).
+As imagens argumentam pela justaposição: Nova Guiné e Nigéria, Irã e Indonésia, China e Índia, sefaradim e asquenazitas e, por fim, o Brasil. A ordem vai do mais distante ao mais próximo de você. Os rostos mudam a cada vídeo. O que se repete é o *talit*, o *tefilin*, o *Shemá*, o *siddur* e a Torá.
 
----
-
-## Assinatura de ensino desta aula
-
-- **a) Abertura:** não há abertura falada; a aula começa pelo slide com título e versículo (Ezequiel 37.21).
-- **b) Ordem do raciocínio:** versículo-promessa → galeria de comunidades (do mais distante ao mais próximo) → encerramento no Brasil, na própria congregação.
-- **c) Como lê o texto:** o texto é o versículo na tela; as legendas dos vídeos fazem o resto.
-- **d) a j)** Sem fala do Rav nesta aula: não há perguntas, transições, analogias, confronto nem fechamento falado. A forma de ensinar é a **montagem de imagens reais** como argumento: o que o Rav explicou nas aulas anteriores é mostrado como vídeo, e a aula termina com a Beit Shalom como parte da diáspora que volta.
-- **Novidade para a biblioteca de ensino:** o **fechamento de módulo por imagens**, com o versículo de abertura e a congregação como último quadro.
+É a resposta em imagem ao que vimos com os mapas: o rosto muda, e a alma judaica continua passando como um elo inquebrável ([[Marcador na Alma]], [[Diásporas Judaicas]]). E é também o cumprimento visível de Ezequiel: o povo está "de todas as partes", e o Criador o está congregando.
 
 ---
 
-## Frases do Rav Yosef
+## Textos-base
 
-Sem frases do Rav nesta aula: o áudio traz apenas as falas dos vídeos exibidos, e a mensagem do Rav está na escolha do versículo (Ezequiel 37.21), na ordem dos vídeos e no último quadro, o da Sinagoga Beit Shalom.
+| Referência | O que diz | O que prova neste estudo |
+|---|---|---|
+| Ezequiel 37.21 | "Eu tomarei os filhos de Israel dentre os gentios… e os congregarei de todas as partes, e os levarei à sua terra" | A dispersão pelo mundo e o retorno são parte do mesmo plano |
+| Deuteronômio 6.4 | *Shemá Israel* | A confissão que une comunidades da Nova Guiné ao Brasil |
+
+## Conceitos-chave
+
+- **Retorno dos dispersos:** a promessa de Ezequiel 37.21 de reunir Israel "de todas as partes".
+- **[[Beta Israel]]:** os judeus da Etiópia.
+- **[[Judeus do Irã]]:** comunidade com mais de 2.500 anos no país.
+- **[[Bnei Menashe]]:** os "filhos de Manassés" da Índia, levados a Israel pela Shavei Israel.
+- ***Hoshana Rabá*:** o sétimo dia de [[Sucot]], quando os iemenitas cantam uma liturgia que remonta aos dias do Templo.
+
+## Pontos essenciais
+
+1. Ezequiel 37.21 promete tomar os filhos de Israel "dentre os gentios" e levá-los "à sua terra".
+2. O mesmo capítulo traz os dois paus, Judá e Efraim, base para entender o retorno da Casa de Israel.
+3. Uma tribo de Jambitange, na Nova Guiné, recita o *Shemá Israel*.
+4. Há comunidades judaicas na África, em Madagascar, na Nigéria e na Etiópia (*Beta Israel*).
+5. Os judeus do Irã estão no país há mais de 2.500 anos; os números caíram depois de 1979 e se estabilizaram.
+6. Na Indonésia, os judeus vivem entre a segurança e a ameaça.
+7. A Shavei Israel leva jovens *Bnei Menashe* a Israel, para viver num kibutz religioso e estudar hebraico e judaísmo.
+8. Os judeus de Kaifeng leem o *siddur* e visitam o Muro Ocidental.
+9. Os iemenitas cantam em *Hoshana Rabá* uma liturgia que, ao que tudo indica, vem dos dias do Templo.
+10. A galeria termina na Sinagoga Beit Shalom, no Brasil.
+11. Os rostos mudam; o *talit*, o *tefilin*, o *Shemá*, o *siddur* e a Torá se repetem.
+
+## Aplicação prática
+
+- [ ] Rever as imagens reconhecendo cada comunidade pelo nome da legenda.
+- [ ] Ler Ezequiel 37.21 com a galeria em mente: "dentre os gentios, para onde eles foram" e "à sua terra".
+- [ ] Relacionar cada comunidade ao estudo do módulo que a explica: teimanim, sefaradim, Bnei Menashe e Kaifeng na [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|aula 2]]; africanos e asquenazitas na [[kb-diasporas-judaicas-aula-3-judeus-africanos-samaritanos-e-asquenazitas|aula 3]].
+- [ ] Preparar a próxima etapa do curso: as denominações judaicas dos tempos de Yeshua ([[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1]]).
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. Que versículo abre este estudo?
+   a) Gênesis 10.3 · b) Ezequiel 37.21 · c) Obadias 1.20 · d) Deuteronômio 6.4
+   **Gabarito: b.**
+2. O que a tribo de Jambitange, na Nova Guiné, recita?
+   a) O *Kadish* · b) O *Shemá Israel* · c) A *Amidá* · d) O *Hallel*
+   **Gabarito: b.**
+3. Há quanto tempo há judeus no Irã, segundo a reportagem?
+   a) 500 anos · b) 1.000 anos · c) Mais de 2.500 anos · d) Desde 1979
+   **Gabarito: c.**
+4. Qual comunidade é levada a Israel pela organização Shavei Israel?
+   a) Os judeus de Kaifeng · b) Os *Bnei Menashe* · c) Os *Beta Israel* · d) Os judeus do Irã
+   **Gabarito: b.**
+5. Que comunidade fecha a galeria?
+   a) Os asquenazitas · b) Os iemenitas · c) A Sinagoga Beit Shalom, no Brasil · d) Os judeus de Kaifeng
+   **Gabarito: c.**
+
+**Verdadeiro ou falso**
+
+6. Os iemenitas cantam em *Hoshana Rabá*, o último dia de Sucot, uma liturgia que remonta aos dias do Templo. **Verdadeiro.**
+7. Os *Beta Israel* são os judeus da Índia. **Falso:** são os judeus da Etiópia.
+8. O que se repete em todas as comunidades é a aparência física. **Falso:** os rostos mudam; repetem-se o *talit*, o *tefilin*, o *Shemá*, o *siddur* e a Torá.
+
+**Dissertativa**
+
+9. Explique como as comunidades mostradas ilustram Ezequiel 37.21.
+   *Resposta esperada:* O versículo tem duas partes. "Dentre os gentios, para onde eles foram" aparece nas comunidades espalhadas da Nova Guiné ao Irã, da China à Etiópia. "Os levarei à sua terra" aparece no retorno em curso, como os jovens *Bnei Menashe* levados a Israel. Em todas, o rosto muda e a fé se repete (*Shemá*, *talit*, Torá), sinal da alma israelita que permanece; e a galeria termina no Brasil, na Beit Shalom, como parte desse mesmo retorno.
 
 ---
 
@@ -122,17 +155,6 @@ Sem frases do Rav nesta aula: o áudio traz apenas as falas dos vídeos exibidos
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **A promessa de Ezequiel 37.21 é universal:** o Criador reúne os filhos de Israel "de todas as partes".
-2. **A diáspora tem muitos rostos e uma só liturgia:** o *Shemá*, o *talit*, o *tefilin* e a Torá aparecem do Pacífico ao Atlântico.
-3. **O retorno é visível:** vídeos mostram jovens indo a Israel, com estudo e conversão, e comunidades que recuperam a prática.
-4. **A convivência é possível e frágil:** o Irã e a Indonésia mostram tolerância e ameaça lado a lado.
-5. **A Beit Shalom é parte da galeria:** a congregação brasileira entra como mais um elo do retorno.
-
-**Checklist de Aplicação**
-- [ ] Rever a aula 4 reconhecendo cada comunidade pelo nome que a legenda dá.
-- [ ] Ler Ezequiel 37.21 com a galeria em mente: "dentre os gentios, para onde eles foram" e "à sua terra".
-- [ ] Relacionar cada vídeo à aula do módulo que explica aquela comunidade.
-- [ ] Preparar a próxima etapa do curso: as denominações judaicas dos tempos de Yeshua ([[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1]]).
+Vídeo de 12 minutos, sem fala do Rav: uma montagem que abre com o slide de título e Ezequiel 37.21 e segue com vídeos e reportagens das comunidades, cada um com a sua legenda. O áudio traz apenas as falas dos vídeos exibidos. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/diasporas-aula-4.txt`. A ordem dos vídeos é a da seção 2 do estudo, da Nova Guiné ao Brasil.

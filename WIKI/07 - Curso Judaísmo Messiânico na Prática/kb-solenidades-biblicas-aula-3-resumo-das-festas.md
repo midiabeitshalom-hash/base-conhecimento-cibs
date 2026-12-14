@@ -16,164 +16,252 @@ knowledge_depth: exhaustive-academic
 
 # Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Solenidades Bíblicas · aula 3 de 5. Continua a [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|aula 2]] e prepara a [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|aula 4]].*
 
-**Tese Central:** as festas de primavera formam uma sequência que o Mashiach cumpriu na primeira vinda: **Pessach** (o Cordeiro que tirou o pecado do mundo), ***Chag HaMatzot*** (o pão vivo, sem fermento) e ***Bikurim***, a primícia. No Templo, a primícia do trigo virava uma massa de *matzá*; um punhado ia ao fogo do altar, o resto era comido pelos sacerdotes, e o sacerdote abençoava o agricultor: "se as primícias são santas, a massa também é", e toda a colheita ainda no campo ficava selada contra praga e geada. Yeshua, sepultado como o trigo na terra e ressuscitado como o primeiro feixe colhido, foi aceito como **primícia dos que dormem**, e por isso toda a "colheita" dos que creem tem garantia de ressurreição na sua vinda. Cinquenta dias depois vem **Shavuot**, cujo propósito no ano da ressurreição não foi a evidência (falar em línguas) e sim a **renovação da aliança** de Jeremias 31: a Torá escrita no coração e o Espírito que **capacita a cumpri-la** e convence do pecado. Antes do resumo, a aula explica a figura do **"ladrão da noite"** do Apocalipse pelo serviço noturno do Templo.
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a aula 3 do módulo *Solenidades Bíblicas*. O Rav a abre com um tema que tinha ficado pendente ("eis que venho como ladrão") e com a recomendação de um livro do Instituto do Templo. Depois recapitula a linha do tempo das festas e completa o que faltava das festas de primavera: a primícia e Shavuot. Corrige duas leituras: a do "ladrão" como assaltante noturno, e a do batismo no Espírito medido pelo falar em línguas.
-
-**Nível de Complexidade & Pré-requisitos:** introdutório a intermediário. Pressupõe as aulas anteriores ([[kb-solenidades-biblicas-aula-1-shabat-e-pessach|aula 1]] e [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|aula 2]]). Ajuda conhecer [[Bikurim]], [[Shavuot]] e a leitura de Atos 2 em [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram]].
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Aula 3 do módulo *Solenidades Bíblicas* ([[Curso Judaísmo Messiânico na Prática]]).
-
-**Figuras bíblicas e históricas**
-- [[Moshe Rabenu]] e [[Aharon HaKohen|Aharon]], na inauguração do Tabernáculo, quando o fogo desce do céu sobre o altar.
-- Betzalel e Oholiav, os artífices dos utensílios do Tabernáculo.
-- Os *kohanim* (sacerdotes) e levitas da vigília noturna, e o sacerdote da ronda, o "ladrão da noite".
-- [[Yeshua]], o Mashiach, que cumpre Pessach, Matzot e Bikurim e promete "outro consolador".
-- [[Sha'ul HaShaliach]], que usa a bênção da primícia (Romanos 11.16) e chama o Mashiach de "primícias dos que dormem".
-- Os discípulos reunidos em Shavuot, em Atos 2.
-
-**Escrituras (Torá · Nevi'im · Ketuvim · Berit Hadashah)**
-- Torá: o fim de Êxodo e Levítico 9.24 (a inauguração do Tabernáculo e o fogo do céu); Levítico 6.13 ("o fogo arderá continuamente sobre o altar; não se apagará"); Êxodo 12 e 13 e [[Levítico 23]] (Pessach, Matzot, a primícia, a contagem e Shavuot).
-- Nevi'im: [[Jeremias 31.31|Jeremias 31.31-33]] (a aliança renovada, a Torá no coração).
-- Berit Hadashah: Apocalipse 16.15 ("eis que venho como ladrão… para que não ande nu"); Mateus 13.24-30 (o trigo e o joio); Romanos 11.16 (a bênção da primícia, aludida); 1 Coríntios 15.20-23 (as primícias dos que dormem); [[Atos 2|Atos 2.1-4]]; João 14.16-17 e 16.8 (o outro Consolador, que convence do pecado, da justiça e do juízo); Mateus 7.22-23 ("apartai-vos de mim, vós que praticais a iniquidade").
-
-**Literatura rabínica e judaica**
-- O serviço noturno do Templo e a ronda do sacerdote com a tocha, com a saudação *Shalom aleichem* e a resposta *Aleichem shalom*. O costume está descrito na Mishná, tratado *Middot* 1:2 (conexão da base: o oficial do Monte do Templo fazia a ronda com tochas e podia queimar as vestes do guarda que dormia).
-- A *sefirat haOmer*, a contagem do *ômer*, como mandamento da Torá.
-
-**Literatura do Segundo Templo e historiadores**
-- Sem referência específica citada.
-
-**Estudos acadêmicos e científicos**
-- Um livro ilustrado do Instituto do Templo, de Jerusalém, sobre o serviço, os utensílios, as vestes e as festas no Templo, vendido em português pela Editora Sefer e na livraria da sinagoga. Título não citado.
-
-**Ferramentas e modelos conceituais**
-- **A cultura como chave de leitura:** "por que é importante eu conhecer como as coisas aconteciam, para ler a escritura e entender da forma correta".
-- **A linha do tempo das festas** (o slide das engrenagens): semanal, anuais, a cada 7 anos, a cada 50 anos.
-- **O agricultor da tribo com herança:** o aluno é convidado a se imaginar dono de uma plantação de trigo em Israel.
-- **Adão, pão de trigo fermentado; o Mashiach, pão de trigo sem fermento.**
-- **Evidência × propósito:** o falar em línguas como consequência, e não como finalidade do derramar do Espírito.
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Explicar a figura do "ladrão da noite" (Apocalipse 16.15) pelo serviço noturno do Templo: o fogo do altar, a vigília, a ronda com a tocha, a senha e a veste de linho.
+2. Situar Pessach, *Chag HaMatzot* e *Bikurim* na mesma semana e dizer o que cada festa simboliza.
+3. Descrever a oferta da primícia no Templo e a bênção que santificava toda a colheita, e ligá-la a Romanos 11.16 e 1 Coríntios 15.20-23.
+4. Mostrar como o Mashiach cumpriu as três primeiras festas anuais na primeira vinda.
+5. Explicar a contagem do *ômer* e o significado de Shavuot.
+6. Distinguir a evidência (o falar em línguas) do propósito do derramar do Espírito (a aliança renovada de Jeremias 31), e explicar Mateus 7.22-23 pela palavra *anomia*.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. A gravação começa: o livro do Instituto do Templo (min 0 e 1)
+### 1. Conhecer a cultura para ler certo a Escritura
 
-"Bom, *shalom, shalom*. Agora oficialmente gravando. Eu não havia apertado o botão para gravação." O Rav mostrava um livro do Instituto do Templo, com a imagem da *menorá* de ouro "que fica lá em Israel" ([[Menorá]]): "muitas informações a respeito de como era o serviço religioso no Templo, os utensílios, como eles eram usados, como foram confeccionados, como eram as vestes dos sacerdotes e dos levitas". E uma parte dele ajuda a entender "**por que é importante eu conhecer a cultura**, por que é importante eu conhecer como as coisas aconteciam, para que eu possa ler a Escritura e entender da forma correta".
+Há um motivo para estudar como era o serviço no Templo, os utensílios, como eram feitos e usados, as vestes dos sacerdotes e dos levitas: **sem conhecer a cultura e o modo como as coisas aconteciam, não se lê a Escritura da forma correta**. Para quem ouvia Yeshua no primeiro século, as palavras dele faziam todo o sentido. Quando o cristianismo se afastou do judaísmo, afastou-se também das tradições e do conhecimento, e muitas palavras do Mashiach passaram a não fazer sentido algum.
 
-### 2. O tema pendente: "eis que venho como ladrão" (min 1 a 7)
+Um bom recurso para isso é o livro ilustrado do Instituto do Templo, de Jerusalém, publicado em português pela Editora Sefer e vendido também na livraria da nossa sinagoga. A capa traz a *menorá* de ouro que está em Israel ([[Menorá]]). É uma obra-prima para quem gosta de estudar com mais profundidade: mostra o serviço religioso, as vestes, os utensílios e como eram celebradas no Templo as festas de Pessach, pães ázimos, primícia, Shavuot, Rosh Hashaná, Yom Kippur e Sucot, com as ofertas de cada uma.
 
-**2.1 O problema.** O texto de Apocalipse (16.15) diz: "Eis que venho como ladrão… guarda o que tens, para que não apareça a vergonha da tua nudez." "Para quem estava sendo dito na época, eles entendiam. Quando o cristianismo se afastou do judaísmo, consequentemente das tradições e do conhecimento, você vê as palavras ditas pelo Mashiach e não faz sentido algum": a pessoa imagina "um ladrão que entra na casa de noite e assalta. **E na verdade não é esse o contexto.**"
+### 2. "Eis que venho como ladrão": a leitura comum e o contexto
 
-**2.2 O fogo que só podia vir do céu.** Na inauguração do Tabernáculo, no fim de Êxodo, Moshe entra na tenda com Aharon; quando saem, as ofertas estão no altar e "Hashem pega fogo dos céus, e esse fogo acende o fogo do altar". Betzalel e Oholiav fazem os utensílios, "mas tem uma coisa que homem nenhum pode fazer, que é acender o fogo do altar". Ninguém podia "riscar uma pedra ou usar qualquer forma de combustão".
+Apocalipse 16.15 diz: "Eis que venho como ladrão. Bem-aventurado aquele que vigia, e guarda as suas roupas, para que não ande nu, e não se vejam as suas vergonhas." Quem lê sem a cultura imagina um ladrão que entra numa casa de noite para assaltar. **Não é esse o contexto.** Para entendê-lo, é preciso entrar no Templo à noite.
 
-**2.3 O fogo contínuo.** Uma das funções dos *kohanim* era "manter o fogo aceso para que ele não se apagasse": "o fogo arderá continuamente no altar, não se apagará" (Levítico 6.13). "Eu acho que todos vocês já ouviram esse versículo; ele é muito utilizado. Qual é o contexto?" O fogo que D'us acendeu passou à responsabilidade dos sacerdotes. No fim do dia, tiravam as cinzas e punham lenha nova, "retroalimentavam aquele altar".
+### 3. O fogo que só podia vir do céu
 
-**2.4 A vigília e a ronda.** "É tão sagrado o fogo do altar" que havia vigias: um vigiando o altar à noite, outros nos portões. Podia acontecer de um sacerdote ou levita adormecer. Então um sacerdote encarregado fazia a ronda "com uma tocha na mão". O Rav mostra a imagem do livro (um sacerdote com a tocha e outro dormindo). Esse sacerdote "**é conhecido como ladrão da noite**". Na ronda, ao encontrar alguém, dizia *Shalom aleichem*, "a paz seja convosco"; se a pessoa não respondesse *Aleichem shalom*, "ou seja, uma senha", era sinal de que dormia, "e ele ia pegar essa tocha de fogo e atear fogo na veste do sacerdote que está dormindo".
+Na inauguração do Tabernáculo, no fim de Êxodo e em Levítico 9.24, Moshe entra na tenda com Aharon; quando saem, as ofertas estão sobre o altar, e Hashem faz descer fogo do céu, que acende o fogo do altar ([[Moshe Rabenu]], [[Aharon HaKohen]]). Betzalel e Oholiav fizeram todos os utensílios, mas havia uma coisa que homem nenhum podia fazer: **acender o fogo do altar**. Ninguém podia riscar uma pedra ou usar qualquer outra forma de combustão. Aquele fogo veio de D'us.
 
-**2.5 A nudez.** "A veste é de linho, e o linho acende muito rápido." O sacerdote "ia acordar desesperado. O que ele ia fazer com a veste pegando fogo? Tirar a roupa. O que ele ia ficar? Nu. **Então, esse é o contexto.**" Quando Yeshua diz "eis que venho como ladrão; guarda o que tens, para que não apareça a vergonha da tua nudez", está dizendo que "os discípulos de Yeshua, o povo de Deus, precisam estar acordados, mesmo em tempo de densas trevas, para que não adormeçam e corram o risco de **as suas vestes espirituais serem queimadas e o fogo do altar se extinguir**". Ele vem "procurar os sacerdotes e ver quais estão em serviço, porque muitos vão estar dormindo, no sentido espiritual" ([[Ladrão da Noite]]).
+### 4. O fogo contínuo e a responsabilidade dos sacerdotes
 
-**2.6 A recomendação.** "Um ótimo livro… uma obra-prima, para quem gosta de estudar e ter um pouquinho mais de profundidade", com as festas como eram celebradas no Templo: Pessach, pão ázimo, primícia, Shavuot, Rosh Hashaná, Yom Kippur e Sucot, "como eram as ofertas, o que era ofertado".
+Uma das funções dos *kohanim* (כֹּהֲנִים), os sacerdotes, era manter esse fogo aceso. É o versículo tão conhecido de Levítico 6.13: "O fogo arderá continuamente sobre o altar; não se apagará." Esse é o contexto dele: o fogo que D'us acendeu passou à responsabilidade dos sacerdotes. No fim do dia tiravam as cinzas e punham lenha nova, retroalimentando o altar, para que o fogo do céu nunca se apagasse.
 
-### 3. Recapitulação: compromissos dos céus para com a humanidade (min 8 a 12)
+### 5. A vigília, a ronda e a senha
 
-O Rav volta à apresentação e à linha do tempo: "uma festa semanal e depois festas anuais", dentro do relógio de D'us, "sol, lua, estrelas, estações, rotação e translação, essa engrenagem perfeita". **O que precisa ser desmistificado:** "não são festas dos judeus ou somente para o nosso povo. O nosso povo, os *Yehudim*, foi convocado, convidado, mas não é exclusivo do povo judeu. **Toda a humanidade se beneficia, ou pode se beneficiar, dessas datas sagradas**" ([[Moedim]], [[Yehudim]]).
+O fogo do altar era tão sagrado que havia vigias durante a noite: um sacerdote vigiando o altar e outros guardando os portões. Podia acontecer de um sacerdote ou de um levita adormecer. Por isso, um sacerdote encarregado fazia a ronda durante a noite, **com uma tocha na mão**. Esse sacerdote ficou conhecido como o **"ladrão da noite"** ([[Ladrão da Noite]]).
 
-**O mês e o ano.** O mês lunar tem "aproximadamente 28 dias e um pouquinho, arredondando 29", em quatro ciclos de sete: lua nova, crescente, cheia, minguante. "No calendário judaico o mês começa com a fase da lua. Sempre." "O ano é regido pelo ciclo solar", que rege as estações ([[Calendário Bíblico]]). O Shabat fecha o ciclo semanal, "terminou o sexto dia, mais um Shabat, começa um novo ciclo".
+Ao encontrar alguém na ronda, ele dizia: *Shalom aleichem*, "a paz seja convosco". A resposta esperada era *Aleichem shalom*, "convosco a paz", e funcionava como uma senha. Se não houvesse resposta, era sinal de que aquele sacerdote estava dormindo, e o da ronda ateava fogo, com a tocha, na veste do que dormia. É o costume que a Mishná registra no tratado *Middot* 1:2: o oficial do Monte do Templo fazia a ronda com tochas e podia queimar as vestes do guarda que encontrasse dormindo.
 
-### 4. Pessach, Matzot e Bikurim: uma semana só (min 12 a 15)
+### 6. A veste de linho e a vergonha da nudez
 
-"Pessach, Matzá e Bikurim: essas três festas acontecem na mesma semana", por isso o slide põe uma só imagem: "Pessach é o cordeiro, Matzá é o pão sem fermento e Bikurim é a primícia." O Rav confere com a turma: "me corrijam se eu estiver errado, eu não falei sobre primícia". **A ordem dos dias:** "lá quando o Templo ainda estava de pé", o cordeiro era imolado no dia 14 e comido ao anoitecer. "Quando anoitece, muda o dia, porque o nosso dia começa no anoitecer. Então eu mato o cordeiro no dia 14, mas vou comer a carne no dia 15", que já é dia de pães ázimos. O cordeiro, só naquela noite; a *matzá*, nos sete dias, de 15 a 21, sem fermento nem levedura em casa: "uma proibição específica da Torá", dada em Êxodo 12 e 13 e repetida em Levítico 23 ([[Pessach]], [[Chag HaMatzot]], [[Chametz]]).
+A veste sacerdotal era de linho, e o linho pega fogo muito rápido. O sacerdote acordava desesperado. O que ele faria com a veste em chamas? Tiraria a roupa. E como ficaria? Nu. **Esse é o contexto.**
 
-### 5. Bikurim: a oferta da primícia no Templo (min 15 a 20)
+Agora o versículo se abre. Quando Yeshua diz "eis que venho como ladrão… guarda as tuas vestes, para que não apareça a vergonha da tua nudez", está dizendo que os seus discípulos, o povo de D'us, precisam estar acordados, mesmo em tempo de densas trevas, para não adormecerem e correrem o risco de ter **as suas vestes espirituais queimadas e o fogo do altar extinto**. O Mashiach vem como o sacerdote da ronda: procura os sacerdotes para ver quais estão em serviço, porque muitos estarão dormindo, no sentido espiritual.
 
-**5.1 O mandamento.** Em Levítico 23, "quando o povo de Israel entrasse na terra, ia colher uma primícia para Hashem", levada ao sacerdote, que fazia uma **oferta de movimento**; "após essa oferta, o povo ia ser aceito" ([[Bikurim]]).
+### 7. As festas: compromissos dos céus com toda a humanidade
 
-**5.2 Como era feita.** Os grãos eram moídos em "pura flor de farinha"; o sacerdote moldava "uma massa de *matzá*, pão ázimo. Lembra que nós estamos na semana de *matzá*. **E no Templo não tinha oferta com pão fermentado.** Todas as ofertas do Templo, o ano inteiro, tinham que ser sem fermento." Da massa, o sacerdote tomava um punhado "com três dedos da mão" e o lançava no fogo do altar; com o resto fazia o pão, comido pelos sacerdotes: "são primícias santas, só o sacerdote podia comer".
+Voltemos à linha do tempo das festas: uma festa semanal, o Shabat, e depois as festas anuais, todas dentro do relógio de D'us, a engrenagem perfeita do sol, da lua, das estrelas, das estações, da rotação e da translação. Uma coisa precisa ser desmistificada: **não são festas dos judeus, nem só do nosso povo.** Os *Yehudim* foram convocados, convidados, mas as festas não são exclusivas do povo judeu. **Toda a humanidade se beneficia, ou pode se beneficiar, dessas datas sagradas** ([[Moedim]], [[Yehudim]]).
 
-**5.3 O agricultor.** "Eu vou levar vocês para se sentirem como se estivessem morando na terra de Israel, parte das tribos que têm herança", porque Levi não tem terra: "a herança de Levi é o serviço religioso". Na época do Pessach a colheita ainda está verde, mas "alguns ramos estão maduros. **Esses ramos que amadurecem primeiro são as primícias.**" O agricultor não podia usá-los; levava-os ao Templo.
+O mês segue a lua: tem aproximadamente 28 dias e pouco, arredondando 29, em quatro ciclos de sete dias, a lua nova, a crescente, a cheia e a minguante. No calendário judaico, o mês começa sempre com a fase da lua. O ano é regido pelo ciclo solar, que rege as estações. E o Shabat fecha o ciclo semanal: terminou o sexto dia, vem mais um Shabat, e começa um novo ciclo ([[Calendário Bíblico]]).
 
-**5.4 A bênção e o selo.** Depois de comer, o sacerdote levantava as mãos sobre o ofertante e fazia uma *brachá*: "**se as primícias são santas, a massa também é; se a massa é santa, toda a colheita foi santificada.**" "Quem conhece o Novo Testamento sabe que Sha'ul HaShaliach vai usar essa bênção" (Romanos 11.16). A consequência: "todo o seu plantio que ainda estava no campo, e não foi colhido, estava santificado". D'us dava "uma garantia de que daquele momento até a colheita não haveria praga de gafanhoto, não ia haver geada, não ia haver destruição": "um selo de Deus de que era intocável". "Uma vez que a primícia foi aceita, toda a colheita se tornou santa."
+### 8. Pessach, Matzot e Bikurim: uma semana só
 
-### 6. O Mashiach, primícia dos que dormem (min 20 a 25)
+Pessach, Matzá e Bikurim acontecem na mesma semana, por isso podem ser representadas por uma só imagem: **Pessach é o cordeiro, Matzá é o pão sem fermento e Bikurim é a primícia.**
 
-"O Mashiach cumpriu a oferta de Pessach: ele é o Cordeiro de Deus que tirou o pecado do mundo. Cumpriu os pães sem fermento, porque é o pão vivo que desceu do céu. E essa terceira festa, Bikurim, ele também cumpre." **Quando:** "quando ele é sepultado, ele está ali como todos os feixes de trigo que foram semeados, na terra. Quando ele ressuscita dentre os mortos, **ele está sendo colhido dentre a humanidade**. É como se a humanidade fosse trigo, e o Mashiach é a primícia dessa humanidade", porque "foi o primeiro que teve a ressurreição". Depois de ressuscitar, "ele precisa se apresentar diante de Deus"; aceito como primícia, "toda a colheita se torna santa". Por isso os que morreram e os que ainda vão morrer, "tendo a fé no Mashiach como a primícia dos que dormem, têm a garantia de que no tempo da colheita vão participar da ressurreição dos mortos".
+A ordem dos dias, quando o Templo ainda estava de pé: o cordeiro era imolado no dia 14 e comido ao anoitecer. Como o nosso dia começa ao anoitecer, o cordeiro morto no dia 14 é comido já no dia 15, que é dia de pães ázimos. O cordeiro, só naquela noite; a *matzá*, nos sete dias, de 15 a 21, sem fermento nem levedura em casa, uma proibição específica da Torá, dada em Êxodo 12 e 13 e repetida em [[Levítico 23]] ([[Pessach]], [[Chag HaMatzot]], [[Chametz]]).
 
-**1 Coríntios 15:** "esse é o contexto que Sha'ul vai usar: o Messias é a primícia dos que dormem; ressuscitou primeiro, depois nós ressuscitaremos. Quando? Na sua vinda. E quando vai ser a vinda do Mashiach? **No tempo da colheita.**"
+### 9. Bikurim: a oferta da primícia no Templo
 
-**O trigo e o joio (Mateus 13):** o campo é a terra, o agricultor é D'us, que semeou o trigo, "e o adversário, vindo à noite, semeou o joio". "Os homens são semelhantes ao trigo." E a ligação com a aula anterior: "Adão é um pão que foi feito de um trigo que depois fermentou, e o Mashiach é um pão feito de um trigo que não fermentou, uma *matzá*." "O grande desafio para nós, como discípulos do Mashiach, é remover das nossas vidas todo e qualquer resquício do fermento do pecado, da maldade e da malícia." **Balanço:** "três das sete festas anuais ele cumpriu na sua primeira vinda, há dois mil anos": Pessach, *Chag HaMatzot* e Bikurim ([[Moedim]]).
+Levítico 23 manda que, quando Israel entrasse na terra, colhesse uma primícia para Hashem e a levasse ao sacerdote, que fazia com ela uma **oferta de movimento**, a *tenufá* (תְּנוּפָה). Depois dessa oferta, o povo era aceito ([[Bikurim]]).
 
-### 7. A contagem do *ômer* e Shavuot (min 26 e 27)
+Os grãos eram moídos em pura flor de farinha, e o sacerdote moldava com ela uma massa de *matzá*, pão ázimo. Lembre-se de que estamos na semana da *matzá*. E mais: **no Templo não havia oferta com pão fermentado.** Todas as ofertas do Templo, o ano inteiro, tinham de ser sem fermento. Da massa, o sacerdote tomava um punhado com três dedos da mão e o lançava no fogo do altar; com o resto fazia o pão, que só os sacerdotes podiam comer, porque eram primícias santas.
 
-"Cinquenta dias depois da festa da primícia nós vamos ter uma contagem de dias, e é um mandamento da Torá fazer essa contagem: na cultura hebraica, **a contagem do *ômer***." Conta-se um, dois, três… até o dia 50, e celebra-se a quarta festa: "Shavuot quer dizer **semanas**, porque eu vou contar sete semanas inteiras para chegar no quinquagésimo dia". No dia 50 vem a colheita do trigo cuja primícia foi oferecida 50 dias antes ([[Shavuot]]).
+### 10. O agricultor e a colheita selada
 
-**O Shavuot do ano da ressurreição:** os discípulos estão reunidos na festa, e "de repente vem o som de um vento veemente e impetuoso, que enche toda a casa", e eles ficam "cheios do *Ruach HaKodesh*, do Espírito de santidade", e falam em outras línguas (Atos 2.1-4) ([[Ruach HaKodesh]], [[Atos 2]]).
+Imagine-se morando na terra de Israel, parte de uma das tribos que receberam herança (Levi não recebeu terra: a herança de Levi é o serviço religioso). Você tem uma plantação de trigo. Na época do Pessach a colheita ainda está verde, mas alguns ramos já amadureceram. **Os ramos que amadurecem primeiro são as primícias.** Você não pode usá-los: leva-os ao Templo.
 
-### 8. Evidência não é propósito (min 28 a 30)
+O sacerdote faz a oferta, come a sua parte, levanta as mãos sobre você e faz uma *brachá*: **"Se as primícias são santas, a massa também é; se a massa é santa, toda a colheita foi santificada."** É essa bênção que [[Sha'ul HaShaliach]] vai usar em Romanos 11.16: "se as primícias são santas, também a massa o é". A consequência para o agricultor era concreta: toda a plantação que ainda estava no campo, sem colher, ficava santificada. D'us dava a garantia de que dali até a colheita não haveria praga de gafanhoto, geada ou destruição. Era um selo de D'us: a colheita ficava intocável. **Uma vez aceita a primícia, toda a colheita se tornava santa.**
 
-"O que significa esse descer do Espírito? No meio pentecostal, eles dão mais valor para a evidência do que para o propósito." A evidência foi o falar em línguas; "não é o propósito. **Falar em línguas é uma consequência.**" O Rav pergunta à turma o propósito, e as respostas vêm: "um selo", "uma restauração, uma conexão melhor com Hashem", "fortalecimento", "capacitar para pregar as boas novas", "um consolador", "para que o homem se santifique". "Todas essas coisas são consequências." Até que uma aluna diz: "a renovação do pacto, das tábuas", e outro: "a função do Espírito é dar capacidade ao homem de cumprir Torá". "**Perfeito. É isso.**"
+### 11. O Mashiach, primícia dos que dormem
 
-### 9. Jeremias 31: a aliança renovada e a Torá no coração (min 30 a 33)
+O Mashiach cumpriu a oferta de Pessach: Ele é o Cordeiro de D'us que tira o pecado do mundo. Cumpriu os pães sem fermento: Ele é o pão vivo que desceu do céu. E cumpriu também a terceira festa, *Bikurim*.
 
-Com a internet travando, o Rav lê de memória com a turma, "se tiver um celular fácil aí na mão": Jeremias 31.31-33. "Eis que vêm dias, diz Hashem, em que farei uma aliança nova", **"ou seja, uma renovação da aliança"**, "com a casa de Judá e com a casa de Israel. Não conforme a aliança que fiz com seus pais no dia em que os tomei pela mão para os tirar da terra do Egito… Porei a minha lei no seu interior, e a escreverei no seu coração; e eu serei o seu Deus, e eles serão o meu povo" ([[Jeremias 31.31]], [[Berit Hadashah]], [[Casa de Judá]], [[Casa de Israel]]).
+Quando foi sepultado, estava como os feixes de trigo semeados na terra. Quando ressuscitou dentre os mortos, **foi colhido dentre a humanidade**. É como se a humanidade fosse trigo, e o Mashiach fosse a primícia dessa humanidade, porque foi o primeiro a ter a ressurreição. Depois de ressuscitar, precisava apresentar-se diante de D'us; aceito como primícia, toda a colheita se tornou santa. Por isso, os que já morreram e os que ainda vão morrer, tendo fé no Mashiach como a primícia dos que dormem, têm a garantia de que, no tempo da colheita, participarão da ressurreição dos mortos.
 
-**A função do Espírito em Atos 2:** "a Torá, que era impossível ao homem por causa da fragilidade da carne e do corpo de pecado, pela santificação promovida pelo Mashiach, agora nós temos condições de cumprir; não porque temos capacidade em nós mesmos, mas porque **o Espírito de Deus nos capacita para guardar mandamentos, cumprir preceitos e ordenanças**, com uma elevação espiritual muito maior".
+Esse é o contexto de 1 Coríntios 15.20-23: "Mas agora Mashiach ressuscitou dentre os mortos, e foi feito as primícias dos que dormem… cada um por sua ordem: Mashiach as primícias, depois os que são de Mashiach, na sua vinda." Ele ressuscitou primeiro, depois nós ressuscitaremos. Quando? Na sua vinda. E quando será a vinda do Mashiach? **No tempo da colheita.**
 
-### 10. O Consolador que convence do pecado (min 33 e 34)
+### 12. O trigo e o joio, e os dois pães
 
-"Quando Yeshua fala do Espírito, ele diz: eu vos enviarei outro consolador. Por isso pegaram essa parte e falam: a função dele é consolar. Não, ele é um consolador." Continuando a leitura (João 14.16-17; 16.8): "o Espírito da verdade, que o mundo não pode receber… e quando ele vier, **convencerá o mundo do pecado, da justiça e do juízo**. Essa é a função do Ruach HaKodesh." A consequência: "se a pessoa fala em línguas, mas continua numa vida ou numa prática pecaminosa, ela não foi renovada para a vida, não foi selada para a vida eterna. Permanece no engano, no erro, no engodo do pecado."
+Mateus 13.24-30 fala do mesmo campo: o campo é a terra; o agricultor é D'us, que semeou o trigo; e o adversário, vindo de noite, semeou o joio. Os homens são semelhantes ao trigo.
 
-### 11. A identidade da sinagoga e Mateus 7 (min 34 a 37)
+E aqui se junta o que vimos na [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|aula 2]]: Adão é um pão feito de um trigo que depois fermentou; o Mashiach é um pão feito de um trigo que não fermentou, uma *matzá*. O grande desafio para nós, como discípulos do Mashiach, é **remover das nossas vidas todo e qualquer resquício do fermento do pecado, da maldade e da malícia**.
 
-"A nossa sinagoga é uma sinagoga judaica, com uma linhagem de interpretação da *halachá* ortodoxa, a crença em Yeshua como Mashiach, **mas somos pentecostais**: cremos na manifestação do Ruach HaKodesh, na emanação dos dons, no falar em línguas, no profetizar, na operação de maravilhas, cura, libertação. Só que tudo isso é **consequência da obediência aos mandamentos da Torá**", porque o Espírito "não foi derramado para operar milagre, não é para expulsar demônio" ([[Congregação Israelita Beit Shalom]], [[Halachá]]).
+O balanço: das sete festas anuais, **três o Mashiach cumpriu na primeira vinda, há dois mil anos**: Pessach, *Chag HaMatzot* e *Bikurim* ([[Moedim]]).
 
-**A prova "pela palavra do próprio Mashiach":** "se eu não tiver uma *teshuvá*, ainda que eu opere sinais, prodígios e maravilhas", Mateus 7.22-23: "muitos me dirão naquele dia: em teu nome expulsamos demônios, profetizamos, operamos maravilhas. E eu lhes direi abertamente: nunca vos conheci." **A tradução:** "na sua Bíblia está uma tradução ruim. Eu vou traduzir como deveria ser: '**apartai-vos de mim, vós que viveis na desobediência da Torá**'. Na sua tradução está 'vós que praticais a iniquidade'. Só que iniquidade é uma palavra grega que não foi traduzida." "Vai lá no Google: significado de iniquidade, viver sem respeitar leis" ([[Anomia]], [[Teshuvá]]).
+### 13. A contagem do ômer e Shavuot
 
-**O fecho:** "a capacitação do Ruach HaKodesh é para que a pessoa tenha uma renovação do caráter, uma transformação. O Espírito foi dado para que a pessoa pudesse mudar de vida, fazer *teshuvá*, ter desejo de se santificar, de cumprir a palavra de Deus, de viver em harmonia e conformidade com a palavra de Deus."
+A partir da festa da primícia começa uma contagem de dias, e contar é mandamento da Torá: na cultura hebraica, é a ***sefirat haOmer*** (סְפִירַת הָעֹמֶר), **a contagem do *ômer***. Conta-se um, dois, três… até o dia 50, e então se celebra a quarta festa. *Shavuot* (שָׁבוּעוֹת) quer dizer **"semanas"**, porque se contam sete semanas inteiras para chegar ao quinquagésimo dia. No dia 50 vem a colheita do trigo cuja primícia foi oferecida cinquenta dias antes ([[Shavuot]]).
+
+No Shavuot do ano da ressurreição, os discípulos estão reunidos para a festa, e "de repente veio do céu um som, como de um vento veemente e impetuoso, e encheu toda a casa", e todos ficam cheios do *Ruach HaKodesh* (רוּחַ הַקֹּדֶשׁ), o Espírito de santidade, e começam a falar em outras línguas (Atos 2.1-4) ([[Ruach HaKodesh]], [[Atos 2]]).
+
+### 14. A evidência não é o propósito
+
+O que significou aquele derramar do Espírito? No meio pentecostal costuma-se dar mais valor à evidência do que ao propósito. A evidência foi o falar em línguas, mas esse não é o propósito: **falar em línguas é uma consequência.**
+
+Pergunte-se: qual é o propósito do derramar do Espírito? Muitas respostas vêm à mente: um selo; uma restauração e uma conexão melhor com Hashem; fortalecimento; capacitação para pregar as boas novas; um consolador; a santificação do homem. Todas são consequências. O propósito é outro: **a renovação da aliança, das tábuas.** A função do Espírito é dar ao homem a capacidade de cumprir a Torá.
+
+### 15. Jeremias 31: a aliança renovada e a Torá no coração
+
+Leia Jeremias 31.31-33: "Eis que dias vêm, diz o Senhor, em que farei uma aliança nova com a casa de Israel e com a casa de Judá. Não conforme a aliança que fiz com seus pais, no dia em que os tomei pela mão para os tirar da terra do Egito… Porei a minha lei no seu interior, e a escreverei no seu coração; e eu serei o seu Deus e eles serão o meu povo" ([[Jeremias 31.31]], [[Berit Hadashah]], [[Casa de Judá]], [[Casa de Israel]]). "Aliança nova", aqui, quer dizer **renovação da aliança**: a mesma Torá, agora escrita no coração.
+
+Essa é a função do Espírito em Atos 2. A Torá, que era impossível ao homem por causa da fragilidade da carne e do corpo de pecado, agora, pela santificação promovida pelo Mashiach, temos condições de cumprir. Não porque tenhamos capacidade em nós mesmos, mas porque **o Espírito de D'us nos capacita a guardar mandamentos, cumprir preceitos e ordenanças**, com uma elevação espiritual muito maior.
+
+### 16. O Consolador que convence do pecado
+
+Yeshua disse: "eu rogarei ao Pai, e ele vos dará outro Consolador" (João 14.16). Por isso muitos concluem que a função do Espírito é consolar. Não: Ele **é** um consolador, mas a sua função está no versículo seguinte e em João 16.8: "o Espírito da verdade, que o mundo não pode receber… E, quando ele vier, **convencerá o mundo do pecado, e da justiça e do juízo**." Essa é a função do *Ruach HaKodesh*.
+
+A consequência é séria: se uma pessoa fala em línguas, mas continua numa vida ou numa prática pecaminosa, ela não foi renovada para a vida, não foi selada para a vida eterna. Permanece no engano, no erro, no engodo do pecado.
+
+### 17. Quem somos, e Mateus 7
+
+A nossa sinagoga é judaica, com uma linha de interpretação da *halachá* ortodoxa e a fé em Yeshua como Mashiach, **e somos pentecostais**: cremos na manifestação do *Ruach HaKodesh*, na emanação dos dons, no falar em línguas, no profetizar, na operação de maravilhas, na cura e na libertação. Só que tudo isso é **consequência da obediência aos mandamentos da Torá**. O Espírito não foi derramado para operar milagres nem para expulsar demônios ([[Congregação Israelita Beit Shalom]], [[Halachá]]).
+
+A prova está na palavra do próprio Mashiach. Sem *teshuvá*, ainda que alguém opere sinais, prodígios e maravilhas, ouvirá o que diz Mateus 7.22-23: "Muitos me dirão naquele dia: Senhor, Senhor, não profetizamos nós em teu nome? E em teu nome não expulsamos demônios? E em teu nome não fizemos muitas maravilhas? E então lhes direi abertamente: Nunca vos conheci; apartai-vos de mim, vós que praticais a iniquidade."
+
+A tradução corrente esconde o sentido. "Iniquidade" traduz a palavra grega ***anomia*** (ἀνομία), que quer dizer "sem lei", viver sem respeitar a lei. A tradução fiel é: **"apartai-vos de mim, vós que viveis na desobediência da Torá"** ([[Anomia]], [[Teshuvá]]).
+
+A capacitação do *Ruach HaKodesh* é para a renovação do caráter, para a transformação. O Espírito foi dado para que a pessoa possa mudar de vida, fazer *teshuvá*, ter desejo de se santificar e de cumprir a palavra de D'us, e viver em harmonia e conformidade com ela.
 
 ---
 
-## Assinatura de ensino desta aula
+## Textos-base
 
-- **a) Abertura:** "Bom, *shalom, shalom*. Agora oficialmente gravando" (min 0), já no meio de uma explicação, e retomando "o tema que ficou pendente na última aula".
-- **b) Ordem do raciocínio:** um livro e a cultura → o ladrão da noite (fogo do céu, fogo contínuo, vigília, ronda, veste de linho, nudez) → aplicação a Apocalipse → recapitulação da linha do tempo → a semana de Pessach, Matzot e Bikurim → a oferta da primícia e a bênção → o Mashiach primícia → trigo e joio, Adão e o Mashiach como pães → três festas cumpridas → o *ômer* e Shavuot → evidência × propósito → Jeremias 31 → o Consolador → a identidade da sinagoga → Mateus 7.
-- **c) Como lê o texto:** quando a internet trava, lê de memória e pede que alguém confira na Bíblia aberta ("Porei o quê? Alguém está com a Bíblia aberta aí?"). Corrige a tradução na hora ("vou traduzir como deveria ser traduzido") e manda o aluno conferir o sentido da palavra no Google.
-- **d) Perguntas:** abre a pergunta à turma e recolhe várias respostas antes de dar a sua ("na opinião de vocês, qual é o propósito do batismo do Espírito Santo?", min 28), e elogia quando chega a resposta certa ("Perfeito. É isso.", min 31). Pede correção da própria memória ("me corrijam se eu estiver errado", min 13).
-- **e) Transições e pedidos de atenção:** "Então, o que acontecia?" (min 1); "Então, esse é o contexto" (min 6, repetido); "Só para agregar um pouco mais de informação" (min 7); "Só dando uma recapitulada" (min 10); "De uma forma bem simples nesse momento, depois a gente aprofunda" (min 16); "Todo mundo conseguiu acompanhar a linha de raciocínio aqui?" (min 20); "Conseguiram compreender?" (min 23); "Vocês conseguem compreender o que eu estou dizendo? Sim ou não?" (min 24).
-- **f) Analogias:** o sacerdote da ronda com a tocha e a veste de linho em chamas (min 5 e 6); o aluno imaginado como agricultor de uma tribo com herança (min 17); a colheita "selada" contra gafanhoto e geada (min 20); o Mashiach sepultado como trigo na terra e colhido como primeiro feixe (min 21); Adão e o Mashiach como dois pães de trigo, um fermentado e outro não (min 24).
-- **g) Como confronta um erro:** pela cultura do Templo ("na verdade não é esse o contexto"), pela distinção entre evidência e propósito, e pela correção de tradução (*anomia* como "desobediência da Torá"). Antes de criticar o meio pentecostal, declara a própria posição: "somos pentecostais".
-- **h) Tom:** de aula ao vivo com a turma participando, entusiasmado ao recomendar o livro ("uma obra-prima") e firme ao dizer que línguas sem *teshuvá* não selam ninguém.
-- **i) Fechamento:** a frase de propósito: o Espírito foi dado "para que a pessoa pudesse mudar de vida, fazer *teshuvá*… viver em harmonia e conformidade com a palavra de Deus" (min 36 e 37).
-- **j) Novidade para a biblioteca de ensino:** a **cena do Templo como chave de um versículo escatológico** (o ladrão da noite); a **ida do aluno ao campo** (imaginar-se agricultor) para explicar uma oferta; a **coleta de respostas da turma** antes de dar a própria; e a distinção **evidência × propósito** aplicada ao derramar do Espírito.
+| Referência | O que diz | O que prova neste estudo |
+|---|---|---|
+| Apocalipse 16.15 | "Eis que venho como ladrão… para que não ande nu" | O Mashiach vem como o sacerdote da ronda; é preciso estar acordado |
+| Levítico 9.24 | O fogo sai de diante do Senhor e consome a oferta no altar | O fogo do altar veio do céu, não de mão humana |
+| Levítico 6.13 | "O fogo arderá continuamente sobre o altar; não se apagará" | Manter o fogo aceso era tarefa dos sacerdotes |
+| Mishná, *Middot* 1:2 | A ronda noturna com tochas no Monte do Templo | O costume de queimar as vestes do guarda que dormia |
+| Êxodo 12 e 13; [[Levítico 23]] | Pessach, Matzot, primícia, contagem e Shavuot | A sequência das festas de primavera |
+| Romanos 11.16 | "Se as primícias são santas, também a massa o é" | A bênção da primícia aplicada por Sha'ul |
+| 1 Coríntios 15.20-23 | Mashiach, "as primícias dos que dormem"; depois os seus, "na sua vinda" | O Mashiach cumpre *Bikurim*; a ressurreição vem no tempo da colheita |
+| Mateus 13.24-30 | O trigo e o joio | A humanidade como trigo semeado por D'us |
+| Atos 2.1-4 | O Espírito derramado em Shavuot | O que aconteceu no Shavuot da ressurreição |
+| [[Jeremias 31.31]]-33 | A lei escrita no coração | O propósito do derramar: a renovação da aliança |
+| João 14.16-17; 16.8 | O outro Consolador, que convence do pecado, da justiça e do juízo | A função do Espírito |
+| Mateus 7.22-23 | "Apartai-vos de mim, vós que praticais a iniquidade (*anomia*)" | Dons sem obediência à Torá não salvam |
 
----
+## Conceitos-chave
 
-## Frases do Rav Yosef
+- **[[Ladrão da Noite]]:** o sacerdote que fazia a ronda noturna no Templo com uma tocha e queimava a veste de quem dormia; figura da vinda do Mashiach que encontra o seu povo dormindo ou em serviço.
+- **[[Bikurim]] (בִּכּוּרִים):** primícias, os ramos que amadurecem primeiro; a festa da oferta da primícia na semana de Pessach.
+- **Tenufá (תְּנוּפָה):** a oferta de movimento feita pelo sacerdote com a primícia.
+- **Sefirat haOmer (סְפִירַת הָעֹמֶר):** a contagem dos 50 dias da primícia até Shavuot.
+- **[[Shavuot]] (שָׁבוּעוֹת):** "semanas"; a festa do dia 50, da colheita do trigo, em que o Espírito foi derramado.
+- **[[Ruach HaKodesh]] (רוּחַ הַקֹּדֶשׁ):** o Espírito de santidade, que convence do pecado e capacita a cumprir a Torá.
+- **[[Anomia]] (ἀνομία):** "sem lei"; a palavra traduzida por "iniquidade" em Mateus 7.23, isto é, a desobediência à Torá.
+- **Evidência × propósito:** as línguas são a evidência e consequência do derramar do Espírito; o propósito é a aliança renovada.
 
-- [min 0] "Por que é importante eu conhecer a cultura, por que é importante eu conhecer como as coisas aconteciam, para que eu possa ler a Escritura e entender da forma correta."
-- [min 1] "Quando o cristianismo se afastou do judaísmo, consequentemente das tradições e do conhecimento, você vê as palavras ditas pelo Mashiach e não faz sentido algum."
-- [min 2] "Tem uma coisa do templo que homem nenhum pode fazer, que é acender o fogo do altar."
-- [min 5] "Esse sacerdote que andava com a tocha na mão é conhecido como ladrão da noite."
-- [min 6] "O povo de Deus precisa estar acordado, mesmo em tempo de densas trevas, para que não adormeça e corra o risco das suas vestes espirituais serem queimadas."
-- [min 10] "Não são festas dos judeus ou somente para o nosso povo."
-- [min 16] "No Templo não tinha oferta com pão fermentado."
-- [min 19] "Se as primícias são santas, a massa também é. Se a massa é santa, toda a colheita foi santificada."
-- [min 20] "Uma vez que a primícia foi aceita, toda a colheita se tornou santa."
-- [min 21] "É como se a humanidade fosse trigo, e o Mashiach é a primícia dessa humanidade."
-- [min 23] "Quando vai ser a vinda do Mashiach? No tempo da colheita."
-- [min 25] "O grande desafio para nós, como discípulos do Mashiach, é remover das nossas vidas todo e qualquer resquício do fermento."
-- [min 28] "No meio pentecostal, eles dão mais valor para a evidência do que para o propósito."
-- [min 28] "O propósito não é eu falar em línguas. Falar em línguas é uma consequência."
-- [min 34] "Se a pessoa fala em línguas, mas continua numa prática pecaminosa, ela não foi renovada para a vida."
-- [min 34] "Somos pentecostais. Só que tudo isso é consequência da obediência aos mandamentos da Torá."
-- [min 36] "Apartai-vos de mim, vós que viveis na desobediência da Torá. Isso é o que está escrito lá."
+## Pontos essenciais
+
+1. Sem conhecer a cultura e o serviço do Templo, palavras do Mashiach perdem o sentido.
+2. O fogo do altar foi aceso por D'us, do céu, na inauguração do Tabernáculo; homem nenhum podia acendê-lo.
+3. Levítico 6.13: o fogo deveria arder continuamente; os sacerdotes tiravam as cinzas e punham lenha nova.
+4. À noite havia vigias no altar e nos portões, e um sacerdote fazia a ronda com uma tocha.
+5. Esse sacerdote ficou conhecido como o "ladrão da noite".
+6. A saudação era *Shalom aleichem*; a resposta-senha, *Aleichem shalom*.
+7. Quem não respondia estava dormindo e tinha a veste de linho incendiada; tirando a roupa, ficava nu (Mishná, *Middot* 1:2).
+8. Apocalipse 16.15 chama o povo de D'us a ficar acordado para não ter as vestes espirituais queimadas nem deixar o fogo do altar se apagar.
+9. As festas não são exclusivas dos judeus: toda a humanidade pode se beneficiar delas.
+10. O mês começa sempre com a lua; tem cerca de 29 dias, em quatro ciclos de sete. O ano segue o sol.
+11. Pessach, *Chag HaMatzot* e *Bikurim* acontecem na mesma semana: o cordeiro, o pão sem fermento e a primícia.
+12. O cordeiro é imolado no dia 14 e comido na noite do dia 15; a *matzá* é comida do dia 15 ao 21.
+13. No Templo não havia oferta com pão fermentado, o ano inteiro.
+14. A primícia era moída, feita em massa de *matzá*; um punhado tomado com três dedos ia ao fogo, e o resto só os sacerdotes comiam.
+15. A tribo de Levi não recebeu terra: a sua herança é o serviço religioso.
+16. A bênção da primícia: "se as primícias são santas, a massa também é; se a massa é santa, toda a colheita foi santificada" (Romanos 11.16).
+17. Aceita a primícia, a colheita ainda no campo ficava selada contra gafanhoto, geada e destruição.
+18. O Mashiach foi sepultado como o trigo e colhido na ressurreição como a primícia da humanidade.
+19. A ressurreição dos que creem vem na sua vinda, no tempo da colheita (1 Coríntios 15.20-23).
+20. Adão é pão de trigo fermentado; o Mashiach, pão de trigo sem fermento.
+21. Das sete festas anuais, três foram cumpridas na primeira vinda: Pessach, *Chag HaMatzot* e *Bikurim*.
+22. Da primícia se contam 50 dias (sete semanas): a contagem do *ômer*. *Shavuot* quer dizer "semanas".
+23. O falar em línguas em Atos 2 é evidência e consequência, não propósito.
+24. O propósito do derramar do Espírito é a renovação da aliança de Jeremias 31: a Torá escrita no coração e a capacidade de cumpri-la.
+25. A função do Espírito é convencer o mundo do pecado, da justiça e do juízo (João 16.8).
+26. Quem fala em línguas e continua no pecado não foi renovado para a vida.
+27. A Beit Shalom é sinagoga judaica de linha haláchica ortodoxa, crê em Yeshua como Mashiach e é pentecostal, mas os dons são consequência da obediência à Torá.
+28. Em Mateus 7.23, "iniquidade" é *anomia*: "vós que viveis na desobediência da Torá".
+
+## Leitura comum e correção
+
+| O que se costuma pensar | O que o texto mostra |
+|---|---|
+| O "ladrão da noite" é um assaltante que invade a casa | É o sacerdote da ronda do Templo, que queimava a veste de quem dormia no serviço |
+| "O fogo arderá continuamente" é só uma frase de avivamento | É a ordem de manter aceso o fogo que D'us acendeu no altar |
+| As festas bíblicas são festas dos judeus | Israel foi o convidado, mas toda a humanidade pode se beneficiar delas |
+| O sinal de quem recebeu o Espírito é falar em línguas | As línguas são evidência e consequência; o propósito é a Torá no coração e a capacidade de cumpri-la |
+| A função do Espírito é consolar | Ele é um consolador, mas a sua função é convencer do pecado, da justiça e do juízo |
+| Quem opera milagres está aprovado por D'us | Mateus 7.22-23: sem obediência à Torá (sem *anomia*), sinais e prodígios não salvam |
+
+## Aplicação prática
+
+- [ ] Reler Apocalipse 16.15 e 3.3 com a cena da ronda do Templo em mente.
+- [ ] Reler 1 Coríntios 15.20-23 e Romanos 11.16 com a bênção da primícia.
+- [ ] Fazer a contagem do *ômer* da primícia até Shavuot.
+- [ ] Ler Jeremias 31.31-33 e Atos 2 lado a lado.
+- [ ] Examinar a própria vida: os dons que tenho vêm acompanhados de obediência?
+- [ ] Seguir para a [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|aula 4]].
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. Quem era o "ladrão da noite" no Templo?
+   a) Um invasor que roubava os utensílios · b) O sacerdote que fazia a ronda noturna com uma tocha · c) O sumo sacerdote no Yom Kippur · d) Um levita que cuidava dos portões de dia
+   **Gabarito: b.**
+2. Qual era a resposta-senha à saudação *Shalom aleichem* na ronda?
+   a) Baruch Hashem · b) Amém · c) *Aleichem shalom* · d) Shalom shalom
+   **Gabarito: c.**
+3. Por que o sacerdote que dormia ficava nu?
+   a) Porque era expulso do Templo sem as vestes · b) Porque a sua veste de linho era incendiada e ele precisava tirá-la · c) Porque trocava de roupa no turno · d) Porque as vestes eram recolhidas à noite
+   **Gabarito: b.**
+4. Quais festas acontecem na mesma semana?
+   a) Pessach, *Chag HaMatzot* e *Bikurim* · b) Shavuot, Yom Teruá e Yom Kippur · c) Pessach, Shavuot e Sucot · d) Yom Kippur, Sucot e Shemini Atzeret
+   **Gabarito: a.**
+5. O que o sacerdote fazia com a massa de *matzá* da primícia?
+   a) Queimava tudo no altar · b) Devolvia ao agricultor · c) Lançava um punhado no fogo e comia o resto com os sacerdotes · d) Guardava no Santo dos Santos
+   **Gabarito: c.**
+6. Que garantia a bênção da primícia dava ao agricultor?
+   a) Uma colheita dobrada · b) Que a plantação ainda no campo estava santificada e protegida de praga e geada · c) Isenção do dízimo · d) Que não precisaria guardar o Shabat
+   **Gabarito: b.**
+7. Quantas das sete festas anuais o Mashiach cumpriu na primeira vinda?
+   a) Uma · b) Duas · c) Três · d) Sete
+   **Gabarito: c.**
+8. Segundo Jeremias 31 e Atos 2, qual é o propósito do derramar do Espírito?
+   a) Falar em línguas · b) Operar milagres · c) A renovação da aliança: a Torá no coração e a capacidade de cumpri-la · d) Substituir a Torá
+   **Gabarito: c.**
+
+**Verdadeiro ou falso**
+
+9. No Templo, algumas ofertas podiam ser feitas com pão fermentado. **Falso:** nenhuma oferta do Templo levava fermento.
+10. *Shavuot* quer dizer "semanas", porque se contam sete semanas desde a primícia. **Verdadeiro.**
+11. A função do *Ruach HaKodesh* é apenas consolar. **Falso:** é convencer o mundo do pecado, da justiça e do juízo (João 16.8).
+12. A palavra traduzida por "iniquidade" em Mateus 7.23 é *anomia*, "sem lei". **Verdadeiro.**
+13. A tribo de Levi recebeu a maior porção de terra em Israel. **Falso:** Levi não recebeu terra; a sua herança é o serviço religioso.
+
+**Dissertativas**
+
+14. Explique Apocalipse 16.15 pela cena da ronda noturna no Templo.
+    *Resposta esperada:* O fogo do altar veio de D'us e devia arder sempre (Levítico 6.13); à noite havia vigias, e um sacerdote fazia a ronda com uma tocha, o "ladrão da noite". Saudava com *Shalom aleichem*; quem não respondia *Aleichem shalom* estava dormindo e tinha a veste de linho incendiada, e ficava nu. Yeshua vem como esse sacerdote: o seu povo precisa estar acordado para não ter as vestes espirituais queimadas nem deixar o fogo se apagar.
+15. Mostre como o Mashiach cumpriu a festa de *Bikurim* e o que isso garante aos que creem.
+    *Resposta esperada:* Como a primícia, Ele foi "semeado" na terra no sepultamento e "colhido" primeiro na ressurreição, e foi aceito diante de D'us. Assim como a primícia aceita santificava toda a colheita, a sua ressurreição garante a ressurreição dos que creem, na sua vinda, no tempo da colheita (1 Coríntios 15.20-23; Romanos 11.16).
+16. Distinga evidência e propósito no derramar do Espírito em Shavuot, usando Jeremias 31 e Mateus 7.
+    *Resposta esperada:* A evidência foram as línguas, que são consequência. O propósito é a aliança renovada de Jeremias 31: a Torá escrita no coração e o Espírito que capacita a cumpri-la e convence do pecado. Por isso quem fala em línguas e vive em *anomia*, desobediência à Torá, ouve "apartai-vos de mim" (Mateus 7.22-23).
 
 ---
 
@@ -202,23 +290,6 @@ Com a internet travando, o Rav lê de memória com a turma, "se tiver um celular
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **A cultura judaica é chave de leitura.** Sem ela, palavras do Mashiach "não fazem sentido algum".
-2. **O "ladrão da noite" é o sacerdote da ronda.** Quem dorme no serviço tem as vestes queimadas e fica nu.
-3. **As festas são de toda a humanidade**, embora Israel tenha sido o convidado.
-4. **Pessach, Matzot e Bikurim são uma semana só**, e nenhuma oferta do Templo levava fermento.
-5. **Aceita a primícia, toda a colheita é santa.** É a bênção que Sha'ul aplica ao Mashiach.
-6. **O Mashiach é a primícia dos que dormem**, e a ressurreição dos que creem vem no tempo da colheita, na sua vinda.
-7. **Três das sete festas anuais foram cumpridas na primeira vinda.**
-8. **O propósito do Espírito é a aliança renovada**: a Torá no coração e a capacidade de cumpri-la. Línguas são evidência e consequência.
-9. **O Espírito convence do pecado**; dons sem *teshuvá* não salvam (Mateus 7.22-23).
-
-**Checklist de Aplicação**
-- [ ] Reler Apocalipse 16.15 e 3.3 com a cena da ronda do Templo.
-- [ ] Reler 1 Coríntios 15.20-23 e Romanos 11.16 com a bênção da primícia.
-- [ ] Fazer a contagem do *ômer* da primícia até Shavuot.
-- [ ] Ler Jeremias 31.31-33 e Atos 2 lado a lado.
-- [ ] Examinar a própria vida: os dons que tenho vêm acompanhados de obediência?
-- [ ] Seguir para a [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Aula 4]].
+Vídeo de 37 minutos, gravado com turma ao vivo; começa já no meio da apresentação do livro do Instituto do Templo. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/solenidades-aula-3-resumo.txt`. Onde cada parte está no vídeo: o livro e a cultura (min 0 e 1); o ladrão da noite (min 1 a 7); recapitulação das festas e do calendário (min 8 a 12); Pessach, Matzot e Bikurim (min 12 a 15); a oferta da primícia e a bênção (min 15 a 20); o Mashiach primícia, trigo e joio (min 20 a 25); o *ômer* e Shavuot (min 26 e 27); evidência e propósito (min 28 a 30); Jeremias 31 (min 30 a 33); o Consolador (min 33 e 34); a identidade da sinagoga e Mateus 7 (min 34 a 37).

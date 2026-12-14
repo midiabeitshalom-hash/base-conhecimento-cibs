@@ -10,6 +10,8 @@ conteúdo completo e os estudos novos saiam no mesmo padrão de linguagem e de r
    mesmo roteiro (itens de conteúdo e de forma de ensinar) ao ler o material e ao escrever a nota, e termina a nota com as seções
    "Assinatura de ensino desta aula" e "Frases do Rav Yosef". O que for novo na forma de ensinar entra em
    `WIKI/00 - Fundamentos da Beit Shalom/kb-assinatura-de-ensino-do-rav-yosef.md`.
+   **Aulas do curso Judaísmo Messiânico na Prática** são exceção: a nota final segue `prompts/formato-nota-de-aula-do-curso.md`
+   (o estudo na voz da Beit Shalom, com material de avaliação), sem as seções de assinatura e frases.
 
 O bloco é a versão em vigor. Quando for melhorado, atualize este arquivo.
 

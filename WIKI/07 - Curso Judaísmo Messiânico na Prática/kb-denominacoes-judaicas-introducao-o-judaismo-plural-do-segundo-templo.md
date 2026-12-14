@@ -16,168 +16,233 @@ knowledge_depth: exhaustive-academic
 
 # Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica
 
-## Síntese Executiva e Tese Central
+*Curso Judaísmo Messiânico na Prática · História Bíblica · módulo Denominações Judaicas · introdução (antes das aulas 1 a 4). Prepara a [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|aula 1]].*
 
-**Tese Central:** quem lê a Bíblia costuma confundir as vertentes judaicas do tempo de Yeshua e não percebe que, já no [[Segundo Templo]], **o judaísmo era uma religião plural**. Rav Yosef abre o módulo com um panorama em três tempos. Primeiro, a origem: o judaísmo não é a religião mosaica do Templo e do sacerdócio de [[Aharon HaKohen|Arão]], mas o que nasce quando o Templo cai e o povo, no exílio da [[Babilônia]], cria as casas de estudo que hoje se chamam sinagogas. Dessa convivência entre Templo e sinagoga surgem os partidos religiosos: [[Fariseus]], [[Saduceus]], [[Zelotes]] e [[Essênios]], cada um esperando um Messias à sua imagem. Segundo, Yeshua: o Messias não é de um grupo, é de todo Israel, e em cada grupo houve quem cresse nele; os quatro sinais do Templo que cessam quarenta anos antes de 70 E.C. ([[Yoma 39b]]) testemunham que ele veio e foi rejeitado. Terceiro, a continuidade: dispersa com a queda do Templo, a comunidade messiânica judaica nunca deixou de existir ([[Nazarenos]], [[Ebionitas]]), e hoje os descendentes dos forçados à conversão, ao catolicismo e ao islã ([[Bnei Anussim]]), voltam em *teshuvá* às raízes judaicas da fé.
+## Objetivos de aprendizagem
 
-**Contexto & Importância:** é a aula de abertura do módulo *Denominações Judaicas*, gravada depois das quatro aulas do módulo e colocada antes delas como mapa. Ela corrige duas leituras: a de que o judaísmo é a "religião de Moisés" (é a religião que se reorganiza em torno da sinagoga e do estudo) e a de que o judaísmo messiânico seria uma invenção moderna (é a continuidade, minoritária e perseguida, dos primeiros discípulos). Liga o módulo ao das [[Diásporas Judaicas]] e ao fenômeno atual do retorno.
-
-**Nível de Complexidade & Pré-requisitos:** introdutório. O mesmo panorama, com mais detalhe nos sinais do Templo, está em [[kb-denominacoes-judaicas-no-tempo-de-yeshua|Os grupos judaicos do tempo de Yeshua e o Segundo Templo]]. Ajuda conhecer as três dispersões de Israel ([[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução]]).
-
----
-
-## Mapeamento de Entidades, Fontes e Referências Citadas
-
-**Autor do estudo:** Rav Yosef — Congregação Israelita Beit Shalom. Introdução do módulo *Denominações Judaicas* ([[Curso Judaísmo Messiânico na Prática]]).
-
-**Figuras bíblicas e históricas**
-- [[Aharon HaKohen]], posto como *Kohen Gadol*, de quem descendem os *kohanim* ([[Kohen Gadol]]).
-- [[Shlomo HaMelech|Salomão]], o construtor do primeiro Templo.
-- [[Esdras]] e [[Neemias]], nos dias de quem o Segundo Templo é reconstruído (o slide traz "Esdras (Ezra) 6:14-15").
-- [[Tzadok]], de quem os *tzadokim* alegam descender.
-- [[Pinchas]] (Fineias), modelo de zelo dos *kanaim*, os zelotes, no episódio de Zimri e Cosbi.
-- [[Yeshua]], que dialoga com todas as vertentes e profetiza a queda do Templo.
-- [[Sha'ul HaShaliach]], perseguidor e perseguido na dispersão narrada em Atos.
-
-**Escrituras (Torá · Nevi'im · Ketuvim · Berit Hadashah)**
-- Torá: o sacerdócio de Arão e o culto no Tabernáculo; Números 25 (Pinchas, Zimri e Cosbi); Levítico 16 (os dois bodes de Yom Kippur).
-- Nevi'im: Isaías 1.18 ("ainda que os vossos pecados sejam como a escarlata…").
-- Ketuvim: Esdras 6.14-15 (a conclusão do Segundo Templo, no slide).
-- Berit Hadashah: Mateus 15.24 ("não fui enviado senão às ovelhas perdidas da casa de Israel"); Mateus 24.1-2 (a profecia da destruição do Templo); Atos (a dispersão e a perseguição); Apocalipse 2 e 3 (as cartas às sete comunidades da Ásia).
-
-**Literatura rabínica e judaica**
-- [[Talmud Bavli]], *Yoma 39b* ([[Yoma 39b]]): os quatro sinais que deixam de acontecer quarenta anos antes da destruição do Templo. O Rav lembra que o Talmud é escrito séculos depois dos fatos.
-- A [[Torá Oral]] dos fariseus, que "no futuro ia se tornar o que você conhece como Talmud".
-
-**Literatura do Segundo Templo e historiadores**
-- [[Flávio Josefo]], "que conta toda a historicidade dessa época da destruição do Segundo Templo".
-- Os [[Manuscritos do Mar Morto]], descobertos em [[Qumran]], com o código de conduta dos essênios e várias cópias da Torá.
-- Os "escritos da Igreja" dos séculos III e IV que descrevem os ebionitas; o slide mostra a capa de *History of the Christian Church*, de Philip Schaff.
-
-**Estudos acadêmicos e científicos**
-- Sem referência específica citada.
-
-**Ferramentas e modelos conceituais**
-- A distinção **religião mosaica × judaísmo**: o culto centralizado no Templo e no sacerdócio, de um lado; o modelo sinagogal de estudo, nascido no exílio, de outro, convivendo os dois no Segundo Templo.
-- O **Messias de cada grupo**: cada vertente esperava um Messias conforme sua ótica.
-- A cronologia dos **quarenta anos**: profecia de Yeshua por volta de 30 E.C., destruição em 70 E.C., sinais que cessam quarenta anos antes.
-- A **"colcha de retalhos"** do judaísmo do Segundo Templo como pano de fundo do retorno atual.
+Ao terminar este estudo, o aluno deve ser capaz de:
+1. Distinguir a religião mosaica, centrada no Templo e no sacerdócio, do judaísmo que nasce com a sinagoga no exílio babilônico, e explicar por que os dois modelos conviveram no Segundo Templo.
+2. Identificar os quatro partidos religiosos do tempo de Yeshua (fariseus, saduceus, zelotes e essênios), com a origem e a marca de cada um.
+3. Dizer que Messias cada grupo esperava e por que os saduceus quase não tinham expectativa messiânica.
+4. Explicar por que Yeshua é o Messias de todo Israel e não de um partido.
+5. Enumerar os quatro sinais do Templo que cessaram quarenta anos antes de 70 E.C. (*Yoma 39b*) e o que eles testemunham.
+6. Mostrar que o judaísmo messiânico tem continuidade histórica (nazarenos, messiânicos, ebionitas) e explicar o sentido amplo de *Bnei Anussim*.
 
 ---
 
-## Decomposição Analítica Exaustiva
+## O estudo
 
-### 1. A confusão das vertentes e o propósito da aula (min 0)
+### 1. O judaísmo do tempo de Yeshua era plural
 
-A aula abre direto no problema: "todas as pessoas, quando leem a Bíblia, acabam confundindo as diversas vertentes judaicas que nós tínhamos nos tempos de Yeshua e não conseguem entender que já na época do Segundo Templo o judaísmo era uma religião plural dentro do contexto das terras de Israel". O objetivo é "dar um panorama para que você entenda o que é o judaísmo messiânico e quais as vertentes religiosas" do tempo em que Yeshua esteve aqui.
+Quase todo mundo, ao ler a Bíblia, confunde as diversas vertentes judaicas que existiam nos tempos de Yeshua, e não percebe que já na época do [[Segundo Templo]] **o judaísmo era uma religião plural** dentro da terra de Israel. Para entender o que é o judaísmo messiânico, precisamos primeiro desse panorama: quais eram os grupos religiosos do tempo em que Yeshua esteve aqui, de onde eles vieram e o que cada um esperava.
 
-### 2. O judaísmo não é a religião mosaica (min 0 a 2)
+### 2. O judaísmo não é a religião mosaica
 
-"É importante que você entenda que o judaísmo não é a religião mosaica." A religião mosaica "era baseada na centralidade do Templo, dos sacrifícios e da ordem sacerdotal". Ao sair do Egito, D'us pôs Arão como *Kohen Gadol*, e "daí por diante somente os filhos de Arão poderiam ser sacerdotes, *kohanim*" ([[Aharon HaKohen]], [[Kohen Gadol]]). Antes do Templo havia o Tabernáculo, mas o modelo de sacrifícios "para perdão e expiação de pecados" era sempre centralizado: os israelitas peregrinavam "até onde o nome do Eterno estaria habitando". O Templo era "todo um complexo", com salas e câmaras de estudo, ensino e reunião, "onde os sacerdotes e os levitas ensinavam a Sagrada Torá a todo o povo". As imagens da aula mostram o *Kohen Gadol* com o peitoral e um sacerdote levando um cordeiro ao altar.
+O primeiro ponto é uma distinção: **o judaísmo não é a religião mosaica.** A religião mosaica era baseada na centralidade do Templo, dos sacrifícios e da ordem sacerdotal. Ao sair do Egito, D'us pôs [[Aharon HaKohen|Arão]] como *Kohen Gadol* (כֹּהֵן גָּדוֹל), o sumo sacerdote, e dali por diante somente os filhos de Arão poderiam ser sacerdotes, os *kohanim* ([[Kohen Gadol]]).
 
-### 3. Babilônia e o nascimento da sinagoga (min 2 a 4)
+Antes do Templo havia o Tabernáculo, mas o modelo era sempre centralizado: os sacrifícios para perdão e expiação dos pecados aconteciam num só lugar, e os israelitas peregrinavam até onde o nome do Eterno estava habitando. O Templo era todo um complexo, com salas e câmaras de estudo, de ensino e de reunião, onde os sacerdotes e os levitas ensinavam a Sagrada Torá a todo o povo. É a imagem do *Kohen Gadol* com o peitoral, e do sacerdote levando o cordeiro ao altar.
 
-Isso durou até a Babilônia invadir Israel e destruir o primeiro Templo, o de Salomão, levando os utensílios e o povo cativo ([[Babilônia]], [[Diáspora Babilônica]]). O Rav lembra que parte de Israel "já havia sido grandemente assimilada" no cativeiro anterior, o assírio, quando muitas tribos foram levadas ([[Casa de Israel]]). Judá, com Benjamim e parte dos levitas, **temendo a assimilação**, fez o que se podia fazer sem Templo: criou comunidades para estudar o livro de Moisés, ter o serviço religioso e a escola. "Aqui surgem, então, essas casas de estudos que hoje nós conhecemos como sinagoga" ([[Beit Knesset]]). Nelas aconteciam as festas, os encontros de Shabat, os casamentos e "as cerimônias que competem a toda uma vida religiosa", que antes eram do Templo.
+### 3. Babilônia e o nascimento da sinagoga
 
-O nome é posterior: "sinagoga é uma palavra grega que se popularizou muito fortemente por causa do Novo Testamento, a tradução da [[Septuaginta]]… mas o conceito é o mesmo, uma casa de estudos". (O slide mostra uma reunião de estudo à luz de lamparina.)
+Esse modelo durou até a [[Babilônia]] invadir Israel, destruir o primeiro Templo, o Templo de [[Shlomo HaMelech|Salomão]], levar os utensílios e levar o povo cativo ([[Diáspora Babilônica]]). Lembre que parte de Israel já tinha sido grandemente assimilada num cativeiro anterior, o assírio, quando muitas tribos foram levadas ([[Casa de Israel]]).
 
-### 4. Templo e sinagoga convivem: surgem os partidos (min 3 a 5)
+Judá, com Benjamim e parte dos levitas, **temendo a mesma assimilação**, fez o que se podia fazer sem Templo: criou comunidades para estudar o livro de Moisés, manter o serviço religioso e a escola. E o que eles vão fazer na terra babilônica? É aqui que surgem as casas de estudo que hoje conhecemos como **sinagoga** ([[Beit Knesset]], בֵּית כְּנֶסֶת, "casa de reunião"). Nelas passaram a acontecer as festas, os encontros de Shabat, os casamentos e todas as cerimônias de uma vida religiosa que antes pertenciam ao Templo.
 
-Com a volta a Israel e o Segundo Templo construído nos dias de Esdras e Neemias (slide: Esdras 6.14-15), as sinagogas se popularizam dentro e fora da terra ([[Esdras]], [[Neemias]]). **A sinagoga não substitui o Templo: "ambos vão conviver juntos"**. Os sacerdotes voltam ao ofício e as casas de estudo se espalham. "E por causa disso nós vamos tendo agora algumas seitas dentro da comunidade de Israel. E quando eu digo seitas, não no sentido pejorativo, mas segmentos religiosos, partidos religiosos."
+O nome veio depois: "sinagoga" é uma palavra grega, que se popularizou por causa do Novo Testamento e da tradução da [[Septuaginta]]. Mas o conceito é o mesmo: uma casa de estudos, uma reunião em volta da Torá, à luz da lamparina.
 
-### 5. Fariseus e saduceus: a tradição oral divide (min 4 a 6)
+### 4. Templo e sinagoga convivem, e nascem os partidos
 
-- **Os *perushim*, fariseus** (o slide traz "Fariseus פרושים" sobre homens de *talit* em volta de um rolo): "normalmente presidiam as sinagogas", eram "muito religiosos, muito devotos" e "altamente ligados a uma tradição conhecida como tradição oral, que no futuro ia se tornar o que você conhece como Talmud". O Rav ressalva: "estou encurtando a linha do tempo; estamos falando de muito tempo entre essa tradição oral dos fariseus e o Talmud, escrito muitos séculos depois" ([[Fariseus]], [[Torá Oral]], [[Talmud Bavli]]).
-- **Os *tzadokim*, saduceus:** "alegam ser descendentes de Tzadok, de uma linhagem sacerdotal", e rejeitavam a tradição oral. "Ou seja, os que eram responsáveis pelo Templo, pelos sacrifícios, não aceitavam a tradição oral" ([[Saduceus]], [[Tzadok]]).
+Com a volta a Israel, o Segundo Templo foi reconstruído nos dias de [[Esdras]] e [[Neemias]] (Esdras 6.14-15), e as sinagogas se popularizaram dentro e fora da terra. **A sinagoga não substituiu o Templo: os dois modelos passaram a conviver.** Os sacerdotes voltaram ao seu ofício e as casas de estudo se espalharam.
 
-São "dois partidos que se opõem": um com tradição oral e "uma interpretação muito peculiar da Torá", outro que "segue somente aquilo que está escrito no texto da Torá". São os mais conhecidos porque o *Brit Hadashah* fala deles, mas havia "várias denominações, várias seitas, vários segmentos religiosos".
+Dessa convivência nascem as seitas dentro da comunidade de Israel. E "seita", aqui, não tem sentido pejorativo: são segmentos religiosos, partidos religiosos. Os mais conhecidos são quatro.
 
-### 6. Zelotes e essênios (min 6 a 8)
+### 5. Fariseus e saduceus: a tradição oral divide
 
-- **Os zelotes, os *kanaim*, "os ciumentos":** "pegam a sua doutrina religiosa com base em Pinchas, ou Fineias, que teve ciúmes de D'us no episódio de Zimri e Cosbi e transpassou os dois que estavam cometendo idolatria" (Números 25). Por isso "acreditavam que a religião tinha que ser implementada à força, pelo zelo e pelo amor que tinham às coisas sagradas" ([[Zelotes]], [[Pinchas]]).
-- **Os essênios:** comunidades "que habitavam afastadas". "Uma coisa muito importante: os essênios também são de linhagem sacerdotal, assim como os saduceus." Mas criam que os saduceus estavam corrompidos, que "misturaram muito a política e tinham sido helenizados", e que "o serviço no Templo estava corrompido, o calendário estava corrompido, aquelas ofertas não eram aceitas por D'us"; por isso foram para o deserto ([[Essênios]], [[Helenização]]). Vieram à tona com os [[Manuscritos do Mar Morto]], em [[Qumran]]: "jarros com centenas de pergaminhos sobre a vida, a tradição, o código de conduta dos essênios", e "até livros da lei, várias *torot*", que preservam os textos bíblicos. (O slide mostra os jarros e fragmentos dos rolos.)
+- **Os *perushim* (פְּרוּשִׁים), os fariseus**, normalmente presidiam as sinagogas. Eram muito religiosos, muito devotos, e altamente ligados a uma tradição conhecida como **tradição oral**, que no futuro se tornaria o que você conhece como Talmud ([[Fariseus]], [[Torá Oral]], [[Talmud Bavli]]). Atenção à linha do tempo, que aqui está encurtada: entre a tradição oral dos fariseus e o Talmud escrito passaram-se muitos séculos.
+- **Os *tzadokim* (צְדוֹקִים), os saduceus**, alegavam descender de [[Tzadok]], de linhagem sacerdotal, e **rejeitavam a tradição oral**. Ou seja: justamente os responsáveis pelo Templo e pelos sacrifícios não aceitavam a tradição oral ([[Saduceus]]).
 
-### 7. Cada grupo, o seu Messias (min 8 a 10)
+São dois partidos que se opõem: um com a tradição oral e uma interpretação muito própria da Torá; o outro seguindo somente o que está escrito no texto da Torá. São os mais conhecidos porque a *Brit Hadashah* fala muito deles, mas havia várias denominações, vários segmentos religiosos.
 
-"Cada vertente judaica esperava um Messias conforme a sua ótica e conforme a sua compreensão religiosa":
-- os **zelotes**, um guerreiro, "que trouxesse a espada", como Davi;
-- os **essênios**, "um homem mais místico, afastado do convívio, que repreendesse todo aquele convívio da cidade";
-- os **fariseus**, "um grande rabino";
-- os **saduceus** não tinham "tanta expectativa messiânica", porque "o Messias não era uma promessa muito clara dentro da Torá".
+### 6. Zelotes e essênios
 
-O Rav explica o porquê do último: os saduceus "não acreditavam no Tanakh"; ficavam "somente na Torá, nos cinco livros de Moisés", e não em Isaías, Ezequiel, Jeremias e "todos esses livros pós-Torá". Daí a resistência à promessa messiânica e a dificuldade de crer em ressurreição dos mortos e expulsão de demônios, "porque nada disso era tratado no livro da Torá". Fariseus e essênios, ao contrário, "tinham muitas outras literaturas que consideravam sagradas" e criam em anjos, demônios, espíritos, mundo vindouro, ressurreição e na chegada do Rei Messias ([[Mashiach]]).
+- **Os zelotes, os *kanaim* (קַנָּאִים), "os ciumentos".** Por que esse nome? Porque tiram a sua doutrina de [[Pinchas]] (Fineias), que teve ciúmes de D'us no episódio de Zimri e Cosbi e transpassou os dois que cometiam idolatria (Números 25). Por isso criam que a religião tinha de ser implementada à força, pelo zelo e pelo amor às coisas sagradas ([[Zelotes]]).
+- **Os essênios** viviam em comunidades afastadas. E um ponto muito importante: **os essênios também eram de linhagem sacerdotal, como os saduceus.** Mas consideravam os saduceus corrompidos: tinham misturado demais a política e tinham sido helenizados ([[Helenização]]). Para os essênios, o serviço do Templo estava corrompido, o calendário estava corrompido, e aquelas ofertas não eram aceitas por D'us. Por isso foram para o deserto ([[Essênios]]).
 
-### 8. O Messias de todo Israel (min 10 e 11)
+Os essênios vieram à tona com os [[Manuscritos do Mar Morto]], descobertos em [[Qumran]]: jarros com centenas de pergaminhos sobre a vida, a tradição e o código de conduta dos essênios, e até livros da lei, várias *torot* (cópias da Torá), que preservam os textos bíblicos.
 
-"Quando você lê os relatos da *Brit Hadashah*, vai ver que Yeshua vai dialogar com todas essas vertentes religiosas. Por quê? Porque o Messias não é Messias de um grupo religioso." Não é só dos fariseus, dos saduceus, dos zelotes ou dos essênios: "é Messias de todo o povo de Israel, inclusive aqueles que não estavam mais na terra de Israel, porque o próprio Yeshua diz que não foi enviado senão para as ovelhas perdidas da casa de Israel" (Mateus 15.24; [[Casa de Israel]]).
+### 7. Cada grupo, o seu Messias
 
-Daí a pergunta do módulo: o que acontece com os discípulos depois da morte, ressurreição e ascensão de Yeshua, "até os dias da restauração de todas as coisas, que é o momento em que Yeshua volta para implementar o reino messiânico" ([[Reino Messiânico]]). Em **cada** comunidade houve quem cresse: "os saduceus, os fariseus, os essênios, os zelotes", como mostra Atos. "O ponto é que a nação de Israel, a comunidade de Israel, não creu totalmente no Messias."
+Cada vertente judaica esperava um Messias conforme a sua ótica e a sua compreensão religiosa ([[Mashiach]]):
+- os **zelotes** esperavam um guerreiro, que trouxesse a espada, como Davi;
+- os **essênios**, um homem místico, afastado do convívio, que repreendesse a vida da cidade;
+- os **fariseus**, um grande rabino;
+- os **saduceus** não tinham muita expectativa messiânica.
 
-### 9. Os quatro sinais do Templo (min 11 a 14)
+Por que os saduceus quase não esperavam o Messias? Porque **não aceitavam o Tanakh** como Escritura: ficavam somente na Torá, os cinco livros de Moisés, e não em Isaías, Ezequiel, Jeremias e nos demais livros posteriores à Torá. E o Messias não é uma promessa tão explícita dentro dos cinco livros. Pelo mesmo motivo tinham dificuldade em crer na ressurreição dos mortos e na expulsão de demônios: nada disso é tratado diretamente no livro da Torá. Fariseus e essênios, ao contrário, tinham muitas outras literaturas que consideravam sagradas e criam em anjos, demônios, espíritos, no mundo vindouro, na ressurreição e na chegada do Rei Messias.
 
-Yeshua disse que o Templo seria derrubado "por volta do ano 30 da Era Comum", e "quarenta anos depois isso aconteceu, no ano 70". O Talmud, "escrito séculos depois", relata sinais milagrosos do Templo que **deixaram de acontecer quarenta anos antes da destruição**, "o que cronologicamente coloca a cessação desses sinais exatamente com o tempo da morte e ressurreição de Yeshua" ([[Yoma 39b]], [[Segundo Templo]]):
+### 8. O Messias de todo Israel
 
-1. **A sorte do bode.** No [[Yom Kippur]] (o slide traz "Yom"), dois bodes eram apresentados; um era oferecido e o outro ia para o deserto de [[Azazel]], escolhidos por sorteio com duas placas nas mãos do *Kohen Gadol*. Nos quarenta anos finais, "nunca mais o bode para Hashem foi sorteado com a placa da mão direita; somente a placa da mão esquerda foi sorteada".
-2. **A fita escarlate.** Uma fita amarrada à porta do Templo e, em parte, ao chifre do bode de Azazel ficava branca quando o bode era precipitado, "para cumprir o que está escrito no profeta: ainda que seus pecados sejam vermelhos como a escarlata, todavia serão brancos como a neve" (Isaías 1.18). Nos quarenta anos, "nunca mais ficou branca" ([[Lashon shel Zehorit]]). O slide mostra o bode com a fita vermelha no alto do penhasco.
-3. **As portas do Templo**, que "abriam milagrosamente sozinhas".
-4. **A lâmpada ocidental**, o *Ner HaMa'aravi*, "que nunca se apagava; mesmo que todas as outras lâmpadas da menorá apagassem, essa permanecia acesa". Começou a apagar como as outras, "o que foi visto como um sinal muito ruim por todas as pessoas da época" ([[Ner HaMa'aravi]], [[Menorá]]).
+Quando você lê os relatos da *Brit Hadashah*, vê Yeshua dialogando com todas essas vertentes. Por quê? **Porque o Messias não é Messias de um grupo religioso.** Não é só dos fariseus, nem dos saduceus, nem dos zelotes, nem dos essênios: **é o Messias de todo o povo de Israel**, inclusive dos que já não estavam na terra, porque o próprio [[Yeshua]] diz: "Eu não fui enviado senão às ovelhas perdidas da casa de Israel" (Mateus 15.24; [[Casa de Israel]]).
 
-**A leitura do Rav:** esses sinais "começaram a testificar verdadeiramente que o Messias havia chegado, havia sido rejeitado e o povo de Israel não o havia enxergado".
+E o que acontece com os discípulos depois da morte, da ressurreição e da ascensão de Yeshua, até os dias da restauração de todas as coisas, quando Ele volta para implementar o reino messiânico ([[Reino Messiânico]])? Em **cada** comunidade houve quem cresse: saduceus, fariseus, essênios e zelotes, como mostra o livro de Atos. O problema é que a nação de Israel, como comunidade, não creu totalmente no Messias.
 
-### 10. A dispersão da comunidade messiânica (min 14 a 16)
+### 9. Os quatro sinais do Templo
 
-Com a destruição do Templo, a comunidade messiânica, "composta por judeus messiânicos" de Jerusalém e de Israel, foi espalhada, "tão perseguida quanto a comunidade judaica tradicional". O relato está em Atos, "inclusive a perseguição feita contra Paulo", e em [[Flávio Josefo]]. Os judeus que creem em Yeshua "vão para a região de Sefarad, a Península Ibérica, para a região árabe, para a África, para a Ásia" ([[Sefarad]]). O Apocalipse confirma: as cartas às **sete comunidades da Ásia**, "na região que hoje conhecemos como Turquia", são advertências do próprio Mashiach "a essas comunidades messiânicas".
+Yeshua anunciou que o Templo seria derrubado (Mateus 24.1-2), por volta do ano 30 da Era Comum, e quarenta anos depois isso aconteceu, no ano 70. O Talmud, escrito séculos depois dos fatos, registra sinais milagrosos do Templo que **deixaram de acontecer quarenta anos antes da destruição** ([[Yoma 39b]]). Cronologicamente, isso coloca o fim desses sinais exatamente no tempo da morte e ressurreição de Yeshua:
 
-### 11. A continuidade: nazarenos, messiânicos e ebionitas (min 16 e 17)
+1. **A sorte do bode.** No [[Yom Kippur]], dois bodes eram apresentados: um era oferecido a Hashem, o outro ia para o deserto, para [[Azazel]] (Levítico 16). A escolha era por sorteio, com duas placas nas mãos do *Kohen Gadol*. Nos últimos quarenta anos, o bode para Hashem nunca mais saiu na placa da mão direita; só a da mão esquerda foi sorteada.
+2. **A fita escarlate.** Uma fita vermelha, amarrada à porta do Templo e, em parte, ao chifre do bode de Azazel, ficava branca quando o bode era lançado do penhasco, para cumprir o que está escrito no profeta: "ainda que os vossos pecados sejam como a escarlata, eles se tornarão brancos como a neve" (Isaías 1.18). Nos quarenta anos finais, **nunca mais ficou branca** ([[Lashon shel Zehorit]]).
+3. **As portas do Templo**, que passaram a se abrir sozinhas, milagrosamente.
+4. **A lâmpada ocidental**, o *Ner HaMa'aravi* (נֵר הַמַּעֲרָבִי), que nunca se apagava: mesmo que todas as outras lâmpadas da menorá se apagassem, essa permanecia acesa. Começou a apagar como as outras, e isso foi visto como um sinal muito ruim por todos ([[Ner HaMa'aravi]], [[Menorá]]).
 
-"O ponto é, e agora todos nós precisamos entender, que **o judaísmo messiânico tem continuidade**." Os próprios escritos da igreja registram "judeus que acreditavam que Yeshua era o Messias, mas continuavam com a lei mosaica, a Sagrada Torá, com o modelo sinagogal e com o modelo de convívio". Entre eles: os **nazarenos**, os ***meshichim*** (messiânicos) e os **ebionitas** ([[Nazarenos]], [[Ebionitas]], [[Judaísmo Messiânico]]).
+Esses sinais testificam que **o Messias tinha chegado, tinha sido rejeitado, e o povo de Israel não o tinha enxergado.**
 
-Sobre os ebionitas, "que talvez a maior parte de vocês nunca ouviu falar": nos séculos III e IV há relatos de uma comunidade cujo nome vem de *evyon*, "pobre", porque "fizeram um voto de pobreza", "muito provavelmente derivada dos essênios". Criam que Yeshua era o Messias e "continuavam com a prática mosaica, a circuncisão, guardando o Shabat, as festas bíblicas, vivendo conforme os primeiros discípulos" ([[Brit Milá]], [[Shabat]]). (Slide: a capa de *History of the Christian Church*, de Philip Schaff.)
+### 10. A dispersão da comunidade messiânica
 
-**Por que sumiram dos relatos:** "ao longo do tempo a comunidade gentílica que acredita em Yeshua é muito maior do que a judaica", e isso faz a judaica parecer "subjugada" e deixar de aparecer, "porque é uma comunidade de minorias". "Mas verdade é que nós, historicamente, sempre tivemos judeus messiânicos em todos os quatro cantos da terra, como fiéis testemunhas de que a Torá continua válida e de que Yeshua é o Mashiach prometido ao povo de Israel."
+Com a destruição do Templo, a comunidade messiânica, formada por judeus messiânicos de Jerusalém e de toda a terra de Israel, foi espalhada, tão perseguida quanto a comunidade judaica tradicional. O relato está em Atos, inclusive a perseguição contra [[Sha'ul HaShaliach|Paulo]], e em [[Flávio Josefo]], que conta toda a história da destruição do Segundo Templo. Os judeus que criam em Yeshua foram para [[Sefarad]], a Península Ibérica, para a região árabe, para a África e para a Ásia.
 
-### 12. Bnei Anussim do catolicismo e do islã (min 18 e 19)
+O Apocalipse confirma: as cartas às **sete comunidades da Ásia** (Apocalipse 2 e 3), na região que hoje conhecemos como Turquia, são advertências do próprio Mashiach a essas comunidades messiânicas.
 
-As comunidades messiânicas estavam na Península Ibérica, na Arábia, na África e na Ásia, e "sofreram assimilação, perseguição", "com a perseguição católica e também com a perseguição islâmica", que forçou conversões. Daí o alargamento do conceito: "*Bnei Anussim* não é somente filho dos forçados à conversão ao cristianismo católico. *Bnei Anussim* também são filhos dos forçados à conversão ao islã" ([[Bnei Anussim]]). "Muitas comunidades muçulmanas estão agora em processo de retorno e reconexão com as raízes ancestrais judaicas", etnicamente descendentes de Israel e muitas crentes em Yeshua.
+### 11. O judaísmo messiânico tem continuidade
 
-O ponto de contato: tanto no cristianismo quanto no islã "a crença de que Yeshua é o Messias prometido ao povo de Israel é aceita", com divergências na forma de descrevê-lo, mas sem rejeitar que ele seja o Messias enviado a Israel.
+Agora todos nós precisamos entender: **o judaísmo messiânico tem continuidade.** Os próprios escritos da Igreja registram judeus que criam que Yeshua era o Messias e continuavam com a lei mosaica, a Sagrada Torá, com o modelo sinagogal e com o modelo de convívio. Entre eles, os **nazarenos**, os ***meshichim*** (os messiânicos) e os **ebionitas** ([[Nazarenos]], [[Ebionitas]], [[Judaísmo Messiânico]]).
 
-### 13. O fecho: o retorno como sinal profético (min 19 e 20)
+Os ebionitas talvez sejam desconhecidos da maioria. Nos séculos III e IV há relatos de uma comunidade cujo nome vem de *evyon* (אֶבְיוֹן), "pobre", porque tinham feito um voto de pobreza; muito provavelmente era derivada dos essênios. Criam que Yeshua era o Messias e continuavam com a prática mosaica: a circuncisão, o Shabat, as festas bíblicas, vivendo como os primeiros discípulos ([[Brit Milá]], [[Shabat]]). Esses grupos aparecem descritos em obras de história da Igreja, como a *History of the Christian Church*, de Philip Schaff.
 
-"É extremamente importante que nós tenhamos esse panorama, esse pano de fundo, essa **colcha de retalhos** do que é o judaísmo do Segundo Templo, para que entendamos esse fenômeno que estamos vivendo nos dias atuais", em que pessoas "não só no Brasil, mas no mundo, não só no ocidente, mas também no oriente, estão retornando em *teshuvá* e se reconectando com as raízes judaicas da fé messiânica" ([[Teshuvá]]). "Porque a fé messiânica, antes de ser uma fé gentílica, ela é uma fé judaica." E fecha: "isso é um grande sinal profético, porque faz com que haja a restauração de todas as coisas, para que estejamos preparados para o retorno glorioso de Yeshua, o Messias."
+Por que eles somem dos relatos? Porque, ao longo do tempo, a comunidade gentílica que crê em Yeshua ficou muito maior do que a judaica, e a judaica, minoritária, passou a parecer subjugada e deixou de aparecer. Mas a verdade é que, historicamente, **sempre houve judeus messiânicos em todos os quatro cantos da terra**, como fiéis testemunhas de que a Torá continua válida e de que Yeshua é o Mashiach prometido a Israel.
 
----
+### 12. Bnei Anussim do catolicismo e do islã
 
-## Assinatura de ensino desta aula
+As comunidades messiânicas estavam na Península Ibérica, na Arábia, na África e na Ásia, e sofreram assimilação e perseguição, tanto católica quanto islâmica, com conversões forçadas. Por isso o conceito precisa ser alargado: ***Bnei Anussim* não são só os filhos dos forçados à conversão ao catolicismo; são também os filhos dos forçados à conversão ao islã** ([[Bnei Anussim]]). Muitas comunidades muçulmanas estão hoje em processo de retorno e de reconexão com as raízes ancestrais judaicas, etnicamente descendentes de Israel, e muitas delas crentes em Yeshua.
 
-- **a) Abertura:** sem saudação; começa pelo erro comum do leitor da Bíblia ("todas as pessoas, quando leem a Bíblia, acabam confundindo as diversas vertentes judaicas", min 0) e logo diz o que vai entregar: "eu preciso dar para você um panorama".
-- **b) Ordem do raciocínio:** a definição que separa (judaísmo ≠ religião mosaica) → a história que explica (Templo, exílio, sinagoga) → os partidos que nascem dessa história → o Messias de cada partido → o Messias de todo Israel → a prova pelo Talmud (os quatro sinais) → a dispersão → a continuidade histórica → o presente (Bnei Anussim e o retorno) → o sinal profético.
-- **c) Como lê o texto:** quase sem versículo na tela; cita de memória (Isaías 1.18, Mateus 15.24) e prefere a narrativa histórica. A fonte rabínica entra como testemunho externo, com a ressalva de datação ("relatos do Talmud, que vão ser escritos séculos depois").
-- **d) Perguntas:** "eles vão fazer o que na terra babilônica?" (min 2); "por que eles são chamados de ciumentos?" (min 6); "Por quê? Porque o Messias não é Messias de um grupo religioso" (min 10).
-- **e) Transições e pedidos de atenção:** "É importante que você entenda que…" (repetido ao longo da aula como marcador de ponto-chave); "Óbvio que eu estou encurtando aqui a linha do tempo" (min 5); "Uma coisa que é muito importante que você entenda" (min 7); "O ponto é que…" (min 13, 14); "O ponto é, e agora todos nós precisamos entender" (min 16); "Talvez a maior parte de vocês nunca ouviu falar" (min 16).
-- **f) Analogias:** a "colcha de retalhos" para o judaísmo do Segundo Templo (min 19); a sinagoga como "casa de estudos" que guarda o povo da assimilação no exílio (min 3).
-- **g) Como confronta um erro:** desfaz a palavra antes que ela engane: "quando eu digo seitas, não no sentido pejorativo, mas segmentos religiosos, partidos religiosos" (min 4). E corrige a imagem do judaísmo como "religião mosaica" com uma definição curta e a história que a sustenta.
-- **h) Tom:** de panorama, sereno, com fecho profético e esperançoso sobre o retorno atual.
-- **i) Fechamento:** sem recapitulação em lista nem "Shalom"; fecha numa frase-tese ("a fé messiânica, antes de ser uma fé gentílica, ela é uma fé judaica") e no horizonte profético do retorno de Yeshua.
-- **j) Novidade para a biblioteca de ensino:** a **aula-mapa gravada depois do módulo** e posta no começo; a tabela implícita **"cada grupo, o seu Messias"** como chave para ler os diálogos de Yeshua; o **alargamento de *Bnei Anussim*** aos forçados ao islã; e o fecho que liga o passado do Segundo Templo ao retorno de hoje como sinal profético.
+Há um ponto de contato: tanto no cristianismo quanto no islã se aceita que Yeshua é o Messias prometido a Israel. Divergem na forma de descrevê-lo, mas não rejeitam que Ele seja o Messias enviado ao povo de Israel.
+
+### 13. O retorno como sinal profético
+
+É extremamente importante ter esse pano de fundo, essa **colcha de retalhos** que é o judaísmo do Segundo Templo, para entender o fenômeno que vivemos hoje: pessoas no Brasil e no mundo, no Ocidente e no Oriente, retornando em *teshuvá* e se reconectando com as raízes judaicas da fé messiânica ([[Teshuvá]]). Porque **a fé messiânica, antes de ser uma fé gentílica, é uma fé judaica.** E esse retorno é um grande sinal profético: é a restauração de todas as coisas, para que estejamos preparados para o retorno glorioso de Yeshua, o Messias.
 
 ---
 
-## Frases do Rav Yosef
+## Textos-base
 
-- [min 0] "Já na época do Segundo Templo, o judaísmo era uma religião plural dentro do contexto das terras de Israel."
-- [min 0] "É importante que você entenda que o judaísmo não é a religião mosaica."
-- [min 3] "Aqui surgem, então, essas casas de estudos que hoje nós conhecemos como sinagoga."
-- [min 4] "A sinagoga não substitui o modelo do Templo, porque ambos vão conviver juntos."
-- [min 4] "Quando eu digo seitas, não no sentido pejorativo, mas segmentos religiosos, partidos religiosos."
-- [min 8] "Cada vertente judaica esperava um Messias conforme a sua ótica e conforme a sua compreensão religiosa."
-- [min 10] "O Messias não é Messias de um grupo religioso. O Messias é Messias de todo o povo de Israel."
-- [min 11] "O ponto é que a nação de Israel não creu totalmente no Messias."
-- [min 14] "Esses sinais começaram a testificar verdadeiramente que o Messias havia chegado, havia sido rejeitado e o povo de Israel não o havia enxergado."
-- [min 16] "O judaísmo messiânico tem continuidade."
-- [min 17] "Nós, historicamente, sempre tivemos judeus messiânicos em todos os quatro cantos da terra, como fiéis testemunhas de que a Torá continua válida."
-- [min 18] "Bnei Anussim também são filhos dos forçados à conversão ao islã."
-- [min 20] "A fé messiânica, antes de ser uma fé gentílica, ela é uma fé judaica."
+| Referência | O que diz | O que prova neste estudo |
+|---|---|---|
+| Números 25 | Pinchas transpassa Zimri e Cosbi por zelo de D'us | A origem do modelo dos zelotes, os *kanaim* |
+| Levítico 16 | Os dois bodes de Yom Kippur, um para Hashem e outro para Azazel | O rito por trás do primeiro e do segundo sinais de *Yoma 39b* |
+| Isaías 1.18 | "ainda que os vossos pecados sejam como a escarlata… brancos como a neve" | O sentido da fita escarlate que embranquecia |
+| Esdras 6.14-15 | A conclusão do Segundo Templo | O retorno do exílio e a convivência de Templo e sinagoga |
+| Mateus 15.24 | "não fui enviado senão às ovelhas perdidas da casa de Israel" | Yeshua é Messias de todo Israel, inclusive dos dispersos |
+| Mateus 24.1-2 | Yeshua anuncia a destruição do Templo | A profecia de ~30 E.C., cumprida em 70 E.C. |
+| Atos | A fé em Yeshua entre fariseus, sacerdotes e outros; a perseguição e a dispersão | Em cada grupo houve quem cresse; a comunidade foi espalhada |
+| Apocalipse 2 e 3 | As cartas às sete comunidades da Ásia | Advertências do Mashiach a comunidades messiânicas dispersas |
+| *Yoma 39b* (Talmud Bavli) | Os sinais que cessaram quarenta anos antes da destruição | O testemunho de que o Messias veio e foi rejeitado |
+
+## Conceitos-chave
+
+- **Religião mosaica:** o culto centralizado no Templo (antes, no Tabernáculo), nos sacrifícios e no sacerdócio dos filhos de Arão.
+- **[[Beit Knesset]] (בֵּית כְּנֶסֶת), sinagoga:** a casa de estudo e reunião nascida no exílio babilônico; "sinagoga" é a palavra grega.
+- **[[Fariseus]] (*perushim*):** presidiam as sinagogas; ligados à tradição oral, que séculos depois se tornou o Talmud.
+- **[[Saduceus]] (*tzadokim*):** linhagem sacerdotal ligada a Tzadok; responsáveis pelo Templo; rejeitavam a tradição oral e aceitavam só a Torá.
+- **[[Zelotes]] (*kanaim*):** "os ciumentos", à maneira de Pinchas; queriam impor a religião pela força.
+- **[[Essênios]]:** sacerdotes que se afastaram para o deserto por considerar o Templo, o calendário e as ofertas corrompidos; conhecidos pelos manuscritos de Qumran.
+- **[[Yoma 39b]]:** passagem do Talmud com os quatro sinais do Templo que cessaram quarenta anos antes de 70 E.C.
+- **[[Ebionitas]] (*evionim*, "os pobres"):** comunidade judaica messiânica dos séculos III e IV, provavelmente derivada dos essênios, que guardava a Torá crendo em Yeshua.
+- **[[Bnei Anussim]]:** filhos dos forçados à conversão, ao catolicismo e também ao islã.
+
+## Pontos essenciais
+
+1. No Segundo Templo, o judaísmo era plural: havia vários partidos religiosos.
+2. O judaísmo não é a religião mosaica; a religião mosaica era centrada no Templo, nos sacrifícios e no sacerdócio.
+3. Só os filhos de Arão podiam ser *kohanim*; Arão foi o primeiro *Kohen Gadol*.
+4. A Babilônia destruiu o primeiro Templo, o de Salomão, e levou o povo cativo.
+5. Antes, no cativeiro assírio, muitas tribos tinham sido levadas e assimiladas.
+6. Judá, Benjamim e parte dos levitas criaram, no exílio, as casas de estudo: a sinagoga, por medo da assimilação.
+7. "Sinagoga" é palavra grega, popularizada pela Septuaginta e pelo Novo Testamento.
+8. Na volta, Templo e sinagoga conviveram; a sinagoga não substituiu o Templo.
+9. "Seita", aqui, quer dizer partido ou segmento religioso, sem sentido pejorativo.
+10. Os fariseus presidiam as sinagogas e seguiam a tradição oral, que séculos depois virou o Talmud.
+11. Os saduceus diziam descender de Tzadok, cuidavam do Templo e rejeitavam a tradição oral.
+12. Os zelotes (*kanaim*, "ciumentos") se inspiravam em Pinchas (Números 25) e queriam impor a religião à força.
+13. Os essênios também eram de linhagem sacerdotal; foram para o deserto por considerar o Templo, o calendário e as ofertas corrompidos.
+14. Os Manuscritos do Mar Morto, em Qumran, trazem o código de conduta dos essênios e várias cópias da Torá.
+15. Messias esperado: zelotes, um guerreiro; essênios, um místico; fariseus, um grande rabino; saduceus, quase nenhuma expectativa.
+16. Os saduceus aceitavam só os cinco livros de Moisés e por isso resistiam à promessa messiânica, à ressurreição e à expulsão de demônios.
+17. Yeshua é o Messias de todo Israel, inclusive das ovelhas perdidas (Mateus 15.24).
+18. Em cada grupo houve quem cresse em Yeshua, mas a nação, como um todo, não creu.
+19. Yeshua profetizou a queda do Templo por volta de 30 E.C.; ela aconteceu em 70 E.C.
+20. *Yoma 39b*: quatro sinais cessaram quarenta anos antes da destruição.
+21. Os quatro sinais: a sorte do bode para Hashem não saiu mais na mão direita; a fita escarlate não embranqueceu mais; as portas se abriam sozinhas; a lâmpada ocidental começou a apagar.
+22. A comunidade messiânica foi dispersa para Sefarad, a Arábia, a África e a Ásia.
+23. As sete cartas de Apocalipse 2 e 3 são a comunidades messiânicas da Ásia, na atual Turquia.
+24. Nazarenos, messiânicos (*meshichim*) e ebionitas mantiveram a Torá crendo em Yeshua.
+25. Os ebionitas (*evyon*, "pobre") fizeram voto de pobreza e provavelmente derivam dos essênios.
+26. *Bnei Anussim* inclui os filhos dos forçados à conversão ao islã.
+27. A fé messiânica, antes de ser gentílica, é judaica; o retorno atual é sinal profético.
+
+## Leitura comum e correção
+
+| O que se costuma pensar | O que a história mostra |
+|---|---|
+| O judaísmo é a religião de Moisés | O judaísmo é a religião que se reorganiza em torno da sinagoga e do estudo no exílio, convivendo com o Templo |
+| No tempo de Yeshua havia um judaísmo só | Havia vários partidos: fariseus, saduceus, zelotes, essênios e outros |
+| "Seita" é termo pejorativo | Aqui significa partido ou segmento religioso |
+| O Messias era esperado da mesma forma por todos | Cada grupo esperava um Messias à sua imagem; os saduceus quase não o esperavam |
+| O judaísmo messiânico é uma invenção moderna | É a continuidade, minoritária e perseguida, dos primeiros discípulos: nazarenos, messiânicos, ebionitas |
+| *Bnei Anussim* são só os descendentes dos convertidos à força ao catolicismo | Também os descendentes dos forçados ao islã |
+
+## Aplicação prática
+
+- [ ] Ao ler um diálogo de Yeshua, perguntar: com que grupo Ele está falando, e que Messias esse grupo esperava?
+- [ ] Explicar a alguém a diferença entre a religião do Templo e o modelo sinagogal nascido no exílio.
+- [ ] Ler Isaías 1.18 junto com os quatro sinais de *Yoma 39b*.
+- [ ] Ler as cartas de Apocalipse 2 e 3 como cartas a comunidades messiânicas.
+- [ ] Seguir para a [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|aula 1]] (saduceus e fariseus).
+
+## Banco de questões
+
+**Múltipla escolha**
+
+1. Onde e por que surgiram as sinagogas?
+   a) Em Jerusalém, para substituir o Templo · b) No exílio babilônico, para estudar a Torá e evitar a assimilação · c) Em Roma, depois de 70 E.C. · d) No deserto, com os essênios
+   **Gabarito: b.**
+2. Qual grupo presidia as sinagogas e seguia a tradição oral?
+   a) Saduceus · b) Zelotes · c) Fariseus · d) Essênios
+   **Gabarito: c.**
+3. Em quem os zelotes se inspiravam?
+   a) Em Pinchas, no episódio de Zimri e Cosbi · b) Em Tzadok · c) Em Esdras · d) Em Arão
+   **Gabarito: a.**
+4. Por que os essênios foram para o deserto?
+   a) Para fugir dos romanos · b) Porque consideravam o Templo, o calendário e as ofertas corrompidos · c) Porque não eram de linhagem sacerdotal · d) Para fundar sinagogas
+   **Gabarito: b.**
+5. Que Messias os fariseus esperavam?
+   a) Um guerreiro com espada · b) Um místico afastado da cidade · c) Um grande rabino · d) Nenhum
+   **Gabarito: c.**
+6. Por que os saduceus tinham pouca expectativa messiânica?
+   a) Porque eram helenizados · b) Porque aceitavam só os cinco livros de Moisés · c) Porque esperavam Elias · d) Porque eram essênios
+   **Gabarito: b.**
+7. Quantos anos antes da destruição do Templo os sinais de *Yoma 39b* cessaram?
+   a) 7 · b) 30 · c) 40 · d) 70
+   **Gabarito: c.**
+8. O que significa o nome "ebionitas"?
+   a) Os zelosos · b) Os separados · c) Os pobres · d) Os messiânicos
+   **Gabarito: c.**
+
+**Verdadeiro ou falso**
+
+9. A sinagoga substituiu o Templo depois da volta do exílio. **Falso:** os dois conviveram.
+10. Os essênios, como os saduceus, eram de linhagem sacerdotal. **Verdadeiro.**
+11. Yeshua dialogava só com os fariseus. **Falso:** dialogava com todas as vertentes, porque é Messias de todo Israel.
+12. A lâmpada ocidental da menorá, que nunca se apagava, passou a apagar nos últimos quarenta anos do Templo. **Verdadeiro.**
+13. *Bnei Anussim* designa apenas os descendentes dos convertidos à força ao catolicismo. **Falso:** inclui os forçados ao islã.
+
+**Dissertativas**
+
+14. Explique a diferença entre a religião mosaica e o judaísmo, e como os dois conviveram no Segundo Templo.
+    *Resposta esperada:* a religião mosaica era centrada no Templo (antes, no Tabernáculo), nos sacrifícios e no sacerdócio dos filhos de Arão. Com a destruição do primeiro Templo pela Babilônia, Judá criou no exílio as casas de estudo (sinagogas) para não se assimilar. Na volta, com o Segundo Templo reconstruído no tempo de Esdras e Neemias, os sacerdotes retomaram o ofício e as sinagogas se espalharam: os dois modelos conviveram, e dessa convivência nasceram os partidos.
+15. Descreva os quatro sinais de *Yoma 39b* e o que eles testemunham.
+    *Resposta esperada:* o bode para Hashem deixou de sair na mão direita; a fita escarlate deixou de embranquecer (Isaías 1.18); as portas do Templo se abriam sozinhas; a lâmpada ocidental passou a apagar. Cessaram quarenta anos antes de 70 E.C., no tempo da morte e ressurreição de Yeshua, e testemunham que o Messias veio e foi rejeitado.
+16. Por que se pode dizer que o judaísmo messiânico tem continuidade histórica?
+    *Resposta esperada:* em cada grupo houve judeus que creram em Yeshua; dispersos com a queda do Templo (Sefarad, Arábia, África, Ásia), continuaram existindo como nazarenos, messiânicos e ebionitas, guardando a Torá, o Shabat, a circuncisão e as festas. Sumiram dos relatos por serem minoria diante da comunidade gentílica, mas sempre existiram, e hoje seus descendentes, *Bnei Anussim* do catolicismo e do islã, retornam.
 
 ---
 
@@ -210,20 +275,6 @@ O ponto de contato: tanto no cristianismo quanto no islã "a crença de que Yesh
 
 ---
 
-## Síntese de Princípios e Aplicação Prática
+## Registro da aula
 
-**Princípios Fundamentais Extraídos**
-1. **O judaísmo do Segundo Templo era plural.** Fariseus, saduceus, zelotes e essênios conviviam como partidos religiosos.
-2. **O judaísmo não é a religião mosaica.** A religião do Templo e do sacerdócio ganha, no exílio, a sinagoga e o estudo, e os dois modelos convivem.
-3. **Cada grupo esperava o seu Messias**, e Yeshua não é Messias de um grupo, mas de todo Israel, inclusive das ovelhas perdidas.
-4. **Os quatro sinais do Templo testemunham o Messias rejeitado**: cessam quarenta anos antes de 70 E.C., no tempo de Yeshua.
-5. **O judaísmo messiânico tem continuidade**: nazarenos, messiânicos e ebionitas guardaram a Torá crendo em Yeshua.
-6. **Bnei Anussim são também os filhos dos forçados ao islã.**
-7. **A fé messiânica, antes de ser gentílica, é judaica**, e o retorno atual é sinal profético da restauração.
-
-**Checklist de Aplicação**
-- [ ] Ao ler um diálogo de Yeshua, perguntar: com que grupo ele está falando e que Messias esse grupo esperava?
-- [ ] Explicar a alguém a diferença entre a religião do Templo e o modelo sinagogal nascido no exílio.
-- [ ] Ler Isaías 1.18 junto com os quatro sinais de *Yoma 39b*.
-- [ ] Ler as cartas de Apocalipse 2 e 3 como cartas a comunidades messiânicas.
-- [ ] Seguir para a [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Aula 1]] (saduceus e fariseus).
+Vídeo de 21 minutos, gravado depois das quatro aulas do módulo e posto antes delas, como mapa; quase só fala e imagens. Transcrição bruta em `RAW/_midia/_processados/curso-jmp/denominacoes-aula-0-introducao.txt`. Onde cada parte está no vídeo: religião mosaica e sinagoga (min 0 a 4); os quatro partidos (min 4 a 8); o Messias de cada grupo e o de todo Israel (min 8 a 11); os sinais de *Yoma 39b* (min 11 a 14); dispersão e continuidade (min 14 a 17); *Bnei Anussim* e o retorno (min 18 a 20).

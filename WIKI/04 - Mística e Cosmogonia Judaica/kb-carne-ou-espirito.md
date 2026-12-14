@@ -153,6 +153,8 @@ As *Kelipot* (Cascas) são barreiras místicas que ocultam a manifestação dire
 - [[kb-o-poder-criativo-da-mente-e-os-quatro-mundos|O poder criativo da mente e os quatro mundos: da ideia à realidade]] — liga Yetzirá ao *yetzer* (a mesma raiz) e às duas inclinações.
 - [[kb-quem-ve-a-mim-ve-o-pai-as-midot-reveladas-em-yeshua|Quem vê a mim vê o Pai: as 13 Midot do Eterno reveladas em Yeshua]] — o nissayon diário: reagir na carne ou com as Midot de D'us.
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]] — os cinco níveis da alma e as kelipot que abafam a centelha divina.
+- [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]] — o alimento proibido que entope as conexões espirituais e prende a pessoa ao mundo físico.
+- [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]] — o yetzer hará interiorizado na queda e os dois lobos: o que você alimentar se fortalece.
 
 ### Mini-Glossário de Termos Especializados
 
