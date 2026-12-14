@@ -46,3 +46,4 @@ Escatologicamente, o nome dele marca o fim: o [[Et Tzarah l'Yaakov]], quando o p
 - [[kb-ciencia-confirma-40-milhoes-brasileiros-dna-abraao|A ciência e o DNA de Abraão: os brasileiros descendentes de cristãos-novos]]
 - [[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas? A restauração profética das ovelhas da Casa de Israel]]
 - [[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução: as três dispersões de Israel e o marcador na alma]]
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]

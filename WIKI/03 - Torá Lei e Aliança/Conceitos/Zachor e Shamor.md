@@ -42,6 +42,9 @@ A ideia de que o Shabat é uma lei "só para os judeus", criada no Sinai e encer
 
 Uma aliança de casamento pede duas coisas: lembrar a data, com festa e palavra bonita, e guardar a fidelidade todos os dias. Quem só faz festa no aniversário e trai no resto do ano não guardou nada. O Shabat é assim: *Zachor* acende as velas e faz o *Kidush*; *Shamor* fecha a porta ao trabalho.
 
+## As duas luzes do Shabat
+No curso, Rav Yosef ensina que as duas luzes acesas na sexta-feira representam as duas ordens da Torá sobre o Shabat: lembrar (Êxodo 20.8) e guardar (Deuteronômio 5.12). São acesas pela dona da casa 20 minutos antes do pôr do sol, porque é proibido acender fogo no Shabat (Êxodo 35.3), e a bênção dela inaugura o Shabat ([[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]).
+
 ## Relacionados
 
 [[Shabat]] · [[Shabbaton]] · [[Êxodo 20]] · Êxodo 20.8 · Deuteronômio 5 · [[Torá Moral]] · [[Havdalá]] · [[Mudar os Tempos e a Lei]] · [[Shabat Milenar]] · [[Talmud Bavli]]
@@ -52,3 +55,4 @@ Uma aliança de casamento pede duas coisas: lembrar a data, com festa e palavra 
 - [[kb-pilares-doutrinarios-beit-shalom|Os pilares doutrinários da Beit Shalom]]
 - [[kb-a-maior-distorcao-da-fe-lei-contra-graca|A maior distorção da fé: a falsa oposição entre Lei e Graça]]
 - [[kb-lei-x-graca|Lei e Graça: a eternidade da Torá, a função dos sacrifícios e a graça que capacita]]
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]

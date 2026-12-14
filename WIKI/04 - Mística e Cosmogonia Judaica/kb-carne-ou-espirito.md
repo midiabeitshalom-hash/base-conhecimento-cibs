@@ -155,6 +155,7 @@ As *Kelipot* (Cascas) são barreiras místicas que ocultam a manifestação dire
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]] — os cinco níveis da alma e as kelipot que abafam a centelha divina.
 - [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]] — o alimento proibido que entope as conexões espirituais e prende a pessoa ao mundo físico.
 - [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]] — o yetzer hará interiorizado na queda e os dois lobos: o que você alimentar se fortalece.
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]] — a recarga dos níveis da alma, do nefesh à yechidá, depende da santidade vivida no dia.
 
 ### Mini-Glossário de Termos Especializados
 

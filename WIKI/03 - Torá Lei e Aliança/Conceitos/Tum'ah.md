@@ -44,3 +44,4 @@ Um aparelho cirúrgico pode estar brilhando e ainda assim não estar esterilizad
 - [[kb-o-alimento-proibido-da-biblia-kashrut|O alimento proibido da Bíblia: kashrut, idolatria e a validade das leis alimentares]]
 - [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]]
 - [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]]
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]

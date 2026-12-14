@@ -38,6 +38,9 @@ A leitura de que a circuncisão foi abolida e substituída por uma fé sem sinal
 ## Como explicar à congregação
 É como a escritura de um terreno. A promessa diz que a terra é sua, mas, na hora de tomar posse, você precisa apresentar o documento com o selo. Abraão recebeu o documento gravado na carne; Yeshua grava o mesmo selo no coração.
 
+## O prepúcio, sinal da impureza do homem
+No curso, Rav Yosef traz o ensino dos sábios de que Adão foi criado sem prepúcio e que, ao comer do fruto, o prepúcio cresceu e cobriu a glande: é a impureza do homem, como a menstruação é a da mulher. A Brit Milá pedida a Abraão devolve à sua descendência a conexão com os céus ([[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]).
+
 ## Relacionados
 [[Circuncisão do Coração]] · [[Avraham Avinu]] · [[Zera Israel]] · [[Doze Tribos de Israel]] · [[Pessach]] · [[Yehoshua bin Nun]] · [[Mitzvot]] · [[Torá]]
 
@@ -45,3 +48,4 @@ A leitura de que a circuncisão foi abolida e substituída por uma fé sem sinal
 - [[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas? A restauração profética das ovelhas da Casa de Israel]]
 - [[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução: as três dispersões de Israel e o marcador na alma]]
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]

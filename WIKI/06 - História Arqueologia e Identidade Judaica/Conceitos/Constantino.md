@@ -30,3 +30,4 @@ Rav Yosef resume Niceia assim: "o imperador, que não é religioso, que não é 
 ## Aparece em
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]

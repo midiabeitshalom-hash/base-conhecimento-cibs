@@ -40,3 +40,4 @@ Na aula sobre a apostasia, Rav Yosef acha os judeus messiânicos nos cânones: o
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]

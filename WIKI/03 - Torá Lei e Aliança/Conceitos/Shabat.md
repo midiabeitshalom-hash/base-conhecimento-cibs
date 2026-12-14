@@ -68,6 +68,18 @@ Na aula sobre a apostasia, Rav Yosef lê o Concílio de Laodiceia (363), que pro
 ## Seis dias para a criatura, o sétimo para o Criador
 No curso *Judaísmo Messiânico na Prática*, Rav Yosef lembra que o Shabat é dado a Adão no sexto dia, antes do pecado, e que só no sexto dia D'us diz *tov me'od*, "muito bom". Os seis dias são da criatura; o sétimo é do Criador, *kadosh*, separado. O homem é como um celular com a bateria no vermelho: o Shabat é a recarga que o Criador marcou no relógio da criação, como o aniversário de casamento que não se muda para outro dia ([[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]).
 
+## O Shabat foi feito para o homem que trabalhava
+No módulo Shabat do curso, Rav Yosef parte de Gênesis 2.15: Adão foi posto no jardim "para o lavrar e o guardar", e portanto trabalhava antes do pecado. Por isso o Shabat lhe foi dado já em Gênesis 2, antes de Abraão: assim como D'us criou em seis dias e cessou no sétimo, o homem trabalharia seis dias e cessaria no sétimo para se conectar com o Criador. É o sentido de "o Shabat foi feito por causa do homem" (Marcos 2.27), e a razão de o Shabat pertencer a toda a humanidade ([[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]).
+
+## O dia de conexão máxima e os milagres de Yeshua
+No curso, Rav Yosef pergunta: se o homem precisava do Shabat antes do pecado, depois precisa muito mais. O Shabat é o dia de conexão mais aberta, quando se atrai ao mundo físico o que não se atrairia em outros dias; por isso os maiores milagres de Yeshua aconteceram no Shabat, e o Templo tinha nele mais ofertas e mais sacerdotes. Yeshua nunca quebrou o Shabat: santificou-o mais que qualquer homem ([[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]).
+
+## O convidado real e as três cerimônias
+No curso, Rav Yosef ensina a receber o Shabat como se o Mashiach, Senhor do Shabat (Mateus 12.8), viesse passar o dia em casa: essa é a kavaná. Há três cerimônias (recebimento, celebração e despedida) e três refeições festivas dignas de um rei, porque a Shechinah está mais presente no Shabat. A casa é limpa e adornada, e a mesa, que é um altar, é posta com o melhor que se tem ([[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]).
+
+## O Shabat no lar, passo a passo
+No curso, Rav Yosef dá o roteiro completo: as duas luzes acesas pela mulher antes do pôr do sol, como tikun da chama que ela apagou no Éden; o Shalom Aleichem; o Kidush com suco de uva ou vinho kasher; a bênção dos filhos; a lavagem das mãos; a bênção do pão; jantar, sobremesa e estudo, sem celular nem televisão; sinagoga no dia, ou o lar como sinagoga; e a Havdalá ao surgirem três estrelas. O critério do que não fazer é o do convidado especial ([[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]).
+
 ## Relacionados
 
 [[Zachor e Shamor]] · [[Shabbaton]] · [[Shabat Milenar]] · [[Havdalá]] · [[Dia da Preparação]] · [[Moedim]] · [[Levítico 23]] · Êxodo 20.8 · [[Daniel 7.25]] · [[Mudar os Tempos e a Lei]] · [[Sinal de Jonas]] · [[Torá]] · [[Mitzvot]] · [[Kavanah]] · [[Cristãos-Novos]]
@@ -104,3 +116,7 @@ No curso *Judaísmo Messiânico na Prática*, Rav Yosef lembra que o Shabat é d
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]
 - [[kb-kashrut-aula-1-introducao-as-leis-alimentares|Kashrut, aula 1: introdução às leis alimentares, o combustível do espírito e os animais permitidos]]
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]

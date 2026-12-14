@@ -147,6 +147,8 @@ Mike pede que curtam, compartilhem e se inscrevam, convida para o curso *Judaís
 - [[kb-lei-x-graca|Lei e Graça: a eternidade da Torá, a função dos sacrifícios e a graça que capacita]] — a graça que capacita para cumprir a Torá, e não que a anula.
 - [[Parashá Shemini]] — Levítico 10 (Nadav e Avihu) e Levítico 11 (os alimentos puros e impuros).
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — aplica os níveis da alma ao Shabat: guardá-lo com kavaná eleva a alma ao nível de chayá.
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]] — Adão criado fora do jardim, com forma de jovem de 21 anos, trabalhando com prazer antes do pecado.
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]] — no curso, os cinco níveis da alma se recarregam no sono e, em carga máxima, no Shabat.
 
 **Mini-glossário:**
 - *Nefesh* (נֶפֶשׁ): a alma vital, ligada ao sangue e às necessidades básicas.

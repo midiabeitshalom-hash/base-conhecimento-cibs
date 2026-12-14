@@ -32,6 +32,9 @@ O estudo sobre o tempo do Messias põe a *kavanah* como condição para ler as E
 
 Duas pessoas acendem a mesma vela na sexta à tarde. Uma acende porque escureceu. A outra acende pensando em quem santificou aquele dia. A vela é a mesma; a segunda tem *kavanah*.
 
+## A kavaná de receber o Shabat
+No curso, Rav Yosef pede que se imagine o Mashiach combinando passar um dia inteiro na nossa casa: como ela estaria? Essa é a kavaná com que se recebe o Shabat, porque honrar o Shabat é honrar o seu Senhor ([[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]).
+
 ## Relacionados
 
 [[Mitzvot]] · [[Teshuvá]] · [[Emuná]] · [[Devekut]] · [[Avodá]] · [[Birur]] · [[Dirah BeTachtonim]] · [[Shemá Israel]] · [[Esdras]] · [[Kelipat Nogah]]
@@ -40,3 +43,4 @@ Duas pessoas acendem a mesma vela na sexta à tarde. Uma acende porque escureceu
 - [[kb-tempo-do-messias-beit-shalom|O tempo do Messias: o profeta como Moisés e as 70 semanas de Daniel]]
 - [[kb-o-poder-criativo-da-mente-e-os-quatro-mundos|O poder criativo da mente e os quatro mundos: da ideia à realidade]]
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]]
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]

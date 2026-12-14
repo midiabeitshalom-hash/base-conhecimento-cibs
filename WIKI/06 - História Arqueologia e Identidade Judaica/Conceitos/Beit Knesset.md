@@ -40,6 +40,9 @@ Quando a casa principal pegou fogo, a família não deixou de ser família. Pass
 ## A sinagoga no Brit Hadashah, segundo a aula 3 de Denominações
 Rav Yosef reúne os textos em que Yeshua e os discípulos ensinam em sinagogas (Marcos 1; Lucas 4; João 18.20; Atos 9-19) para mostrar que "o modelo de culto que Yeshua estava habituado era sinagogal e templo" e que as cartas de Sha'ul foram escritas a sinagogas mistas de judeus e gentios ([[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]).
 
+## O terceiro altar
+No curso, Rav Yosef ensina que há três altares: o leito, que gera a vida; a mesa, que a mantém; e a sinagoga, que a eterniza. A santidade não começa na sinagoga: vive-se nela o que se é à mesa, e à mesa o que se é no leito. Por isso a ordem é cônjuge, filhos e depois a sinagoga ([[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]).
+
 ## Relacionados
 
 [[Segundo Templo]] · [[Babilônia]] · [[Esdras]] · [[Neemias]] · [[Fariseus]] · [[Nazarenos]] · [[Shabat]] · [[Casa de Judá]] · [[Avodá]] · [[Nabucodonosor II]] · [[Talmud Bavli]]
@@ -49,3 +52,5 @@ Rav Yosef reúne os textos em que Yeshua e os discípulos ensinam em sinagogas (
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]]
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]

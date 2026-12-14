@@ -199,6 +199,7 @@ Rav Yosef redefine a etimologia e o escopo ontológico da Torá:
 - [[kb-a-queda-de-hasatan-e-o-trono-vazio-do-eden|A queda de Rassatã e o trono vazio do Éden: o trono que estava reservado para Yeshua]] — o Éden como portal e o trono de regência que o homem perdeu.
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]] — descreve Adão antes do pecado, na yechidá, e o que a queda criou: as kelipot sobre a centelha divina.
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — o Éden como eternidade e dependência do alto, e a queda na prisão do tempo.
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]] — a ilha deserta das Dez Palavras: a família que obedece faz do lar um fragmento do paraíso.
 
 ### Mini-Glossário Técnico-Hermenêutico
 1. **[[Meshivat Nafesh]] (Restaura a Alma):** Expressão em hebraico do Salmo 19:7 que indica o poder intrínseco da Torá de realinhar a estrutura espiritual decaída do ser humano ao seu estado de pureza primordial.

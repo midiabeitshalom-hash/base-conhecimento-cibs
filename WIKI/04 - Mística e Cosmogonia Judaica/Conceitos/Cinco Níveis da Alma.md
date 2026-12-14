@@ -31,9 +31,13 @@ Mike apresenta os cinco níveis como uma escada de frequências: *nefesh* são a
 ## Como explicar à congregação
 É uma escada de cinco degraus dentro de cada pessoa: do que o corpo precisa até a vontade de D'us. Adão morava no último degrau; o pecado o derrubou, e a Torá vivida com Yeshua é o caminho de subida.
 
+## A recarga da alma no sono e no Shabat
+No curso, Rav Yosef compara a alma à bateria do celular: todas as noites nefesh, ruach, neshamá, chayá e yechidá se recarregam na fonte da vida, e no Shabat a alma recebe a carga máxima, como num carregador por indução. A velocidade da recarga depende da santidade do dia; sem conexão, vêm o cansaço, a ansiedade, o pesadelo e a paralisia do sono ([[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]).
+
 ## Relacionados
 [[Neshamá]] · [[Nefesh HaBehamit]] · [[Nefesh HaElokit]] · [[Kelipot]] · [[Arba'ah Olamot]] · [[Adam HaRishon]] · [[Kedushá]]
 
 ## Aparece em
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]]
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]]
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]

@@ -268,6 +268,9 @@ Ver também [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíbl
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — as festas como roteiro profético.
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — o Shabat como janela de santidade.
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua]] — Pessach e Matzot na cronologia da paixão.
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]] — no módulo Shabat do Ano Bíblico, o Shabat dado a Adão antes de Abraão, o trabalho antes do pecado e a sexta-feira da tentação.
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]] — a preparação da casa e da mesa para o Shabat, no curso Ano Bíblico.
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]] — o roteiro completo das bênçãos do Shabat no lar: luzes, Shalom Aleichem, Kidush, bênção dos filhos, pão e Havdalá.
 
 **Mini-glossário:**
 - *Moadim* (מוֹעֲדִים), construto *moadei* (מוֹעֲדֵי): tempos determinados, encontros marcados.

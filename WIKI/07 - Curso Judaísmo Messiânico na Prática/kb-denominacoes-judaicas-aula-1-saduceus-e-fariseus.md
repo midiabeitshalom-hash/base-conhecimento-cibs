@@ -306,6 +306,7 @@ Muita gente que se aproxima do judaísmo messiânico comete o equívoco de procu
 - [[kb-roma-o-transformou-em-um-deus|Roma o transformou em um Deus? A divinização de Yeshua e a Trindade depois de Niceia]] — o outro lado do que a aula diz sobre o "desvio teológico" cristão.
 - [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo]] — "sempre tivemos judeus que acreditaram em Yeshua como Mashiach".
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]] — a aula anterior do módulo: o panorama dos quatro partidos, que esta aula aprofunda.
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]] — a netilat yadayim na mesa do Shabat: três vezes, alternando as mãos, com a bênção.
 
 **Mini-glossário:**
 - *Tzadokim* (צְדוֹקִים): saduceus; ligados a [[Tzadok]], o sumo sacerdote.

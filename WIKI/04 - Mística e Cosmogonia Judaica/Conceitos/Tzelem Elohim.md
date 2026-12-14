@@ -45,6 +45,9 @@ Duas. A que reduz a imagem a uma noção abstrata, sem consequência para o corp
 
 Uma nota de dinheiro vale pela estampa oficial. Rasure a estampa, cole outra por cima, e ela vira papel falso, por mais bonita que fique. O ser humano traz a estampa de D'us; o projeto do fim é trocar a estampa. Guardar a imagem é guardar o corpo, a mente e a Torá.
 
+## Imagem de D'us e imagem de Adão
+No curso, Rav Yosef contrapõe Gênesis 1.26-27 a Gênesis 5.3: Adão foi criado à imagem de D'us, mas gerou Sete "à sua semelhança, conforme a sua imagem". Toda a humanidade nasce à imagem de Adão caído; o homem é criatura, e só pela conexão com o Mashiach recebe o poder de ser feito filho de D'us (João 1.12) ([[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]).
+
 ## Relacionados
 
 [[Adam Kadmon]] · [[Adam HaRishon]] · [[Tzelem Elohim HaNistar]] · [[Gênesis 1.26]] · Gênesis 5.3 · Colossenses 1.15 · [[Tetragrama]] · [[Marca da Besta]] · [[Transumanismo]] · [[Nefilim]] · [[Na'assê Adam]] · [[Tikkun]]
@@ -55,3 +58,4 @@ Uma nota de dinheiro vale pela estampa oficial. Rasure a estampa, cole outra por
 - [[kb-tempo-do-messias-beit-shalom|O tempo do Messias: o profeta como Moisés e as 70 semanas de Daniel]]
 - [[kb-o-poder-criativo-da-mente-e-os-quatro-mundos|O poder criativo da mente e os quatro mundos: da ideia à realidade]]
 - [[kb-quem-ve-a-mim-ve-o-pai-as-midot-reveladas-em-yeshua|Quem vê a mim vê o Pai: as 13 Midot do Eterno reveladas em Yeshua]]
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]

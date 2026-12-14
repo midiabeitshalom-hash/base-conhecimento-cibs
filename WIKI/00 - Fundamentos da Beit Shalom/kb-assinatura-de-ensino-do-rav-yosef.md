@@ -228,6 +228,22 @@ Acrescentado a partir do módulo *Kashrut* ([[kb-kashrut-aula-1-introducao-as-le
 - **Honestidade sobre o que incomoda:** "é óbvio que é uma morte… não tem carinho, mas é a forma mais gentil" (Aula 3).
 - **Uma imagem visual para um versículo:** "no olho do animal uma lâmpada acesa, um brilho, e quando o sangue é drenado esse brilho apaga e a alma se esvai", ligada a Gênesis 9.4 (Aula 3).
 
+Acrescentado a partir do módulo *Shabat* do curso Festas e celebrações ([[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Aula 1]], [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Aula 2]], [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Aula 3]], [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Aula 4]]), aulas ao vivo pelo Zoom:
+- **Abre recapitulando o caminho da turma:** "Hoje é a quinta aula, né? O quinto dia", e refaz o percurso desde as Denominações até os *moedim* antes de entrar no tema (Aula 1).
+- **A ilha deserta:** "se eu pegasse um casal e soltasse esse casal numa ilha deserta… seguindo à risca… dez palavras… Seria então o quê? Um paraíso" (Aula 1).
+- **Contagem feita com a turma até a conclusão:** os dias contados um a um, com a turma respondendo, até "a humanidade foi tentada… em uma sexta-feira" (Aula 1).
+- **Imagem do cotidiano para o trabalho antes do pecado:** as crianças que "vão entrar chorando porque eu queria continuar" na obra, a menina que quer "brincar de lavar louça" (Aula 1).
+- **Par de opostos a partir do comentário de um aluno:** "quando você vai colher um fruto da árvore, você olha pra cima… agora por causa do pecado ele vai olhar pra terra pra receber" (Aula 1).
+- **A negação seca:** "nós somos imagem e semelhança de Deus. Negativo. Nós perdemos isso" (Aula 2).
+- **Simetria retórica:** "Se a desobediência causou o exílio, o que vai causar o retorno? Obediência" (Aula 2).
+- **Analogia tecnológica estendida:** "o Shabat é um plug espiritual… o celular… carrega… é indução", com o "plug meio mordidinho, o fio com mau contato" e o "carregador lento… supercharged" (Aula 2); o corpo dormindo como "um carro que o motorista está ausente, mas o carro continua disponível" (Aula 2).
+- **Admite que foi conduzido para fora do roteiro:** "Não era para eu entrar tanto… mas estamos sendo conduzidos aqui"; "Eu sei que eu estou sendo um pouco mais místico hoje, mas faz sentido para vocês?" (Aula 2).
+- **Os três altares, ferramenta nova:** "o leito conjugal… a mesa… a sinagoga": "no leito eu gero a vida… na mesa eu mantenho… na sinagoga eu eternizo"; "Eu vou viver na sinagoga o que eu sou na mesa, e na mesa o que eu sou no meu leito", provado com David e Batsheva: "o pecado ele cometeu no quarto, mas a consequência vem para os filhos" (Aula 3).
+- **Obedecer antes de entender, com a autoescola:** "pessoas vão muito bem na prova teórica e pegam o volante e dirigem mal" (Aula 3).
+- **O convidado real como critério de conduta:** "Imagine que Yeshua… combinasse com vocês de passar um dia inteiro… na sua casa… você ia ficar mexendo no celular na minha frente?" (Aulas 3 e 4).
+- **Posição matizada com a prova pelo absurdo:** "não é pecado beber vinho… Se fosse pecado, o Mashiach fez um monte de gente pecar… Não recomendo ninguém beber" (Aula 4).
+- **Fecho prático para a semana:** "a partir dessa semana agora, você já pode fazer o Shabat na sua casa… Faça da sua casa a sua sinagoga" (Aula 4).
+
 ---
 
 ## Glossário e Rede de Conexões

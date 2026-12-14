@@ -39,6 +39,9 @@ Muitas igrejas leem Mateus 15:11 como "Jesus liberou todos os alimentos". O cont
 ## A tradição dos anciãos em Marcos 7.3
 Na aula 1 de Denominações, Rav Yosef lê Marcos 7.3 como o exemplo da Torá oral: uma prática cerimonial dos fariseus que Yeshua não seguia ao pé da letra, sem negar a Torá escrita ([[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]]).
 
+## A lavagem das mãos na mesa do Shabat
+No curso, Rav Yosef descreve a netilat yadayim da noite de Shabat: depois da bênção dos filhos, enche-se a caneca e verte-se água na mão direita e na esquerda, três vezes, intercaladas, com a bênção al netilat yadayim; em seguida vem a bênção do pão sobre as duas chalot ([[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]).
+
 ## Relacionados
 
 [[Kashrut]] · [[Halachá]] · [[Tum'ah]] · [[Taharah]] · [[Fariseus]] · [[Mitzvot]] · [[Corbanot]] · [[Shimon Kefa]] · Atos 10
@@ -48,3 +51,5 @@ Na aula 1 de Denominações, Rav Yosef lê Marcos 7.3 como o exemplo da Torá or
 - [[kb-pilares-doutrinarios-beit-shalom|Os pilares doutrinários da Beit Shalom]]
 - [[kb-o-alimento-proibido-da-biblia-kashrut|O alimento proibido da Bíblia: kashrut, idolatria e a validade das leis alimentares]]
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]]
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]

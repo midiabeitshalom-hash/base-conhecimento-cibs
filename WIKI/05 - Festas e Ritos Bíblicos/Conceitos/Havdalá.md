@@ -35,6 +35,9 @@ A Havdalá é a porta que se fecha devagar depois de uma visita querida. Acende-
 ## No calendário da Beit Shalom
 O calendário da congregação traz, em cada semana, o horário de acender as luzes na sexta-feira e o do término do Shabat, o da Havdalá: "recebendo ele na véspera e se despedindo dele quando ele finaliza" ([[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]).
 
+## Os três elementos da despedida
+No curso, Rav Yosef ensina a Havdalá como a terceira cerimônia do Shabat, depois do recebimento e da celebração: a taça do Kidush é o brinde final, as especiarias (cravo e canela) perfumam a despedida diante do dia comum que entra, e a vela, acesa e apagada no vinho, lembra o "haja luz" do primeiro dia e marca o início do dia secular ([[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]).
+
 ## Relacionados
 
 [[Shabat]] · [[Shabbaton]] · [[Kedushá]] · [[Zachor e Shamor]] · [[Dia da Preparação]] · Mateus 28.1 · Levítico 23.32 · [[Esdras]] · [[Kashrut]] · [[Adam HaRishon]]
@@ -42,3 +45,5 @@ O calendário da congregação traz, em cada semana, o horário de acender as lu
 ## Aparece em
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua: o sinal de Jonas e os três dias e três noites]]
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]

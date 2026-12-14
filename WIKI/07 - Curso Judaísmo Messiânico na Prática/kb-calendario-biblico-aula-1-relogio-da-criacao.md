@@ -293,6 +293,7 @@ Use o material do curso, tente decorar as datas e faça um bom estudo: essas inf
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — o mesmo calendário como chave de leitura profética.
 - [[kb-metodo-e-linha-de-pensamento-rav-yosef|O método e a linha de pensamento do Rav Yosef]] — os *Moedim* como "engrenagens do relógio de Hashem", a imagem que esta aula desenvolve.
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — Solenidades bíblicas, aula 1: os luzeiros de Gênesis 1.14 "para tempos determinados" (*moadim*) são a mesma palavra das festas de Levítico 23.
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]] — no módulo Shabat, a "viração do dia" de Gênesis 3.8 como passagem do dia no pôr do sol, quando começa a conexão do Shabat.
 
 **Mini-glossário:**
 - *Yom Rishon* (יוֹם רִאשׁוֹן): o primeiro dia, domingo.

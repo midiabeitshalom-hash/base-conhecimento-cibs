@@ -31,6 +31,9 @@ Rav Yosef ensina que o Éden é "um portal espiritual, um paraíso, um lugar que
 ## Como explicar à congregação
 O Éden era a sala do trono que ligava o céu e a terra. O homem foi posto ali para reinar e saiu de lá pela porta da soberba; Yeshua abre o caminho de volta pela porta da obediência.
 
+## A árvore sem cerca e a sexta-feira da tentação
+No curso, Rav Yosef observa que D'us não pôs cerca na árvore do conhecimento: nada do céu vem por imposição, e a escolha tem consequência. E conta os dias: criação no dia 6, Shabat no 7, Adão posto no jardim no 8, três dias de sono, Chavá entregue no 12 (quinta-feira) e a tentação no 13, uma sexta-feira, origem da má fama da "sexta-feira 13" ([[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]).
+
 ## Relacionados
 [[Adam HaRishon]] · [[Etz Chaim]] · [[Keruv]] · [[HaSatan]] · [[Nachash]] · [[Arba'ah Olamot]] · [[Nova Jerusalém]]
 
@@ -41,3 +44,7 @@ O Éden era a sala do trono que ligava o céu e a terra. O homem foi posto ali p
 - [[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]]
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]]
 - [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]]
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]

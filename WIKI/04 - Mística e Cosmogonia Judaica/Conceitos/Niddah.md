@@ -34,9 +34,14 @@ A base lê esse mandamento como parte da [[Torá Moral]], e não do sistema do T
 
 Rabi Meir já explicava por que a Torá marcou sete dias: para que a mulher volte a ser querida pelo marido como no dia do casamento (*Niddah 31b*). É como o Shabat dentro da semana. A pausa não tira nada do casamento; dá ritmo a ele, com separação, espera, purificação e reencontro.
 
+## A primeira impureza no Éden
+No curso, Rav Yosef ensina que no paraíso a mulher nunca tinha ficado impura, como a menina antes da puberdade; ao comer do fruto, a impureza entrou nela, e o primeiro ciclo menstrual foi o que a fez perceber que estava nua (Gênesis 3.7). O ciclo menstrual é, assim, consequência do pecado ([[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]).
+
 ## Relacionados
 
 [[Tum'ah]] · [[Taharah]] · [[Tevilá]] · [[Maim Chaim]] · [[Kedushá]] · [[Kidushim]] · [[Torá Moral]] · [[Dirah BeTachtonim]] · [[Etz Chaim]] · [[Sitra Achra]] · Mateus 9.18 · [[Tikkun]]
 
 ## Aparece em
 - [[kb-os-4-niveis-dos-mundos-espirituais-arvore-da-vida|Os 4 níveis dos mundos espirituais: a Árvore da Vida e o ser humano como microcosmo]]
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]

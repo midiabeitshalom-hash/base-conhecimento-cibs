@@ -38,6 +38,9 @@ Escatologicamente, a *Shechinah* é a esperança do Reino: D'us habitando de nov
 
 Ninguém se ajoelhava diante das tábuas de acácia do Tabernáculo, e todo mundo tremia diante da nuvem que estava ali dentro. A madeira era a casa; a glória era de D'us. Yeshua é a casa perfeita da glória, e por isso quem o vê vê o Pai.
 
+## O convidado das refeições do Shabat
+No curso, Rav Yosef ensina que o convidado especial que se recebe no Shabat é a emanação do próprio dia santo, a presença de D'us, a Shechinah, mais forte e evidente no Shabat. Por isso as três refeições do Shabat são dignas de um rei, e quem se senta à mesa come diante de D'us ([[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]).
+
 ## Relacionados
 
 [[Elohut]] · [[Shaliah]] · [[Monoteísmo Estrito]] · [[Ontologia vs. Função]] · [[Kli]] · [[Or HaGanuz]] · [[Segundo Templo]] · [[Terceiro Templo]] · [[Sucot]] · [[Reino Messiânico]] · [[Kisse HaKavod]] · [[Colossenses 2.9]] · João 1.14 · [[Apocalipse 21.23]]
@@ -50,3 +53,4 @@ Ninguém se ajoelhava diante das tábuas de acácia do Tabernáculo, e todo mund
 - [[kb-roma-o-transformou-em-um-deus|Roma o transformou em um Deus? A divinização de Yeshua e a Trindade depois de Niceia]]
 - [[kb-o-messias-estava-la-or-haganuz-ein-sof|O Messias estava lá? Or HaGanuz, Ein Sof e a luz oculta da criação]]
 - [[kb-a-queda-de-hasatan-e-o-trono-vazio-do-eden|A queda de Rassatã e o trono vazio do Éden: o trono que estava reservado para Yeshua]]
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]]

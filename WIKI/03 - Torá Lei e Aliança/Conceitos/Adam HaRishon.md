@@ -51,6 +51,9 @@ Adão recebeu um jardim, um trabalho e uma única cerca. A cerca não era castig
 ## Adão no nível de yechidá
 Mike ensina que, antes do pecado, Adão era "uma essência de luz pura" e estava no nível mais alto da alma, a *yechidá*, onde a vontade humana e a de D'us são uma só: D'us falava com ele "como quem fala com um amigo", sem ocultamento. O pecado baixou a frequência da alma e criou as *kelipot*; Yeshua, o último Adão, ensina a resgatar essa essência ([[kb-como-era-adao-antes-do-pecado-niveis-da-alma-e-kelipot|Como era Adão antes do pecado: os cinco níveis da alma, as kelipot e o papel do Mashiach]]).
 
+## O trabalho antes do pecado e o fruto colhido olhando para o céu
+No curso, Rav Yosef ensina que Adão foi criado na terra e depois posto no Éden, com a forma de um jovem de 21 anos (três ciclos de sete), e que trabalhava antes do pecado, com o prazer de uma criança que brinca. Seu salário era o fruto das árvores, colhido olhando para cima; a sentença de Gênesis 3.17-19 recaiu sobre esse salário: o homem passa ao pão, colhido olhando para a terra, no suor do rosto ([[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]).
+
 ## Relacionados
 
 [[Adam Kadmon]] · [[Chavah]] · [[Kayin]] · [[Hevel]] · Gênesis 2.7 · [[Gênesis 2.16]] · Gênesis 3 · Gênesis 3.15 · [[Gênesis 3.21]] · Gênesis 5.3 · Romanos 5.12 · [[1 Coríntios 15.45]] · [[Yetzer HaRá]] · [[Kots ve-Dardar]] · [[Torá Moral]] · [[Etz Chaim]] · [[Goel]]
@@ -77,3 +80,5 @@ Mike ensina que, antes do pecado, Adão era "uma essência de luz pura" e estava
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]
 - [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]
 - [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]]
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]]

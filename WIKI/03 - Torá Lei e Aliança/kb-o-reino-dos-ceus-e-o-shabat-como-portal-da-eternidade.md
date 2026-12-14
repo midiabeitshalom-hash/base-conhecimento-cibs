@@ -155,6 +155,10 @@ Mike pede que curtam e compartilhem, convida para o curso *Judaísmo Messiânico
 - [[Parashá Vaetchanan]] — Deuteronômio 5.15, o Shabat em memória da saída do Egito; [[Parashá Bereshit]] — o Éden e Gênesis 3.17-19.
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]] — o Shabat como o primeiro portal do calendário profético, no curso.
 - [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — o Shabat dado a Adão antes do pecado e o sétimo dia como dia do Criador.
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]] — no curso, o Shabat foi feito para o homem que já trabalhava no Éden: seis dias ligado ao mundo criado, o sétimo ligado ao Criador.
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]] — o Shabat como carregador por indução da alma, e por que Yeshua fazia os maiores milagres no Shabat.
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]] — a preparação prática para receber o Shabat como convidado real: casa, mesa e três refeições.
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]] — a prática do Shabat no lar, do acendimento das luzes à Havdalá, sem telas, conectado com D'us e com a família.
 
 **Mini-glossário:**
 - *Malchut shamayim* (מַלְכוּת שָׁמַיִם): o Reino dos Céus.

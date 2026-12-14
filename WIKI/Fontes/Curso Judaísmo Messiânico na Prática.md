@@ -46,6 +46,12 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 - [[kb-kashrut-aula-2-alimentacao-espiritual-como-tudo-comecou|Kashrut, aula 2: a alimentação espiritual desde o princípio, os quatro reinos, a queda, a arca e os animais limpos]] — os quatro reinos, a queda, a arca com sete casais de limpos e Levítico 11.
 - [[kb-kashrut-aula-3-tipos-de-abates|Kashrut, aula 3: os tipos de abate, da roça ao frigorífico e à shechitá]] — quatro tipos de abate comparados e a shechitá.
 
+**Festas e celebrações · Módulo Shabat** (as aulas 5 a 9, tutoriais, entram com a seção Tutoriais)
+- [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]] — o Shabat dado a Adão, o trabalho antes do pecado e a sexta-feira da tentação.
+- [[kb-festas-shabat-aula-2-o-shabat-do-eden-e-yeshua|Festas e celebrações, Shabat, aula 2: da imagem perdida à conexão restaurada, o Shabat como recarga da alma e o dia dos milagres de Yeshua]] — a imagem perdida, o Shabat como recarga e os milagres de Yeshua no Shabat.
+- [[kb-festas-shabat-aula-3-a-preparacao-para-o-shabat|Festas e celebrações, Shabat, aula 3: a preparação para o Shabat, o convidado real, os três altares e a mesa posta]] — o convidado real, os três altares e a mesa posta.
+- [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]] — as bênçãos, das velas de sexta-feira à Havdalá.
+
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]
 
