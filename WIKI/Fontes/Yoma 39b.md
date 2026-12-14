@@ -49,3 +49,4 @@ A passagem amarra três teses da base. Confirma a cronologia de [[Daniel 9.24|Da
 
 ## Aparece em
 - [[kb-denominacoes-judaicas-no-tempo-de-yeshua|Os grupos judaicos do tempo de Yeshua e o Segundo Templo]]
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]

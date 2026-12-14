@@ -55,3 +55,5 @@ Na aula 3 de Denominações, Rav Yosef afirma que os discípulos de Yeshua eram 
 - [[kb-denominacoes-judaicas-no-tempo-de-yeshua|Os grupos judaicos do tempo de Yeshua e o Segundo Templo]]
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]]
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
+- [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]

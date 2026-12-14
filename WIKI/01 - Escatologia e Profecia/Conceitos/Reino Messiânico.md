@@ -61,3 +61,4 @@ Na semana, seis dias de trabalho preparam o Shabat. Na história, seis mil anos 
 - [[kb-o-que-e-trono-na-biblia-autoridade-delegada-e-o-governo-do-mashiach|O que é trono na Bíblia: a autoridade delegada, os 24 tronos e o governo do Mashiach]]
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]]
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]

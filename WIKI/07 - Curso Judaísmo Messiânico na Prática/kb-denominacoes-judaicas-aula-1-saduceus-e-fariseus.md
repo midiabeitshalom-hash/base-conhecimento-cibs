@@ -221,6 +221,7 @@ Encerra: "feito esse resumo, eu agradeço por essa maravilhosa aula e nós nos v
 - [[kb-o-fim-da-lei-em-romanos-o-que-paulo-realmente-quis-dizer|O "fim da lei" em Romanos: o que Sha'ul realmente quis dizer]] — Sha'ul como fariseu, que continuou fariseu na esperança da ressurreição.
 - [[kb-roma-o-transformou-em-um-deus|Roma o transformou em um Deus? A divinização de Yeshua e a Trindade depois de Niceia]] — o outro lado do que a aula diz sobre o "desvio teológico" cristão.
 - [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo]] — "sempre tivemos judeus que acreditaram em Yeshua como Mashiach".
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]] — a aula anterior do módulo: o panorama dos quatro partidos, que esta aula aprofunda.
 
 **Mini-glossário:**
 - *Tzadokim* (צְדוֹקִים): saduceus; ligados a [[Tzadok]], o sumo sacerdote.

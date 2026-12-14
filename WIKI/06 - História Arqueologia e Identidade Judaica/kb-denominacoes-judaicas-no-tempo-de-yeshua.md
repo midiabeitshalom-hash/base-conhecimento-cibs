@@ -162,6 +162,8 @@ O Talmud Babilônico (*Yoma 39b*) relata que exatamente 40 anos antes da destrui
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]] — as aulas do curso que aprofundam esta tabela com os textos: saduceus e fariseus (aula 1), essênios e zelotes (aula 2) e os messiânicos (aula 3).
 - [[kb-denominacoes-judaicas-aula-2-essenios-e-zelotes|Denominações judaicas, aula 2: essênios e zelotes nos tempos de Yeshua]] — o aprofundamento pelas aulas do curso sobre essênios e zelotes (aula 2 de Denominações).
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]] — o aprofundamento pela aula 3 de Denominações: o judaísmo messiânico, a religião de Yeshua, vivida nas sinagogas.
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]] — o mesmo panorama, dado como introdução do módulo Denominações Judaicas do curso, com os Bnei Anussim do islã e o retorno atual como sinal profético.
+- [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]] — a virada pós-Constantino que este estudo pede para não projetar sobre o século I, contada concílio por concílio.
 
 ### Mini-Glossário de Conceitos Fundamentais
 1. **[[Yoma 39b]]:** Passagem talmúdica crucial que documenta os quatro presságios miraculosos negativos iniciados c. 30 EC no Templo de Jerusalém.

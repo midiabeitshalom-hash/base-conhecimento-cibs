@@ -223,6 +223,7 @@ Termina com a pergunta que dá o gancho: **"Como começamos no molde judaico, co
 
 **Notas relacionadas na base:**
 - [[kb-denominacoes-judaicas-aula-2-essenios-e-zelotes|Denominações judaicas, aula 2: essênios e zelotes nos tempos de Yeshua]] — a aula anterior do módulo; esta fecha o mapa com os messiânicos.
+- [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]] — a aula seguinte do módulo, que responde à pergunta com que esta termina: como o molde judaico virou outra religião.
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]] — o início do módulo: as denominações em que o movimento de Yeshua se situa.
 - [[kb-denominacoes-judaicas-no-tempo-de-yeshua|Os grupos judaicos do tempo de Yeshua e o Segundo Templo]] — a mesma paisagem dos grupos judaicos, vista por outro estudo da base.
 - [[kb-roma-o-transformou-em-um-deus|Roma o transformou em um Deus? A divinização de Yeshua e a Trindade depois de Niceia]] — o caminho pelo qual o movimento saiu do molde judaico, a pergunta com que a aula termina.
@@ -231,6 +232,7 @@ Termina com a pergunta que dá o gancho: **"Como começamos no molde judaico, co
 - [[kb-lei-x-graca|Lei e Graça: a eternidade da Torá, a função dos sacrifícios e a graça que capacita]] — a Torá que a sinagoga ensina e que o movimento messiânico guarda.
 - [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo]] — o judeu que crê em Yeshua não perde o status judaico; o "Yeshua × Jesus romano".
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]] — outra leitura judaica de um texto de Atos.
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]] — a introdução do módulo, que apresenta o judaísmo messiânico como continuidade dos primeiros discípulos (nazarenos, messiânicos, ebionitas).
 
 **Mini-glossário:**
 - *Shiur* (שִׁעוּר): aula ou estudo de Torá, em geral no Shabat.

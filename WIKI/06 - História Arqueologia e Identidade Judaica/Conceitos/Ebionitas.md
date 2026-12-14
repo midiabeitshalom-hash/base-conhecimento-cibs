@@ -38,6 +38,9 @@ A história escrita do ponto de vista romano tratou os Ebionitas como uma seita 
 
 Imagine uma família que guardou a receita original da avó por gerações, enquanto o resto da cidade foi trocando os ingredientes. Um dia alguém chama a família de "esquisita" por cozinhar do jeito antigo. Os Ebionitas e os Nazarenos são essa família: guardaram a receita do primeiro século.
 
+## No curso Judaísmo Messiânico na Prática
+Na introdução do módulo Denominações Judaicas, Rav Yosef apresenta os ebionitas ao lado dos nazarenos e dos *meshichim* como prova de que "o judaísmo messiânico tem continuidade": uma comunidade relatada nos séculos III e IV, de voto de pobreza, "muito provavelmente derivada dos essênios", que cria em Yeshua e guardava a circuncisão, o Shabat e as festas ([[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]).
+
 ## Relacionados
 
 [[Nazarenos]] · [[Essênios]] · [[Segundo Templo]] · [[Ya'akov HaTzaddik]] · [[Bnei Anussim]] · [[Teologia da Substituição]] · [[Concílio de Niceia]] · [[Torá]] · [[Shabat]]
@@ -46,3 +49,4 @@ Imagine uma família que guardou a receita original da avó por gerações, enqu
 - [[kb-pilares-doutrinarios-beit-shalom|Os pilares doutrinários da Beit Shalom]]
 - [[kb-denominacoes-judaicas-no-tempo-de-yeshua|Os grupos judaicos do tempo de Yeshua e o Segundo Templo]]
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]

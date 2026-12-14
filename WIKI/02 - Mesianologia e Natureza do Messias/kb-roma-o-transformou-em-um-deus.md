@@ -185,6 +185,7 @@ O estudo elucida a raiz histórica e linguística da distorção romana:
 - [[kb-a-serpente-de-bronze-neusta-e-a-redencao-no-mashiach|A serpente de bronze, o Neustã e a redenção no Mashiach Yeshua]] — mostra o crucifixo incensado como o Neustã moderno, o instrumento da salvação transformado em ídolo.
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]] — a base doutrinária farisaica do Brit Hadashah, que a aula 1 de Denominações aponta como a raiz do que o cristianismo ainda aceita.
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]] — a pergunta final da aula 3 de Denominações: como o molde judaico virou outra religião?
+- [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]] — a aula do curso que conta a mesma passagem pela história dos concílios: Constantino, Ário, Antioquia, Laodiceia, o domingo do Sol Invicto e a Reforma.
 
 ### Mini-Glossário Técnico-Hermenêutico
 1. **[[Hishtachavah]] / [[Proskynesis]]:** Ato de prostração física com o rosto em terra para expressar profunda reverência, sujeição civil e respeito a reis, profetas ou superiores, distinto da adoração sacrificial devotada unicamente a Deus.

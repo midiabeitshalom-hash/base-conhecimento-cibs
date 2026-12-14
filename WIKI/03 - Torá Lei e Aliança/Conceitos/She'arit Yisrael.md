@@ -49,3 +49,4 @@ Romanos 11 · Romanos 11.1 · Romanos 11.2 · [[Oliveira de Romanos 11]] · [[Te
 
 ## Aparece em
 - [[kb-o-fim-da-lei-em-romanos-o-que-paulo-realmente-quis-dizer|O 'fim da lei' em Romanos: o que Sha'ul realmente quis dizer]]
+- [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]

@@ -187,6 +187,7 @@ O slide: "a seita dos zelotas é referida por Flávio Josefo como vil, que a res
 - [[kb-denominacoes-judaicas-no-tempo-de-yeshua|Os grupos judaicos do tempo de Yeshua e o Segundo Templo]] — o mesmo mapa dos quatro grupos em outro estudo da base, com as fontes de Josefo e de Qumran.
 - [[kb-isso-estava-escondido-no-rio-jordao-imersao-messias|O que estava escondido no rio Jordão: a imersão do Messias e o novo nascimento]] — o contexto da imersão de João no Jordão, que esta aula liga ao ambiente essênio.
 - [[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução: as três dispersões de Israel e o marcador na alma]] — o pano de fundo histórico que leva da divisão do reino ao tempo de Roma.
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]] — a introdução do módulo, que apresenta os quatro partidos e o Messias que cada um esperava.
 
 **Mini-glossário:**
 - *Issi'im* / *esseim* (אִיסִיִּים): os essênios.

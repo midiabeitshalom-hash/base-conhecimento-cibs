@@ -199,6 +199,7 @@ A diáspora romana expulsou os judeus da sua terra e os manteve fora **até 1948
 - [[kb-ciencia-confirma-40-milhoes-brasileiros-dna-abraao|A ciência e o DNA de Abraão: os brasileiros descendentes de cristãos-novos]] — o "marcador" visto pelo lado da genética: a ancestralidade israelita em populações assimiladas.
 - [[kb-denominacoes-judaicas-no-tempo-de-yeshua|Os grupos judaicos do tempo de Yeshua e o Segundo Templo]] — o mundo judaico do tempo de Yeshua, depois das duas primeiras diásporas e antes da romana.
 - [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo, dos teimanim aos Bnei Menashe]] — a aula seguinte do módulo: os mapas das três diásporas e as comunidades judaicas do mundo, dos teimanim aos sefaradim e ao Brasil.
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]] — o cativeiro assírio e o babilônico como ponto de partida do nascimento da sinagoga e dos partidos do Segundo Templo.
 
 **Mini-glossário:**
 - *Galut* (גָּלוּת): exílio, diáspora; também *tefutzá* (תְּפוּצָה), dispersão.

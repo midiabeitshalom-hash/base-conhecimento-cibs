@@ -30,8 +30,13 @@ A Beit Shalom ensina que Yeshua e os discípulos viveram o judaísmo e que o mov
 ## Como explicar à congregação
 Se o presidente de uma sinagoga ortodoxa crê em Yeshua como Mashiach, a sinagoga dele não vira uma igreja: vira uma sinagoga messiânica. Foi o que aconteceu em Corinto, e é a imagem do que o judaísmo messiânico é.
 
+## Que judeus eram esses?
+Na aula sobre a apostasia, Rav Yosef acha os judeus messiânicos nos cânones: o Concílio de Antioquia (341) proíbe os cristãos de celebrar o Pessach com os judeus, e Laodiceia (363) de comer pão ázimo com eles. "Que judeus eram esses, que aceitavam não judeus comerem pão junto com eles? Judeus messiânicos." E fecha a linha do tempo das denominações com a pergunta: "retorno para as origens, judaísmo messiânico 1975 E.C., ou seria 30 E.C.?" ([[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]).
+
 ## Relacionados
 [[Yeshua]] · [[Mashiach]] · [[Beit Knesset]] · [[Nazarenos]] · [[Ebionitas]] · [[Judaísmo Rabínico]] · [[Berit Hadashah]] · [[Sha'ul HaShaliach]] · [[Torá]] · [[Shabat]]
 
 ## Aparece em
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
+- [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]

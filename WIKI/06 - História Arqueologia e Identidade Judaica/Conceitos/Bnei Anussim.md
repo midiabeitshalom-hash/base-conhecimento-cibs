@@ -38,6 +38,9 @@ Muitas famílias brasileiras guardam costumes que ninguém sabe explicar: varrer
 ## O batismo forçado e os costumes ensinados em casa
 Na Aula de Mapas, Rav Yosef conta o mecanismo: o rei de Portugal anuncia navios que não existiam, os judeus são batizados à força e deixam de ser judeus pela lei portuguesa. Cita Anita Novinsky: 1 em cada 4 chegados ao Brasil era judeu ou convertido à força ([[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo, dos teimanim aos Bnei Menashe]]).
 
+## Também os forçados ao islã
+Na introdução do módulo Denominações Judaicas, Rav Yosef alarga o conceito: "*Bnei Anussim* não é somente filho dos forçados à conversão ao cristianismo católico. *Bnei Anussim* também são filhos dos forçados à conversão ao islã." Muitas comunidades muçulmanas, etnicamente descendentes de Israel, estão em processo de retorno às raízes judaicas, e muitas creem em Yeshua como o Messias prometido a Israel ([[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]).
+
 ## Relacionados
 
 [[Cristãos-Novos]] · [[Criptojudaísmo]] · [[Zera Israel]] · [[Sefarad]] · [[Inquisição Ibérica]] · [[Édito de Granada]] · [[Anita Novinsky]] · [[Adams et al. 2008]] · [[Cromossomo Y]] · [[Halachá]] · [[Efraim]] · [[Avraham Avinu]] · [[Ezequiel 37]] · [[Teshuvá]]
@@ -51,3 +54,4 @@ Na Aula de Mapas, Rav Yosef conta o mecanismo: o rei de Portugal anuncia navios 
 - [[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas? A restauração profética das ovelhas da Casa de Israel]]
 - [[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução: as três dispersões de Israel e o marcador na alma]]
 - [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo, dos teimanim aos Bnei Menashe]]
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]

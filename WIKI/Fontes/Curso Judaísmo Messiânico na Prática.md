@@ -22,9 +22,11 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 - [[kb-diasporas-judaicas-aula-4-etnias-judaicas-pelo-mundo|Diásporas judaicas, aula 4: diferentes etnias judaicas espalhadas pelo mundo, em imagens]] — galeria em vídeo das comunidades, aberta por Ezequiel 37.21 e fechada na Beit Shalom.
 
 **Módulo Denominações Judaicas**
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]] — aula de introdução: os quatro partidos do Segundo Templo, o Messias que cada um esperava e a fé messiânica como fé judaica.
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]] — os tzadokim e os perushim, a helenização, a Torá oral e Yeshua com os fariseus.
 - [[kb-denominacoes-judaicas-aula-2-essenios-e-zelotes|Denominações judaicas, aula 2: essênios e zelotes nos tempos de Yeshua]] — os sacerdotes do deserto, Yochanan e a comunidade de bens, os zelotes e a pergunta do tributo.
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]] — Yeshua e os discípulos nas sinagogas, e a pergunta de como o molde judaico virou outra religião.
+- [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]] — os concílios, Constantino, o Shabat proibido, a Reforma e o retorno às origens.
 
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]

@@ -30,9 +30,11 @@ As obras e referências que a base cita: Targum, Mishná e Talmud, Midrash, mís
 
 - [[Adams et al. 2008]]
 - [[Anita Novinsky]]
+- [[História Ilustrada do Cristianismo]]
 
 ### Historiadores
 
+- [[Eusébio de Cesareia]]
 - [[Flávio Josefo]]
 - [[James Ussher]]
 - [[Tarikh al-Sudan e Tarikh al-Fattash]]

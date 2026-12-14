@@ -164,6 +164,18 @@ Acrescentado a partir do módulo *Denominações Judaicas* ([[kb-denominacoes-ju
 - **Posição declarada como "nós acreditamos":** "nós particularmente acreditamos que Gamaliel creu que Yeshua era Mashiach, pelo teor do discurso". Marca o que é leitura da base e não texto.
 - **Aula-galeria (Diásporas, Aula 4):** fecha um módulo sem fala, só com versículo de abertura (Ezequiel 37.21) e vídeos reais de comunidades, terminando na própria congregação.
 
+Acrescentado a partir da introdução e da aula 4 do módulo *Denominações Judaicas* ([[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Introdução]], [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Aula 4]]):
+- **A aula-mapa:** abre sem saudação, pelo erro do leitor ("Todas as pessoas, quando leem a Bíblia, acabam confundindo as diversas vertentes judaicas que nós tínhamos nos tempos de Yeshua"), promete "um panorama" e fecha sem recapitulação, numa frase-tese: "A fé messiânica, antes de ser uma fé gentílica, ela é uma fé judaica" (Introdução).
+- **Desarma a palavra antes que ela engane:** "Quando eu digo seitas, não no sentido pejorativo, mas segmentos religiosos, partidos religiosos" (Introdução).
+- **"Cada grupo, o seu Messias":** organiza os partidos pelo Messias que cada um esperava (zelotes, guerreiro; essênios, místico; fariseus, grande rabino; saduceus, nenhuma expectativa) e conclui: "O Messias não é Messias de um grupo religioso. O Messias é Messias de todo o povo de Israel" (Introdução).
+- **Abertura com par de imagens antes e depois:** "Como começou assim? E ficou assim…", judeus de talit em volta do rolo da Torá ao lado do altar de uma catedral (Aula 4).
+- **A proibição prova a prática:** "Se eu preciso fazer uma lei proibindo os cristãos de celebrar o Shabat, o que você subentende? Que os cristãos praticavam o Shabat." Com a pergunta "Que judeus eram esses?", acha os judeus messiânicos nos cânones de Antioquia e Laodiceia (Aula 4).
+- **A ordem das palavras muda o conceito:** "Ário não acreditava que o Messias era Deus Filho, e sim o Filho de D'us… só está mudando a ordem da palavra? Não, a ordem muda completamente o conceito" (Aula 4).
+- **Ironia contra o eufemismo, e logo o descanso na soberania:** "é expulsar os donos da casa, da própria casa", seguido de "gam zu letová, tudo que acontece é para o bem" (Aula 4).
+- **A pergunta sem resposta possível:** "Onde o Messias deu um dia de guarda diferente?" (Aula 4).
+- **A linha do tempo fechada com uma pergunta:** depois das denominações de 1517 a 1970, o último slide pergunta: "Retorno para origens, judaísmo messiânico 1975 E.C., ou seria 30 E.C.?" (Aula 4).
+- **Fecho com tarefa de pesquisa:** "pesquisarem os concílios, lerem o que está escrito nos concílios, e tenho certeza de que os olhos de todos vão ser muito abertos" (Aula 4).
+
 ---
 
 ## Glossário e Rede de Conexões

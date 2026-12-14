@@ -62,6 +62,9 @@ Mike ensina que, desde a queda, o homem vive preso ao tempo, "trocando tempo por
 ## Yeshua ensina Torá no Shabat
 Na aula 3 de Denominações, Rav Yosef mostra Yeshua indo à sinagoga no Shabat, dando um *shiur* sobre a porção semanal e almoçando em casa de Shimon, "uma vida 100% judaica" ([[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]).
 
+## A proibição prova a prática
+Na aula sobre a apostasia, Rav Yosef lê o Concílio de Laodiceia (363), que proibiu os cristãos de guardar o Shabat, e o cânon 29, que anatematiza quem descansa no sábado: "se eu preciso fazer uma lei proibindo os cristãos de celebrar o Shabat, o que você subentende? Que os cristãos praticavam o Shabat". A troca pelo domingo vem do édito de Constantino ao "venerável dia do Sol" (321), e não de um versículo: "onde o Messias deu um dia de guarda diferente?" ([[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]).
+
 ## Relacionados
 
 [[Zachor e Shamor]] · [[Shabbaton]] · [[Shabat Milenar]] · [[Havdalá]] · [[Dia da Preparação]] · [[Moedim]] · [[Levítico 23]] · Êxodo 20.8 · [[Daniel 7.25]] · [[Mudar os Tempos e a Lei]] · [[Sinal de Jonas]] · [[Torá]] · [[Mitzvot]] · [[Kavanah]] · [[Cristãos-Novos]]
@@ -90,3 +93,5 @@ Na aula 3 de Denominações, Rav Yosef mostra Yeshua indo à sinagoga no Shabat,
 - [[kb-assinatura-de-ensino-do-rav-yosef|A assinatura de ensino do Rav Yosef: como ele fala, conduz o raciocínio e fecha uma aula]]
 - [[kb-diasporas-judaicas-aula-2-mapas-e-comunidades-judaicas|Diásporas judaicas, aula 2: os mapas das diásporas e as comunidades judaicas do mundo, dos teimanim aos Bnei Menashe]]
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]
+- [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
+- [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]

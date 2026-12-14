@@ -37,6 +37,9 @@ A leitura comum vê Niceia como a confirmação de uma fé que sempre existiu. A
 
 Imagine uma carta escrita em hebraico, traduzida para o grego por quem nunca conheceu o remetente e depois interpretada por um tribunal que precisava agradar ao imperador. Para entender o que o remetente quis dizer, é preciso voltar ao original. É o que a Beit Shalom faz com o Messias.
 
+## No curso Judaísmo Messiânico na Prática
+Na aula sobre a apostasia, Rav Yosef apresenta Niceia como o concílio em que "o imperador, que não é convertido a Yeshua como Mashiach, é que vai determinar os dogmas dessa religião". As pautas, pelos slides: a questão ariana, a data da Páscoa, o cisma de Melécio de Licópolis, o batismo de heréticos e os prisioneiros da perseguição de Licínio. Atanásio contou 318 bispos, Eusébio 250 ("talvez os que discordaram foram riscados do mapa"). É ali que o Mashiach "deixa de ser alguém submisso ao Criador" e é "equiparado ao Pai" ([[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]).
+
 ## Relacionados
 
 [[Trindade]] · [[Homoousios]] · [[Apoteose]] · [[Monoteísmo Estrito]] · [[Shemá Israel]] · [[Ontologia vs. Função]] · [[Shaliah]] · [[Adam Kadmon]] · [[Nazarenos]] · [[Ebionitas]] · [[Mudar os Tempos e a Lei]] · [[Avodah Zarah]]
@@ -46,3 +49,4 @@ Imagine uma carta escrita em hebraico, traduzida para o grego por quem nunca con
 - [[kb-a-trindade-e-idolatria|A Trindade é idolatria? O monoteísmo hebraico, Niceia e o Adam Kadmon]]
 - [[kb-o-proprio-jesus-negou-ser-deus|O Messias homem: Yeshua nunca reivindicou ser D'us e o monoteísmo estrito]]
 - [[kb-roma-o-transformou-em-um-deus|Roma o transformou em um Deus? A divinização de Yeshua e a Trindade depois de Niceia]]
+- [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]
