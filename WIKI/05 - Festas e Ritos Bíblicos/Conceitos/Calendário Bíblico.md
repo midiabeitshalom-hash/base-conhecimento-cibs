@@ -70,3 +70,6 @@ Um relógio tem ponteiro de segundos, de minutos e de horas. D'us pôs no céu o
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]

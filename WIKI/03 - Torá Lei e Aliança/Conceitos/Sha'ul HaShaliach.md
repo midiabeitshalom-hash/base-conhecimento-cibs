@@ -91,3 +91,7 @@ Na aula 3 de Denominações, Rav Yosef mostra Sha'ul sempre no Shabat na sinagog
 - [[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]

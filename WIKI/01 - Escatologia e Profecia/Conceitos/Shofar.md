@@ -46,6 +46,9 @@ O shofar não é música de fundo: é alarme. No Sinai ele anunciou a Torá, no 
 ## As "trombetas" do Apocalipse
 As sete trombetas de Apocalipse 8 são, no hebraico, *shofarot*, chifres de carneiro, e não trompetes de metal. Rav Yosef as liga a Yom Teruá e a Jericó: como as sete voltas e o shofar derrubaram as muralhas e abriram a tribulação para os moradores da cidade, os shofarot do Apocalipse abrem o juízo de D'us sobre a terra ([[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]]).
 
+## A tekiá guedolá, a última trombeta
+No curso, Rav Yosef explica "a última trombeta" de 1 Coríntios 15.52 pelos toques de Yom Teruá: *teruá*, *shevarim* e *tekiá*, e por fim a *tekiá guedolá*, o toque longo, "conhecida como a última trombeta". Se há uma última, há outras antes, como as sete trombetas de Apocalipse 8 ([[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]).
+
 ## Relacionados
 
 [[Shofar HaGadol]] · [[Yom Teruá]] · [[Yovel]] · Levítico 25.9 · [[Yom Kippur]] · [[Har Sinai]] · Gênesis 22 · Mateus 24.29 · 1 Coríntios 15.51 · [[1 Tessalonicenses 4.15]] · [[Arrebatamento]] · [[Primeira Ressurreição]] · [[Moedim]] · [[Teshuvá]]
@@ -54,3 +57,5 @@ As sete trombetas de Apocalipse 8 são, no hebraico, *shofarot*, chifres de carn
 - [[kb-o-falso-arrebatamento-e-a-marca-da-besta|O falso arrebatamento e a marca da besta: a ressurreição depois da tribulação]]
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]]
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]

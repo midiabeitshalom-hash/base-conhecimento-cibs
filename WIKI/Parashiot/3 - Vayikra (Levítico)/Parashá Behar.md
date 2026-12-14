@@ -41,6 +41,7 @@ date_captured: 2026-10-05
 - [[kb-o-contrato-de-6000-anos-posse-de-satanas|O contrato de 6.000 anos: a reintegração de posse da Terra e os jubileus]] — Torá: Levítico 25.8
 - [[kb-quanto-tempo-ainda-temos-israel-ira-jubileu|Quanto tempo ainda temos? A guerra Israel–Irã, o jubileu e Zacarias 14]] — Torá: Levítico 25.8, Levítico 25.9
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]] — Torá: Levítico 25.2-4, a Shemitá e as datas dos anos sabáticos.
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — Torá: Levítico 25.2-10, a Shemitá e o shofar do jubileu no dia da expiação.
 
 ## Sequência do ciclo
 

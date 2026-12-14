@@ -244,6 +244,7 @@ O Rav recomenda usar o material disponível, "tentar decorar as datas certinho, 
 - [[kb-assim-sera-a-vinda-do-messias|Assim será a vinda do Messias: as festas de outono e o cumprimento profético]] — os "tempos e estações" de 1 Tessalonicenses 5 aplicados às festas de outono.
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — o mesmo calendário como chave de leitura profética.
 - [[kb-metodo-e-linha-de-pensamento-rav-yosef|O método e a linha de pensamento do Rav Yosef]] — os *Moedim* como "engrenagens do relógio de Hashem", a imagem que esta aula desenvolve.
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — Solenidades bíblicas, aula 1: os luzeiros de Gênesis 1.14 "para tempos determinados" (*moadim*) são a mesma palavra das festas de Levítico 23.
 
 **Mini-glossário:**
 - *Yom Rishon* (יוֹם רִאשׁוֹן): o primeiro dia, domingo.

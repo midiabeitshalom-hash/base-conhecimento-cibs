@@ -40,6 +40,9 @@ O sentido revelado no pão e no vinho é o *Sod* do Pessach, e ele não apaga o 
 
 Numa família, o pai senta à mesa e conta a mesma história todo ano, com o mesmo pão e o mesmo vinho. Naquela noite, Yeshua contou a história e acrescentou: "este cálice sou eu". A mesa continuou a mesma; o que ela significa ficou maior.
 
+## O sêder de três horas e a ceia de vinte minutos
+Rav Yosef observa que a Beit Shalom faz o sêder todo ano, com matzá, numa cerimônia de cerca de três horas que inclui o memorial do Mashiach. A ceia cristã é o recorte de 20 minutos de uma parte dela, porque, quando o cristianismo expulsou os judeus, esse conhecimento foi embora com eles. O catolicismo conservou a hóstia sem fermento; boa parte do protestantismo usa pão fermentado ([[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Corban Pessach]] · Êxodo 12 · [[Chag HaMatzot]] · [[Berit Hadashah]] · [[Jeremias 31.31]] · Êxodo 24 · Mateus 26 · [[Hora Nona]] · [[Dia da Preparação]] · [[Moedim]] · [[Reino Messiânico]] · [[Sod]] · [[Peshat]]
@@ -47,3 +50,4 @@ Numa família, o pai senta à mesa e conta a mesma história todo ano, com o mes
 ## Aparece em
 - [[kb-nova-alianca-com-sangue|A Nova Aliança no sangue de Yeshua: a mesma Torá escrita no coração]]
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]

@@ -39,6 +39,7 @@ date_captured: 2026-10-05
 **Estudos da base que citam versículos destas leituras:**
 - [[kb-isso-estava-escondido-no-rio-jordao-imersao-messias|O que estava escondido no rio Jordão: a imersão do Messias e o novo nascimento]] — Torá: Levítico 8.6
 - [[kb-o-proprio-jesus-negou-ser-deus|O Messias homem: Yeshua nunca reivindicou ser D'us e o monoteísmo estrito]] — Berit Hadashah: Marcos 12.28, Marcos 12.29
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]] — Torá: Levítico 6.13, o fogo que arde continuamente no altar e a vigília dos sacerdotes.
 
 ## Sequência do ciclo
 

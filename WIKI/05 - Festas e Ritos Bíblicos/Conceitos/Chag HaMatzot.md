@@ -41,6 +41,9 @@ Antes de Pessach, a família vasculha a casa atrás de migalhas de fermento. É 
 ## A matzá e o corpo que não se corrompe
 No curso, Rav Yosef explica por que o sepultamento de Yeshua cai na entrada do dia 15: a *matzá*, assada antes de 18 minutos do contato da farinha com a água, "dura dois anos" sem conservante, enquanto o pão fermentado embolora. "Ele não é como os demais homens, que são como pães fermentados": o corpo de Yeshua não sofreria decomposição ([[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]).
 
+## Adão, o primeiro pão, e o último Adão, a matzá
+Rav Yosef ensina, com os sábios, que o pão representa a humanidade. Hashem tomou o pó, pôs água, amassou e soprou: Adão é "um pão grande". A serpente pôs o veneno na massa, e o fermento passou de geração em geração, como a massa de ontem leveda a de hoje. Por isso os sete dias sem fermento: tirar o fermento da casa é tirar o pecado da vida. No sêder, Yeshua, o último Adão, toma a matzá e diz "isto é o meu corpo". Daí o pão da ceia ser matzá: o pão fermentado representa o corpo de Adão caído ([[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Bikurim]] · [[Shavuot]] · [[Moedim]] · [[Shabbaton]] · [[Yom Tov]] · [[Chol HaMoed]] · [[Dia da Preparação]] · [[Sinal de Jonas]] · [[Corban Pessach]] · [[Sêder de Pessach]] · Êxodo 12 · [[Levítico 23]] · [[Mateus 12.40]]
@@ -56,3 +59,7 @@ No curso, Rav Yosef explica por que o sepultamento de Yeshua cai na entrada do d
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]

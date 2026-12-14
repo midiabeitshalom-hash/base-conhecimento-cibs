@@ -216,6 +216,7 @@ O último slide: "Retorno para origens, Judaísmo Messiânico 1975 E.C., ou seri
 - [[kb-filho-de-jose-e-o-filho-de-david-jesus-e-yeshua|Mashiach ben Yosef e Mashiach ben David: José do Egito, Yeshua e o 'Jesus' romano]] — o Yeshua judeu × o "Jesus" romano.
 - [[kb-lei-x-graca|Lei e Graça: a eternidade da Torá, a função dos sacrifícios e a graça que capacita]] — a Torá e o Shabat que nenhum versículo revoga.
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua: o sinal de Jonas e os três dias e três noites]] — a cronologia da ressurreição que a fixação do domingo de Páscoa deixou de lado.
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]] — a expulsão dos judeus levou embora o conhecimento do Pessach, e a ceia virou um recorte de 20 minutos.
 
 **Mini-glossário:**
 - *Shabat* (שַׁבָּת): o sétimo dia, de cessação e repouso.

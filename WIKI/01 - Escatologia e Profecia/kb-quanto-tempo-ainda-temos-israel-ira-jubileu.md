@@ -167,6 +167,7 @@ Rav Yosef demonstra como descrições bíblicas milenares de eventos apocalípti
 - [[kb-o-falso-arrebatamento-e-a-marca-da-besta|O falso arrebatamento e a marca da besta: a ressurreição depois da tribulação]] — lê a escalada bélica pós-2023 como princípio das dores e mostra que os fiéis atravessam a tribulação.
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]] — aprofunda Shavuot, o braço central da Menorá das sete festas.
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]] — as datas da última e da próxima Shemitá (5782 e 5789), no curso.
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — o shofar do jubileu no Yom Kippur como a última trombeta, e Yeshua num ano de jubileu.
 
 ### Mini-Glossário Técnico-Hermenêutico
 1. **[[Stoicheia]] (*στοιχεῖα*):** Elementos primordiais ordenados que constituem a substância física do universo; na física moderna, equivalente à estrutura atômica molecular.

@@ -205,6 +205,10 @@ Todo o trabalho do discipulado, do YouTube e do serviço religioso (o Chazan tra
 - [[kb-o-que-e-trono-na-biblia-autoridade-delegada-e-o-governo-do-mashiach|O que é trono na Bíblia: a autoridade delegada, os 24 tronos e o governo do Mashiach]] — lê o trono branco e os tronos de Daniel 7 e Apocalipse 4 como governo e tribunal.
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — desenvolve o mesmo tema: o tempo como prisão desde o Éden e o Shabat como portal do Reino, "um sessenta avos do Olam Haba".
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]] — a base do calendário: semana, lua, sol e meses hebraicos, no curso.
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — o módulo Solenidades Bíblicas do curso, que apresenta o relógio das festas.
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]] — a mesma leitura do "ladrão da noite" pela ronda do Templo, no curso.
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]] — os "tempos e estações" de 1 Tessalonicenses 5 como as festas de outono.
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — as sete trombetas, Azazel e a primeira ressurreição lidos como Yom Teruá e Yom Kippur no curso.
 
 **Mini-glossário:**
 - *Mikraei kodesh* (מִקְרָאֵי קֹדֶשׁ): santas convocações; o Shabat e as sete festas.

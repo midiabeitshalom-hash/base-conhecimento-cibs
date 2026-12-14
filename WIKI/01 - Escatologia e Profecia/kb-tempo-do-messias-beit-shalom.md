@@ -162,6 +162,7 @@ A demonstração histórica e matemática do advento do Messias repousa sobre a 
 - [[kb-isso-estava-escondido-no-rio-jordao-imersao-messias|O que estava escondido no rio Jordão: a imersão do Messias e o novo nascimento]] — mostra o profeta semelhante a Moisés recebendo o Espírito em plenitude, e não em porção, na imersão do Jordão.
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua: o sinal de Jonas e os três dias e três noites]] — examina o sinal de Jonas, mais um sinal da messianidade de Yeshua ao lado dos reunidos aqui.
 - [[kb-denominacoes-judaicas-no-tempo-de-yeshua|Os grupos judaicos do tempo de Yeshua e o Segundo Templo]] — confirma por *Yoma 39b* a destruição do Segundo Templo, antes da qual as 70 semanas desta nota fazem vir o Messias.
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — a volta do Mashiach nas festas de outono, num jubileu, e os sinais do fim sem data marcada.
 
 ### Mini-Glossário Técnico
 1. **[[Mashiach Nagid]] (Messias, o Príncipe):** Designação profética em Daniel 9 para a manifestação do líder ungido de Israel antes do corte das 69 semanas.

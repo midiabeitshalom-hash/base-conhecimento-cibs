@@ -193,6 +193,8 @@ Nenhuma festa de outono foi revogada; elas representam o roteiro profético pend
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — lê o Apocalipse inteiro pelo calendário: trombetas e tribulação, Kippur e ressurreição, Sucot e o tabernáculo de D'us.
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]] — o curso ensina o calendário lunissolar que rege estas festas, com os "tempos e estações" de 1 Tessalonicenses 5.
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]] — a síntese do curso: primavera cumprida, outono por cumprir, e os 120 jubileus.
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]] — a "última trombeta" de Sha'ul lida pelas festas de outono.
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — o "abrir e fechar de olhos": quem abre os olhos estava dormindo.
 
 ### Mini-Glossário de Termos Especializados
 

@@ -38,6 +38,9 @@ O estudo sobre os grupos judaicos do tempo de [[Yeshua]] apresenta Azazel dentro
 
 Um bode morria e o outro ia embora, para nunca mais voltar. As duas coisas eram necessárias: o preço pago e a dívida levada para fora do arraial. Quando a fita parou de ficar branca, o próprio Templo avisava que esse sistema tinha chegado ao fim.
 
+## O dragão preso no abismo
+No curso, Rav Yosef sobrepõe Levítico 16 a Apocalipse 20.1-3: o bode vivo recebe os pecados da nação e é levado por um homem designado a um lugar ermo; o dragão, "a antiga serpente", é amarrado e lançado no abismo por mil anos. "Não é exatamente a mesma coisa?" O texto da Torá diz que o bode era abandonado no deserto, e daí vem a expressão "bode expiatório", quem recebe a culpa ([[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]).
+
 ## Relacionados
 
 [[Yom Kippur]] · [[Yoma 39b]] · [[Lashon shel Zehorit]] · [[Kohen Gadol]] · [[Kapará]] · [[Corbanot]] · [[Segundo Templo]] · [[1 Enoque]] · [[Nefilim]] · [[Talmud Bavli]]
@@ -47,3 +50,4 @@ Um bode morria e o outro ia embora, para nunca mais voltar. As duas coisas eram 
 - [[kb-a-serpente-de-bronze-neusta-e-a-redencao-no-mashiach|A serpente de bronze, o Neustã e a redenção no Mashiach Yeshua]]
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]]
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]

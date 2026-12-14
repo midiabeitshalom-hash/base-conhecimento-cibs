@@ -190,6 +190,8 @@ Por que importa: "para quem conhece um pouquinho do calendário profético", ess
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — o mesmo Levítico 23 lido como roteiro profético.
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua: o sinal de Jonas e os três dias e três noites]] — o cômputo de Pessach, Matzot e Bikurim aplicado à semana da paixão.
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]] — Shavuot e a contagem das sete semanas.
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — o começo do módulo Solenidades Bíblicas: as festas são de Hashem e Israel é o convidado.
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — a Shemitá e o jubileu no módulo Solenidades, com o devedor que volta à herança.
 
 **Mini-glossário:**
 - *Moadai* (מוֹעֲדַי): "minhas solenidades", as festas que pertencem ao Eterno.

@@ -223,6 +223,8 @@ E os marcos da história caem em múltiplos de 40 jubileus:
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — as festas como roteiro do Apocalipse.
 - [[kb-o-que-os-sabios-do-1-seculo-sabiam-ano-2030|Os sábios do 1º século e o ano 2030: a cronologia dos 6.000 anos e os jubileus]] — a conta dos jubileus e a defasagem do calendário rabínico.
 - [[kb-quanto-tempo-ainda-temos-israel-ira-jubileu|Quanto tempo ainda temos? A guerra Israel–Irã, o jubileu e Zacarias 14]] — o relógio dos jubileus aplicado ao presente.
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]] — Adão como o primeiro pão, o fermento do pecado e o último Adão como matzá.
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]] — no módulo Solenidades: quatro festas na primeira vinda, três na volta, no outono de Israel.
 
 **Mini-glossário:**
 - *Matzá* (מַצָּה), plural *matzot*: o pão ázimo, assado antes de 18 minutos do contato da farinha com a água.

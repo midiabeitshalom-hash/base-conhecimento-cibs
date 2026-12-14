@@ -184,6 +184,8 @@ A chave hermenêutica central repousa no entendimento do calendário de [[Levít
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — mostra Pessach, Matzot e Bikurim como as festas cumpridas na primeira vinda.
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]] — a fixação da Páscoa no domingo em Niceia, fora do 14 de Nisan.
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]] — Pessach, Matzot e Bikurim com dia, estação e fase da lua, no curso.
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]] — o sêder de Mateus 26 com matzá: o pão de "isto é o meu corpo" é o pão ázimo.
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]] — o Mashiach como primícia dos que dormem, colhido primeiro.
 
 ### Mini-Glossário Técnico-Hermenêutico
 1. **[[Shabbaton]] / [[Yom Tov]]:** Termo hebraico para os feriados sagrados e descansos anuais instituídos em Levítico 23, distintos do Shabat semanal do sétimo dia.

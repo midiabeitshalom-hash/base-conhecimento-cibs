@@ -154,6 +154,7 @@ Mike pede que curtam e compartilhem, convida para o curso *Judaísmo Messiânico
 - [[kb-o-contrato-de-6000-anos-posse-de-satanas|O contrato de 6.000 anos: a reintegração de posse da Terra e os jubileus]] — o Shabat milenar como imagem do mundo vindouro.
 - [[Parashá Vaetchanan]] — Deuteronômio 5.15, o Shabat em memória da saída do Egito; [[Parashá Bereshit]] — o Éden e Gênesis 3.17-19.
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]] — o Shabat como o primeiro portal do calendário profético, no curso.
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — o Shabat dado a Adão antes do pecado e o sétimo dia como dia do Criador.
 
 **Mini-glossário:**
 - *Malchut shamayim* (מַלְכוּת שָׁמַיִם): o Reino dos Céus.

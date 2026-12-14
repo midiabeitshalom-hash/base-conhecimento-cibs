@@ -45,6 +45,9 @@ Num processo de despejo, a data da audiência está marcada em cartório. A Tor�
 ## O Yom Kippur profético no Apocalipse
 Rav Yosef lê o fim dos tempos pelas festas de outono: depois dos shofarot de Yom Teruá, que abrem a tribulação, vem o Yom Kippur profético. O sétimo shofar cumpre "o segredo de D'us anunciado aos profetas" (Apocalipse 10.7), o perdão dos pecados e a ressurreição dos mortos (Apocalipse 20.4-6). A besta e o falso profeta, lançados vivos no lago de fogo (Apocalipse 19.20), correspondem ao bode para Azazel, enviado vivo ao deserto. E o juízo diante do trono branco é segundo as obras: por isso Kippur deve ser guardado todo ano, com teshuvá e tikun ([[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]]).
 
+## Prisão preventiva e liberdade condicional
+Rav Yosef lê Apocalipse 20 como um grande Yom Kippur para a humanidade: o dragão preso no abismo é o bode de Azazel levado ao deserto, e os que têm parte na primeira ressurreição são os inocentados. A morte é uma prisão preventiva, e quem é declarado inocente sai dela. Até lá, quem recebeu o sacrifício do Mashiach está em liberdade condicional: o decreto de perdão ou condenação vem no Yom Kippur, e quem volta à prática do pecado reincide ([[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]).
+
 ## Relacionados
 
 [[Kapará]] · [[Moedim]] · [[Yom Teruá]] · [[Sucot]] · [[Shemini Atzeret]] · [[Yovel]] · [[Shemitá]] · [[Shofar]] · [[Shofar HaGadol]] · [[Kohen Gadol]] · [[Azazel]] · [[Lashon shel Zehorit]] · [[Yoma 39b]] · [[Goel]] · Levítico 25.9
@@ -65,3 +68,5 @@ Rav Yosef lê o fim dos tempos pelas festas de outono: depois dos shofarot de Yo
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]

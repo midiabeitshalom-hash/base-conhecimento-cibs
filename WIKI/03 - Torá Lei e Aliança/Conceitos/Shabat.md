@@ -65,6 +65,9 @@ Na aula 3 de Denominações, Rav Yosef mostra Yeshua indo à sinagoga no Shabat,
 ## A proibição prova a prática
 Na aula sobre a apostasia, Rav Yosef lê o Concílio de Laodiceia (363), que proibiu os cristãos de guardar o Shabat, e o cânon 29, que anatematiza quem descansa no sábado: "se eu preciso fazer uma lei proibindo os cristãos de celebrar o Shabat, o que você subentende? Que os cristãos praticavam o Shabat". A troca pelo domingo vem do édito de Constantino ao "venerável dia do Sol" (321), e não de um versículo: "onde o Messias deu um dia de guarda diferente?" ([[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]).
 
+## Seis dias para a criatura, o sétimo para o Criador
+No curso *Judaísmo Messiânico na Prática*, Rav Yosef lembra que o Shabat é dado a Adão no sexto dia, antes do pecado, e que só no sexto dia D'us diz *tov me'od*, "muito bom". Os seis dias são da criatura; o sétimo é do Criador, *kadosh*, separado. O homem é como um celular com a bateria no vermelho: o Shabat é a recarga que o Criador marcou no relógio da criação, como o aniversário de casamento que não se muda para outro dia ([[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]).
+
 ## Relacionados
 
 [[Zachor e Shamor]] · [[Shabbaton]] · [[Shabat Milenar]] · [[Havdalá]] · [[Dia da Preparação]] · [[Moedim]] · [[Levítico 23]] · Êxodo 20.8 · [[Daniel 7.25]] · [[Mudar os Tempos e a Lei]] · [[Sinal de Jonas]] · [[Torá]] · [[Mitzvot]] · [[Kavanah]] · [[Cristãos-Novos]]
@@ -99,3 +102,4 @@ Na aula sobre a apostasia, Rav Yosef lê o Concílio de Laodiceia (363), que pro
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]

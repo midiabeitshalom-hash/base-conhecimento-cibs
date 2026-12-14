@@ -39,6 +39,9 @@ Num quartel, o toque de alvorada acorda todo mundo ao mesmo tempo e ninguém per
 ## O arauto do Rei
 Na síntese do curso, Rav Yosef precisa o papel da festa: "nós não acreditamos que ele chegue na festa das trombetas, mas que a festa das trombetas anuncia a sua chegada", como o rei que manda a corte na frente. O alarido de *teruá* é "um brado de confronto" e abre o período de grande tribulação; a revelação nas nuvens, com a ressurreição dos justos, ele situa dez dias depois, em Yom Kippur ([[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]).
 
+## A última trombeta e o outono de Israel
+Rav Yosef ensina que Sha'ul liga sempre a volta do Mashiach à trombeta (1 Tessalonicenses 4; 1 Coríntios 15.51-52) porque conhecia as festas: a primeira vinda foi nas festas de primavera, e a volta será nas de outono, a começar por *Yom Teruá*. "Acerca dos tempos e das estações" (1 Tessalonicenses 5.1) são as festas. Quem não as celebra lê esses textos e fica perdido, e cai na superstição dos vídeos de trombetas no céu ([[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]).
+
 ## Relacionados
 
 [[Shofar]] · [[Shofar HaGadol]] · [[Moedim]] · [[Levítico 23]] · [[Shabbaton]] · [[Yom Tov]] · [[Yom Kippur]] · [[Sucot]] · [[Shemini Atzeret]] · [[Primeira Ressurreição]] · [[Arrebatamento]] · [[Pós-Tribulacionismo]] · [[Teshuvá]]
@@ -52,3 +55,5 @@ Na síntese do curso, Rav Yosef precisa o papel da festa: "nós não acreditamos
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]

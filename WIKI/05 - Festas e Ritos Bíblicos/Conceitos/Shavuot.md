@@ -61,6 +61,9 @@ A ponte entre "dedo" e "Espírito" está nos Evangelhos: "pelo dedo de D'us" em 
 
 No Sinai, D'us escreveu numa pedra e o povo quebrou o contrato no mesmo mês. Em Shavuot, em Jerusalém, ele escreveu no lugar onde a pedra não alcança: dentro de nós. É a mesma letra, com outra caneta e outro papel.
 
+## Evidência não é propósito
+No curso, Rav Yosef pergunta à turma o propósito do derramar do Espírito em Shavuot e separa evidência de propósito: falar em línguas é consequência. O propósito é a aliança renovada de Jeremias 31, a Torá escrita no coração e a capacidade de cumpri-la; o Espírito convence do pecado. "Somos pentecostais", diz ele, mas os dons são consequência da obediência, e sem *teshuvá* não selam ninguém (Mateus 7.22-23) ([[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]).
+
 ## Relacionados
 
 [[Moedim]] · [[Shalosh Regalim]] · [[Pessach]] · [[Bikurim]] · [[Levítico 23]] · [[Har Sinai]] · Êxodo 19 · [[Kolot]] · [[Dedo de Deus]] · [[Atos 2]] · Joel 2.28 · [[Ruach HaKodesh]] · [[Berit Hadashah]] · [[Xenoglossia]] · [[Glossolalia]] · [[Erev Rav]] · [[Menorá]]
@@ -77,3 +80,5 @@ No Sinai, D'us escreveu numa pedra e o povo quebrou o contrato no mesmo mês. Em
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]

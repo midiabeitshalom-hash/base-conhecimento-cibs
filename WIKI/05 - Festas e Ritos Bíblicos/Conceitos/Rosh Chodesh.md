@@ -36,3 +36,4 @@ O calendário de D'us vira a página no céu. Olhe a lua: quando ela some e volt
 
 ## Aparece em
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]

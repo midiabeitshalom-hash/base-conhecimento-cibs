@@ -42,6 +42,9 @@ O "Domingo de Páscoa" como dia da ressurreição e argumento para transferir a 
 
 O agricultor que leva o primeiro feixe ao Templo está dizendo: "o resto da colheita vem aí". Yeshua é esse primeiro feixe. A ressurreição dele é a garantia de que a dos justos também virá.
 
+## Se as primícias são santas, a colheita também é
+Rav Yosef descreve a oferta no Templo: da primícia se fazia uma massa de matzá, um punhado ia ao fogo do altar e o resto era comido pelos sacerdotes. Então o sacerdote abençoava o agricultor: "se as primícias são santas, a massa também é", e a colheita ainda no campo ficava selada contra gafanhoto e geada. Yeshua, sepultado como o trigo e ressuscitado como o primeiro feixe, foi aceito como primícia, e por isso toda a colheita dos que creem tem garantia de ressurreição na sua vinda ([[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Chag HaMatzot]] · [[Shavuot]] · [[Moedim]] · [[Bechor]] · [[Primeira Ressurreição]] · [[Fariseus]] · [[Saduceus]] · [[Sinal de Jonas]] · 1 Coríntios 15.20 · [[Levítico 23]] · Mateus 28.1
@@ -57,3 +60,5 @@ O agricultor que leva o primeiro feixe ao Templo está dizendo: "o resto da colh
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]

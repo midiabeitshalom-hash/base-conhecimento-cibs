@@ -34,6 +34,13 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]] — as festas de primavera cumpridas em Yeshua e as de outono por cumprir.
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]] — tutorial do calendário impresso da congregação.
 
+**Módulo Solenidades Bíblicas**
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — os moedim de Gênesis 1.14 e Levítico 23, o Shabat e o Pessach.
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]] — o fermento como pecado, a matzá como o corpo de Yeshua e a prática que precisa de conhecimento.
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]] — o ladrão da noite no Templo, a primícia e Shavuot.
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]] — quatro festas cumpridas na primeira vinda, três por cumprir na volta.
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — as festas de outono no Apocalipse, Azazel, o jubileu e o abrir e fechar de olhos.
+
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]
 

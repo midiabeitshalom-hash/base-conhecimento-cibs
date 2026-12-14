@@ -46,6 +46,12 @@ A Mishná (*Pesachim* 5:1) descreve a ordem dos sacrifícios na tarde de 14 de N
 
 No Egito, a casa marcada com sangue não foi a casa de quem era melhor, e sim a de quem obedeceu. O juízo passou por cima. Pessach é isso desde a primeira noite: o sangue do cordeiro cobre, e a família sai livre para caminhar até o Sinai.
 
+## Pessach não é Páscoa: o anjo que passa por cima
+Rav Yosef ensina que "Páscoa" é uma tradução ruim: *pessach* é "pular, passar por cima". O sangue no umbral e nas *mezuzot*, passado com o hissopo, era um campo de força: o anjo entrava pela porta da casa sem sangue e passava por cima da casa marcada. A mesma noite traz a ordem da *matzá*, porque o fermento é apodrecimento da massa e figura do pecado ([[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]).
+
+## Quem fez o convite veio participar
+Durante 1.500 anos Israel celebrou o Pessach como convidado. Em Mateus 26, Rav Yosef mostra, o dono do convite senta à mesa: o cordeiro separado quatro dias e sacrificado no dia 14, com o sangue no madeiro da porta, aponta para o Mashiach no madeiro. A bênção está na prática, mas a prática precisa do conhecimento: o egípcio que matasse um cachorro e passasse o sangue na porta não seria protegido ([[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]).
+
 ## Relacionados
 
 [[Moedim]] · [[Chag HaMatzot]] · [[Bikurim]] · [[Shavuot]] · [[Corban Pessach]] · [[Sêder de Pessach]] · [[Shalosh Regalim]] · [[Dia da Preparação]] · [[Hora Nona]] · [[Sinal de Jonas]] · [[Shabbaton]] · Êxodo 12 · [[Levítico 23]]
@@ -65,3 +71,7 @@ No Egito, a casa marcada com sangue não foi a casa de quem era melhor, e sim a 
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]

@@ -52,6 +52,9 @@ O [[Talmud Bavli]] ensina que o jubileu só se conta quando todas as tribos est�
 
 Quem já viu uma reintegração de posse sabe como é: há uma escritura, um prazo, um oficial de justiça e um dia marcado. A terra é de D'us. O posseiro teve o seu prazo, Yeshua pagou o preço como parente, e no dia certo o *shofar* vai soar e o dono vai entrar na casa.
 
+## A última trombeta é a do jubileu
+Rav Yosef ensina que o shofar do jubileu, diferente do de Yom Teruá, soa a cada 50 anos no dia 10 do sétimo mês, no Yom Kippur, e traz perdão das dívidas e volta à herança. Sha'ul, ao falar da última trombeta, pensava num jubileu final que devolveria a humanidade à sua herança: a ressurreição dos mortos. Yeshua iniciou o ministério num ano de jubileu (ano 49 para o 50) e por isso libertou cativos e curou; voltará nas festas de outono, num jubileu ([[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]).
+
 ## Relacionados
 
 [[Shemitá]] · [[Levítico 25]] · Levítico 25.9 · [[Shofar]] · [[Shofar HaGadol]] · [[Yom Kippur]] · [[Goel]] · [[Nachalah]] · [[Gênesis 6.3]] · [[Shabat Milenar]] · [[Seder Olam Rabbah]] · [[Shemini Atzeret]] · [[Hitgalut]] · [[Mashiach ben David]] · [[Livro dos Jubileus]] · [[Moedim]]
@@ -65,3 +68,4 @@ Quem já viu uma reintegração de posse sabe como é: há uma escritura, um pra
 - [[kb-o-que-os-sabios-do-1-seculo-sabiam-ano-2030|Os sábios do 1º século e o ano 2030: a cronologia dos 6.000 anos e os jubileus]]
 - [[kb-quanto-tempo-ainda-temos-israel-ira-jubileu|Quanto tempo ainda temos? A guerra Israel–Irã, o jubileu e Zacarias 14]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]

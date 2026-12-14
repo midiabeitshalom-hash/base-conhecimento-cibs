@@ -40,6 +40,11 @@ date_captured: 2026-10-05
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua: o sinal de Jonas e os três dias e três noites]] — Torá: Levítico 23.32, Levítico 23.5
 - [[kb-o-apocalipse-pelas-festas-biblicas-e-o-juizo-pelas-obras|O Apocalipse pelas festas bíblicas: o calendário de Levítico 23 e o juízo pelas obras]] — Torá: Levítico 23, as santas convocações como relógio profético do Apocalipse
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]] — Torá: Levítico 23, as festas uma a uma, com dia, estação e lua.
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]] — Torá: Levítico 23.2-6, as solenidades (*moadei*) de Hashem, o Shabat e o Pessach.
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]] — Torá: Levítico 23.6, os sete dias de pães ázimos.
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]] — Torá: Levítico 23.10-16, a primícia, a oferta de movimento e a contagem até Shavuot.
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]] — Torá: Levítico 23.24 e 23.27-28, o *shabaton* com *teruá* e o dia das expiações.
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]] — Torá: Levítico 23.24-34, Yom Teruá, Yom Kippur e Sucot.
 
 ## Sequência do ciclo
 

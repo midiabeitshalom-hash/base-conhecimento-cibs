@@ -193,6 +193,25 @@ Acrescentado a partir do módulo *Calendário Bíblico* ([[kb-calendario-biblico
 - **Aula-tutorial sobre material da congregação:** lê a página do calendário ao vivo, quadradinho por quadradinho, escolhe o mês-exemplo pela festa ("pegamos abril, porque é o mês do Pessach") e explica a numeração hebraica com "quando eu vou dizer 1, é como se eu usasse a letra A" (Aula 4).
 - **Antecipa e desarma a dificuldade do aluno:** "Óbvio que você está olhando aqui… vai falar: poxa, mas como…? Mas usando a tabelinha, você consegue sem dificuldade nenhuma" (Aula 4).
 
+Acrescentado a partir do módulo *Solenidades Bíblicas* ([[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Aula 1]], [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Aula 2]], [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Aula 3]], [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Aula 4]], [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Aula 5]]). Estas aulas foram gravadas com turma presente:
+- **A tradução numa palavra só:** "para moadim" em Gênesis 1.14 é o mesmo "moadei" de Levítico 23.2, "se a tradução fosse honesta" (Aula 1).
+- **Dono e convidado:** no casamento, Israel é o convidado, e as dez virgens são damas de honra, não a noiva (Aula 1).
+- **Analogias do Shabat:** o celular com a bateria no vermelho; o casamento numa terça-feira e o aniversário da criação (Aula 1).
+- **O contraexemplo absurdo:** o egípcio que mata um cachorro, passa o sangue na porta e come outra comida. "A bênção está na prática, não na compreensão", mas a prática precisa de conhecimento (Aula 2).
+- **Múltipla escolha com marcas do dia a dia:** "Bisnaguinha Seven Boys, pão Pullman, pão sovado ou matzá?" (Aula 2).
+- **A imagem-mestra:** Adão como "um pão grande" amassado por Hashem, e o pecado como fermento que passa de massa em massa (Aula 2).
+- **Crítica que gradua o erro e presume boa-fé:** "não estou criticando… o que tem um grau de severidade muito grande é…"; "estão fazendo por maldade? Não" (Aula 2).
+- **A cena do Templo como chave de um versículo:** o "ladrão da noite", a tocha, a senha *Shalom aleichem* / *Aleichem shalom* e a veste de linho em chamas (Aula 3).
+- **Recolhe as respostas da turma antes da sua** e elogia a certa ("Perfeito. É isso."); distingue a evidência do propósito, as línguas da aliança renovada (Aula 3).
+- **Leva o aluno ao campo:** "imagina que você tem lá uma plantação de trigo" (Aula 3).
+- **Inferência numérica:** "se cumpriu quatro, por inferência tem que cumprir as outras três", com as festas contadas nos dedos diante da câmera (Aula 4).
+- **Pergunta-desafio à turma**, isentando o aluno que já sabe a resposta (Aula 4).
+- **Gancho de fim de aula:** deixa em aberto a objeção "se eu já tenho Yeshua, para que jejuar?" e promete "calma lá" para a aula seguinte (Aula 4 para a 5).
+- **Analogia jurídica:** a morte como prisão preventiva; a fé como liberdade condicional, com reincidência (Aula 5).
+- **Leitura pela ordem exata das palavras:** "abrir e fechar" não é piscar. "Quem pisca está acordado; quem abre estava dormindo" (Aula 5).
+- **"Dar nome aos bois":** sobrepõe a cerimônia de Azazel à visão do dragão preso no abismo (Aula 5).
+- **Notícias da semana como sinais**, sem marcar data: "não posso afirmar quando" (Aula 5).
+
 ---
 
 ## Glossário e Rede de Conexões

@@ -52,6 +52,12 @@ Rav Yosef lê *moadai* com o possessivo: "as minhas solenidades". Os filhos de I
 ## Portais que se abrem em datas determinadas
 Para Rav Yosef, as datas foram dadas com tanta precisão porque nelas "portais espirituais se abrem e se fecham" dentro da engrenagem da criação: o Shabat toda semana, o Pessach no Egito ("a escravidão e a liberdade tem uma data"), o Sinai em Shavuot. Na cruz, os portais se abrem hora a hora: às 9h no madeiro, trevas ao meio-dia, a morte às 15h, a hora dos cordeiros no Templo ([[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]).
 
+## As festas são de Hashem, e Israel é o convidado
+Rav Yosef traduz Gênesis 1.14 e Levítico 23.2 pela mesma palavra: os luzeiros foram feitos "para *moadim*", e Levítico 23 chama as festas de "*moadei* Hashem", os meus tempos determinados. Se a tradução fosse honesta, o leitor veria que as festas já estavam no relógio da criação. E elas são dele: "estas são as minhas solenidades". Num casamento, os noivos são os donos da festa e os convidados recebem o convite; Israel foi o convidado, e as dez virgens da parábola são damas de honra, e não a noiva ([[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]).
+
+## Quatro cumpridas, três por cumprir
+No curso, Rav Yosef conta as festas nos dedos: Pessach (o cordeiro), Matzot (o pão sem fermento), Bikurim (a primícia) e Shavuot (o selo do Ruach) se cumpriram na primeira vinda. "Por inferência", na volta o Mashiach cumpre as outras três, as festas de outono ([[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]).
+
 ## Relacionados
 
 [[Pessach]] · [[Chag HaMatzot]] · [[Bikurim]] · [[Shavuot]] · [[Yom Teruá]] · [[Yom Kippur]] · [[Sucot]] · [[Shemini Atzeret]] · [[Shalosh Regalim]] · [[Shabat]] · [[Shabbaton]] · [[Yom Tov]] · [[Shemitá]] · [[Yovel]] · [[Levítico 23]]
@@ -70,3 +76,8 @@ Para Rav Yosef, as datas foram dadas com tanta precisão porque nelas "portais e
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
+- [[kb-solenidades-biblicas-aula-1-shabat-e-pessach|Solenidades bíblicas, aula 1: os tempos determinados de Hashem, o Shabat e o Pessach]]
+- [[kb-solenidades-biblicas-aula-2-pessach-o-fermento-e-a-matza|Solenidades bíblicas, aula 2: o Pessach, o fermento do pecado e a matzá que é o corpo de Yeshua]]
+- [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]

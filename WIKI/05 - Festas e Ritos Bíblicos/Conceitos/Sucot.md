@@ -36,6 +36,9 @@ A ideia de que as festas de Levítico 23 eram "sombras" já dispensadas. Uma fes
 
 Uma semana numa cabana de ramos ensina o que a casa de alvenaria faz esquecer: a proteção vem de cima. *Sucot* é o ensaio anual do Reino. Quem aprende a se alegrar debaixo da sombra de D'us agora está treinando para a festa que as nações inteiras ainda vão celebrar em Jerusalém.
 
+## A terceira festa de outono
+No módulo Solenidades Bíblicas, Rav Yosef apresenta Sucot como a última das três festas do sétimo mês, cinco dias depois do Yom Kippur: quatro dias para montar as cabanas e sete dias morando nelas. As três festas de outono são o tempo da volta do Mashiach ([[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]).
+
 ## Relacionados
 
 [[Moedim]] · [[Levítico 23]] · [[Shemini Atzeret]] · [[Yom Teruá]] · [[Yom Kippur]] · [[Shalosh Regalim]] · [[Chol HaMoed]] · [[Reino Messiânico]] · [[Shechinah]] · Zacarias 14 · João 1.14 · Deuteronômio 16.16 · [[Mashiach ben David]]
@@ -53,3 +56,5 @@ Uma semana numa cabana de ramos ensina o que a casa de alvenaria faz esquecer: a
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]
+- [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
+- [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
