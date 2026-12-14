@@ -245,6 +245,7 @@ Algumas perguntas ajudam a aplicar as regras.
 - [[kb-o-alimento-proibido-da-biblia-kashrut|O alimento proibido da Bíblia: kashrut, idolatria e a validade das leis alimentares]] — o estudo da base que desenvolve as mesmas leis e as leituras corrigidas de Mateus 15, Atos 10 e Atos 15.
 - [[kb-carne-ou-espirito|Carne ou espírito: o conflito entre a alma divina e a alma animal]] — a alma presa à matéria, o outro lado do "aprisionado no mundo físico".
 - [[kb-denominacoes-judaicas-aula-1-saduceus-e-fariseus|Denominações judaicas, aula 1: saduceus e fariseus nos tempos de Yeshua]] — a Torá oral e o limite entre mandamento e decreto humano.
+- [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]] — o talit testemunha os mandamentos: sem a separação entre puro e impuro, usar talit não faz sentido.
 
 **Mini-glossário:**
 - *Kasher* (כָּשֵׁר): próprio, apto; *kashrut* (כַּשְׁרוּת), o conjunto das leis.

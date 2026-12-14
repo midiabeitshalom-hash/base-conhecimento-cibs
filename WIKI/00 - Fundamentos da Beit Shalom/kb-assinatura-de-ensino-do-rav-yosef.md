@@ -277,6 +277,21 @@ Acrescentado a partir das aulas de Shavuot, Selichot, Rosh Hashaná, Yom Kippur 
 - **Corrige-se ao vivo:** "tem um errinho aqui na apresentação… Perdão, está certo, não está errado não" (Sucot).
 - **Fecho com Jerusalém:** "Lashaná habaá biYerushaláyim" e uma oração pela reunião de Israel (Yom Kippur).
 
+Acrescentado a partir dos módulos *Parashiot*, *Talit*, *Tefilin* e *Mezuzah* do curso Bênçãos e Tradições ([[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Parashiot]], [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Talit]], [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Tefilin]], [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Mezuzah]]):
+- **Parte do objeto para o método:** "a Torá é escrita originalmente em um pergaminho… cada semana você abre o pergaminho, lê aquele texto, fecha… e na semana seguinte continua de onde você parou"; e a regra da tabela: "você lê a linha, e não as colunas" (Parashiot).
+- **Antecipa o erro de leitura do aluno:** "ela acha que é para ler o 21, o 10, e o 25, o 19 só. Não, é para ler o capítulo 21 a partir do 10 até o capítulo 25, o verso 19" (Parashiot).
+- **Analogia com o próprio português:** "eu sujei a manga da minha camisa. A manga é uma fruta, mas eu também uso o termo manga para essa parte do vestuário. Consegue compreender?" (Talit, para *kanaf*, asa e orla).
+- **A pergunta irônica que desmonta a tradução:** "Que avental é esse? Ele era padeiro? Por que ele usava um avental? Não, gente" (Talit).
+- **Cadeia de perguntas curtas até a conclusão:** "O que tem na orla da veste de um judeu? O tzitzit. O que o tzitzit representa? Os mandamentos" (Talit).
+- **Anuncia a releitura:** "Agora que você entendeu esse mandamento, esses segredos, a gente vai ler o Brit Hadashá com outra ótica" (Talit).
+- **O símbolo sem a prática vira acusação:** "Se a pessoa não guarda shabat, não faz sentido usar o talit… as franjas… servem de testemunho contra a pessoa no dia do juízo" (Talit).
+- **Ressalva sobre as próprias imagens:** "embora vocês estejam vendo um fruto que pareça uma maçã, nós não estamos, em hipótese alguma, dizendo que era uma maçã" (Talit).
+- **Alerta prático de consumo:** "Tomar cuidado com o talit do Google… É uma réplica" (Talit); a mezuzá que "vem com o pergaminho, na verdade, é uma fotocópia, um xerox" (Mezuzah).
+- **Mnemônica com humor:** "talvez o 50 é para quem tem 1,50m, o 60 para quem tem 1,60m…" (Talit, tamanhos).
+- **Desmistifica com comparação doméstica e mostra o próprio objeto:** "Parece madeira… Não, é couro… o aspecto é bem parecido do couro da sola do sapato social"; "eu tenho um desse aqui, um Chabad… mais pesado, mas é mais bonito e robusto" (Tefilin).
+- **Corrige o equívoco popular pela definição:** "A maior parte das pessoas acha que mezuzá é a caixinha, mas na verdade mezuzá é o pergaminho que está dentro" (Mezuzah).
+- **Concede antes de corrigir:** "as pessoas pensam que é algum amuleto… Isso até pode ser alguma consequência da obediência ao mandamento, mas… nós colocamos ela porque é um mandamento da Torá" (Mezuzah).
+
 ---
 
 ## Glossário e Rede de Conexões

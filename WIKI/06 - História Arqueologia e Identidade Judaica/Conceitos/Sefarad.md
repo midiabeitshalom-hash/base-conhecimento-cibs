@@ -50,3 +50,6 @@ Rav Yosef lembra que *Sefarad* é o nome hebraico "inclusive na escritura" da Hi
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
 - [[kb-diasporas-judaicas-aula-3-judeus-africanos-samaritanos-e-asquenazitas|Diásporas judaicas, aula 3: os judeus africanos, os samaritanos, os asquenazitas e a judaicidade da alma]]
 - [[kb-festas-selichot-aula-1-as-preces-de-perdao-e-os-treze-atributos|Festas e celebrações, Selichot, aula 1: as preces de perdão de Elul, os treze atributos, o Kol Nidrei e o vidui]]
+- [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
+- [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]]
+- [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]

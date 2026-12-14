@@ -89,3 +89,5 @@ Jeremias 31 · [[Jeremias 31.31]] · [[Ezequiel 36.26]] · Êxodo 24 · Hebreus 
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]]
 - [[kb-festas-yom-kippur-aula-1-o-dia-do-perdao|Festas e celebrações, Yom Kippur, aula 1: o dia das expiações, o jejum, o vidui e a Neilá]]
+- [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]
+- [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]

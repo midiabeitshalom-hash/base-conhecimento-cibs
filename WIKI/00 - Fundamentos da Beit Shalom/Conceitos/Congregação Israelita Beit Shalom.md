@@ -43,3 +43,4 @@ Uma casa de paz não é uma casa sem conflito; é uma casa onde cada coisa está
 - [[kb-calendario-biblico-aula-4-como-utilizar|Calendário bíblico, aula 4: como ler e usar o calendário da Beit Shalom]]
 - [[kb-solenidades-biblicas-aula-3-resumo-das-festas|Solenidades bíblicas, aula 3: o ladrão da noite, a primícia e Shavuot, as festas de primavera cumpridas pelo Mashiach]]
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]]
+- [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]

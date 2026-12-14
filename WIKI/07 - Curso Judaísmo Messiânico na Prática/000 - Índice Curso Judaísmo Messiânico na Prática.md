@@ -12,6 +12,10 @@ As aulas do curso de formação da Congregação Israelita Beit Shalom, na ordem
 
 ## Notas desta categoria
 
+- [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]
+- [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]
+- [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
+- [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]]
 - [[kb-calendario-biblico-aula-1-relogio-da-criacao|Calendário bíblico, aula 1: o relógio da criação, a semana, a lua, o sol e os meses hebraicos]]
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]]
 - [[kb-calendario-biblico-aula-3-profecias-dos-moedim|Calendário bíblico, aula 3: as profecias dos Moedim, cumpridas e por cumprir]]

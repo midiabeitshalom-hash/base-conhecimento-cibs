@@ -273,6 +273,7 @@ Ver também [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíbl
 - [[kb-festas-shabat-aula-4-as-bencaos-do-shabat|Festas e celebrações, Shabat, aula 4: as bênçãos do Shabat, das luzes de sexta-feira à Havdalá]] — o roteiro completo das bênçãos do Shabat no lar: luzes, Shalom Aleichem, Kidush, bênção dos filhos, pão e Havdalá.
 - [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]] — no curso Ano Bíblico, o Pessach é apresentado do zero: os quatro nomes da festa, o chametz, a bedikat chametz e os símbolos da keará.
 - [[kb-festas-pessach-aula-2-costumes-e-tradicoes|Festas e celebrações, Pessach, aula 2: os costumes e tradições do Sêder, das quatro perguntas à contagem do Ômer]] — os costumes do Sêder: o Má Nishtaná, os quatro filhos, o Afikoman e por que não se come cordeiro sem o Templo.
+- [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]] — a mezuzá: o batente da porta, onde se pôs o sangue do cordeiro, e o pergaminho do Shemá afixado nele.
 
 **Mini-glossário:**
 - *Moadim* (מוֹעֲדִים), construto *moadei* (מוֹעֲדֵי): tempos determinados, encontros marcados.

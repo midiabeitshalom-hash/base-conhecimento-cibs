@@ -39,6 +39,8 @@ date_captured: 2026-10-05
 **Estudos da base que citam versículos destas leituras:**
 - [[kb-a-verdadeira-fe-no-fim-dos-tempos|A verdadeira fé no fim dos tempos: Torá, teshuvá e as ovelhas perdidas de Israel]] — Torá: Deuteronômio 10.16
 - [[kb-roma-o-transformou-em-um-deus|Roma o transformou em um Deus? A divinização de Yeshua e a Trindade depois de Niceia]] — Berit Hadashah: Mateus 4.8; Torá: Deuteronômio 10.20
+- [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]] — Deuteronômio 11.13-21, *Vehayá im shamoa*, é a quarta passagem dos tefilin e o segundo parágrafo da mezuzá.
+- [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]] — Deuteronômio 11.13-21 é o segundo parágrafo do pergaminho da mezuzá.
 
 ## Sequência do ciclo
 

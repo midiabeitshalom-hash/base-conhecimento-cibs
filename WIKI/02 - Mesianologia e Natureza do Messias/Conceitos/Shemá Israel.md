@@ -43,6 +43,12 @@ O Shemá funciona como o juramento de quem sobe ao banco de testemunhas: "eu vi,
 ## O código diário da mente
 Mike lê o mandamento de dizer o Shemá "ao deitar e ao levantar" (Deuteronômio 6.7) como o "código que o Eterno deixou para você programar a sua mente diariamente": nesses momentos o cérebro está mais receptivo, e a declaração do amor a D'us e ao próximo vai reformando o caráter ([[kb-o-poder-criativo-da-mente-e-os-quatro-mundos|O poder criativo da mente e os quatro mundos: da ideia à realidade]]).
 
+## O Shemá no braço e na cabeça
+Deuteronômio 6.4-9 é uma das quatro passagens escritas dentro dos tefilin, junto com Êxodo 13.1-10, Êxodo 13.11-16 e Deuteronômio 11.13-21: no de cabeça, cada uma num compartimento; no de braço, as quatro num só pergaminho ([[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]]).
+
+## O Shemá na porta
+O pergaminho da mezuzá contém Deuteronômio 6.4-9 e 11.13-21, e cumpre 6.9, "e as escreverás nos umbrais de tua casa". Ao olhar a mezuzá, lembra-se que D'us é Um e que somos servos dEle ([[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]).
+
 ## Relacionados
 
 [[Adonai Echad]] · [[Monoteísmo Estrito]] · [[Tetragrama]] · [[Akadosh Baruch Hu]] · [[Trindade]] · [[Avodah Zarah]] · [[Homoousios]] · [[Mitzvot]] · [[Deuteronômio 6.4]] · Marcos 12.29
@@ -55,3 +61,5 @@ Mike lê o mandamento de dizer o Shemá "ao deitar e ao levantar" (Deuteronômio
 - [[kb-o-poder-criativo-da-mente-e-os-quatro-mundos|O poder criativo da mente e os quatro mundos: da ideia à realidade]]
 - [[kb-diasporas-judaicas-aula-4-etnias-judaicas-pelo-mundo|Diásporas judaicas, aula 4: diferentes etnias judaicas espalhadas pelo mundo, em imagens]]
 - [[kb-denominacoes-judaicas-aula-4-a-apostasia-de-niceia-a-reforma|Denominações judaicas, aula 4: a apostasia, de Niceia e do domingo à Reforma e ao retorno messiânico]]
+- [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]]
+- [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]

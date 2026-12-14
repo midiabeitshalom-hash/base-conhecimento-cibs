@@ -144,6 +144,8 @@ As imagens argumentam pela justaposição: Nova Guiné e Nigéria, Irã e Indon�
 - [[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução: as três dispersões de Israel e o marcador na alma]] — a abertura do módulo.
 - [[kb-as-tribos-estao-perdidas-restauracao-casa-de-israel|As tribos estão perdidas? A restauração profética das ovelhas da Casa de Israel]] — a leitura de Ezequiel 37 como restauração.
 - [[kb-o-que-a-biblia-previu-para-2026|O que a Bíblia previu para 2026: Efraim, as duas casas e o retorno dos dispersos]] — o retorno dos dispersos no tempo do fim.
+- [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]] — o estudo do talit que se repete nas comunidades judaicas de todo o mundo: a veste, as franjas e as suas leis.
+- [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]] — o estudo dos tefilin que se repetem nas comunidades judaicas de todo o mundo: as quatro passagens, as bênçãos e a colocação.
 
 **Mini-glossário:**
 - *Shemá* (שְׁמַע): "Ouve", a profissão de fé de Israel (Deuteronômio 6.4).

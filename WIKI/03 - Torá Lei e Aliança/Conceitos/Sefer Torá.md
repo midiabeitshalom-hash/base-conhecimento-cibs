@@ -1,0 +1,42 @@
+---
+title: "Sefer Torá"
+type: concept
+topic_category: "Torá Lei e Aliança"
+aliases: [Sefer Torah, Rolo da Torá, Sifrei Torá, Pergaminho da Torá]
+hebraico: "סֵפֶר תּוֹרָה"
+tags: [conceito, sefer-tora, tora, pergaminho, klaf, sofer, parasha, sinagoga]
+date_captured: 2026-12-14
+---
+
+# Sefer Torá
+
+**Definição:** *Sefer Torá* (סֵפֶר תּוֹרָה), "livro da Torá", é o rolo de pergaminho em que os cinco livros de Moshe são escritos à mão, letra por letra, para a leitura pública na sinagoga. É o objeto mais santo da sinagoga, guardado na arca (*Aron HaKodesh*), e é dele que se lê a [[Parashá]] de cada semana.
+
+## Raiz e significado
+
+*Sefer* (סֵפֶר) é "livro", "escrito", da raiz ס־פ־ר, a mesma de *sofer*, o escriba, e de *lispor*, "contar": o escriba conta cada letra. O Sefer Torá é escrito sobre *klaf* (קְלָף), pergaminho de animal puro, com tinta e pena, pelo *sofer*. A mesma técnica e o mesmo material servem para os pergaminhos dos [[Tefilin]] e da [[Mezuzá]], que só são válidos se escritos à mão.
+
+## Na Escritura
+
+Deuteronômio 31.24-26: Moshe escreve as palavras da Torá num livro e manda pô-lo ao lado da arca da aliança. Deuteronômio 17.18: o rei deve escrever para si uma cópia da Torá. Neemias 8.5: Esdras abre o livro diante do povo, e todo o povo se põe de pé.
+
+## Nas fontes judaicas
+
+A tradição conta 613 mandamentos, e o último deles é que cada judeu escreva (ou mande escrever) um Sefer Torá, a partir de Deuteronômio 31.19, "escrevei para vós este cântico" (*Sanhedrin 21b*, [[Talmud Bavli]]). As regras do escriba (o pergaminho, as colunas, as letras que não podem se tocar, a correção de erros) estão no tratado menor *Soferim* e nos códigos de lei.
+
+## Na visão da Beit Shalom
+
+A Beit Shalom parte do objeto para explicar o método de leitura: como a Torá é escrita num pergaminho enrolado, abre-se o rolo, lê-se a porção, fecha-se, e na semana seguinte continua-se de onde se parou. Daí as 54 porções e o ciclo anual que recomeça em [[Simchat Torá]]. O mesmo princípio vale para os objetos que carregam a Torá no corpo e na casa: um pergaminho de tefilin ou de mezuzá feito à máquina não é válido; o que vale é o texto escrito à mão, como no Sefer Torá.
+
+## Como explicar à congregação
+
+O Sefer Torá não é um livro que se folheia, é um caminho que se desenrola. Cada semana o povo inteiro anda um trecho, e no fim do ano volta ao começo para andar de novo.
+
+## Relacionados
+
+[[Torá]] · [[Parashá]] · [[Haftará]] · [[Simchat Torá]] · [[Tefilin]] · [[Mezuzá]] · [[Moshe Rabenu]]
+
+## Aparece em
+- [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]
+- [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]]
+- [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]

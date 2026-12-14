@@ -73,6 +73,18 @@ O curso é fonte primária da base: cada aula vira uma nota de estudo na categor
 **Festas e celebrações · Módulo Sucot**
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]] — a sucá, as quatro espécies, os ushpizin e Simchat Torá (as aulas 2 e 3, tutoriais, entram com a seção Tutoriais).
 
+**Bênçãos e Tradições · Módulo Parashiot**
+- [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]] — as porções semanais e o ciclo anual de leitura (as aulas 2 e 3, Aron HaKodesh e Sefer Torá, entram com a seção Tutoriais).
+
+**Bênçãos e Tradições · Módulo Talit**
+- [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]] — o manto de oração, as franjas dos mandamentos e a cura nas asas (a aula 2, tutorial, entra com a seção Tutoriais).
+
+**Bênçãos e Tradições · Módulo Tefilin**
+- [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]] — as quatro parashiot, as bênçãos e a colocação (a aula 2, tutorial, entra com a seção Tutoriais).
+
+**Bênçãos e Tradições · Módulo Mezuzah**
+- [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]] — o pergaminho no batente e a lembrança do D'us único.
+
 ## Relacionados
 [[Congregação Israelita Beit Shalom]] · [[Diásporas Judaicas]]
 

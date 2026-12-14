@@ -38,6 +38,8 @@ date_captured: 2026-10-05
 
 **Estudos da base que citam versículos destas leituras:**
 - [[kb-o-que-os-sabios-do-1-seculo-sabiam-ano-2030|Os sábios do 1º século e o ano 2030: a cronologia dos 6.000 anos e os jubileus]] — Torá: Deuteronômio 25.4
+- [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]] — Deuteronômio 21.10-25.19 ilustra o erro de ler só os versículos das pontas: lê-se todo o intervalo.
+- [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]] — Deuteronômio 22.12, as franjas nos quatro cantos da veste, é a segunda passagem do tzitzit no estudo do talit.
 
 ## Sequência do ciclo
 

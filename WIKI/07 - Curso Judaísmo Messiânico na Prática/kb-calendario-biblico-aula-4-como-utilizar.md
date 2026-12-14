@@ -238,6 +238,7 @@ Este estudo é prático: não traz novas passagens, mas aplica ao calendário as
 - [[kb-calendario-biblico-aula-2-tempos-determinados|Calendário bíblico, aula 2: os tempos determinados de Levítico 23, festa por festa, e a Shemitá]] — as datas de Pessach e Matzot que a página de abril mostra.
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua: o sinal de Jonas e os três dias e três noites]] — o cômputo do Pessach quando ele cai perto do Shabat.
 - [[kb-o-reino-dos-ceus-e-o-shabat-como-portal-da-eternidade|O Reino dos Céus e o Shabat: o portal que liberta da prisão do tempo]] — o Shabat que o calendário ensina a receber e a despedir.
+- [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]] — a folha das porções semanais, lida por linha, com Torá, Haftará e Berit Hadashah; a porção da semana se acompanha no calendário.
 
 **Mini-glossário:**
 - *5785*: o ano hebraico de Tishrei de 2024 a Elul de 2025.

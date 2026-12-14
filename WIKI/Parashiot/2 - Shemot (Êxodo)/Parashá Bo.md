@@ -44,6 +44,7 @@ date_captured: 2026-10-05
 - [[kb-festas-pessach-aula-1-o-que-e-o-pessach|Festas e celebrações, Pessach, aula 1: o que é o Pessach, a festa da libertação, o chametz e os símbolos da keará]] — Êxodo 12 (o cordeiro, a matzá, o fermento tirado das casas e o "passar por cima") é a base do estudo sobre o que é o Pessach.
 - [[kb-festas-pessach-aula-3-a-hagada-e-o-seder-passo-a-passo|Festas e celebrações, Pessach, aula 3: a Hagadá messiânica e o Sêder passo a passo]] — Êxodo 12.14 e 12.26-27 (a festa por memória e "que culto é este?") são a base do jantar e do Maguid.
 - [[kb-festas-pessach-aula-4-o-seder-em-familia|Festas e celebrações, Pessach, aula 4: o Sêder celebrado em família, passo a passo na mesa]] — Êxodo 13.8 ("contarás a teu filho") é o que o Sêder em família põe em prática, das perguntas das crianças ao canto final.
+- [[kb-bencaos-tefilin-aula-1-os-tefilin-e-as-quatro-parashiot|Bênçãos e tradições, Tefilin, aula 1: os tefilin, as quatro parashiot, as bênçãos e a colocação no braço e na cabeça]] — Êxodo 13.1-16 (*Kadesh li* e *Vehayá ki yeviachá*) são as duas primeiras das quatro passagens escritas dentro dos tefilin.
 
 ## Sequência do ciclo
 

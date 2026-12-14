@@ -44,6 +44,9 @@ A [[Trindade]] lê *echad* como "um em essência, três em pessoas", uma categor
 
 Quando um judeu diz *echad*, está contando: um. Se alguém pergunta quantos sóis há no céu e você responde "um", ninguém entende "três sóis num só". O Shemá é uma conta de um.
 
+## Nos nós do tzitzit
+As voltas entre os nós do tzitzit, 7, 8, 11 e 13, somam 39, o valor de *Hashem Echad*: o Nome (26) mais *echad* (13). Os sefaraditas amarram 10-5-6-5, o valor de *yud-he-vav-he*, no talit katan, e 7-8-11-13 no gadol; os asquenazitas, 7-8-11-13 nos dois ([[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]).
+
 ## Relacionados
 
 [[Shemá Israel]] · [[Deuteronômio 6.4]] · [[Monoteísmo Estrito]] · [[Tetragrama]] · [[Akadosh Baruch Hu]] · Marcos 12.29 · Tiago 2.19 · [[João 17.3]] · [[Trindade]] · [[Avodah Zarah]] · [[Rabi Akiva]]
@@ -51,3 +54,5 @@ Quando um judeu diz *echad*, está contando: um. Se alguém pergunta quantos só
 ## Aparece em
 - [[kb-o-proprio-jesus-negou-ser-deus|O Messias homem: Yeshua nunca reivindicou ser D'us e o monoteísmo estrito]]
 - [[kb-a-queda-de-hasatan-e-o-trono-vazio-do-eden|A queda de Rassatã e o trono vazio do Éden: o trono que estava reservado para Yeshua]]
+- [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]
+- [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]

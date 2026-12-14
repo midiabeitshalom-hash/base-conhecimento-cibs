@@ -23,6 +23,9 @@ Josefo é a testemunha ocular da destruição do [[Segundo Templo]] e o principa
 - **A existência histórica de Yeshua:** as passagens das *Antiguidades* que mencionam Yeshua (18.3.3) e Tiago, "irmão de Yeshua, chamado Messias" (20.9.1) ([[kb-o-messias-e-a-serpente|O Messias e a serpente: Nechushtan, a guematria 358 e a expiação do justo]]).
 - Listado nos Fundamentos entre os historiadores da base ([[kb-guia-de-voz-e-linguagem-beit-shalom|Guia de voz e linguagem da Beit Shalom]]; [[kb-metodo-e-linha-de-pensamento-rav-yosef|O método e a linha de pensamento do Rav Yosef]]; [[kb-pilares-doutrinarios-beit-shalom|Os pilares doutrinários da Beit Shalom]]).
 
+## A mezuzá nas Antiguidades
+*Antiguidades Judaicas* 4.8.13: os maiores benefícios de Deus devem ser escritos nas portas, para que a sua providência seja conhecida em toda parte. A Beit Shalom cita a passagem, ao lado de Maimônides, para mostrar a finalidade da mezuzá ([[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]).
+
 ## Relacionados
 [[Segundo Templo]] · [[Yoma 39b]] · [[Fariseus]] · [[Saduceus]] · [[Essênios]] · [[Zelotes]] · [[Manuscritos do Mar Morto]] · Mateus 24.1 · [[Ya'akov HaTzaddik]]
 
@@ -38,3 +41,4 @@ Josefo é a testemunha ocular da destruição do [[Segundo Templo]] e o principa
 - [[kb-diasporas-judaicas-introducao-as-tres-dispersoes-de-israel|Diásporas judaicas, introdução: as três dispersões de Israel e o marcador na alma]]
 - [[kb-denominacoes-judaicas-aula-2-essenios-e-zelotes|Denominações judaicas, aula 2: essênios e zelotes nos tempos de Yeshua]]
 - [[kb-denominacoes-judaicas-introducao-o-judaismo-plural-do-segundo-templo|Denominações judaicas, introdução: o judaísmo plural do Segundo Templo, os sinais do Templo e a continuidade messiânica]]
+- [[kb-bencaos-mezuzah-aula-1-a-mezuza-no-batente-da-porta|Bênçãos e tradições, Mezuzah, aula 1: a mezuzá no batente da porta, o pergaminho escrito à mão e a lembrança do D'us único]]

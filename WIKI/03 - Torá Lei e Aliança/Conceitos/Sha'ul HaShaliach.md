@@ -54,6 +54,9 @@ Na aula 1 de Denominações, Rav Yosef mostra Sha'ul declarando-se "fariseu, fil
 ## Em sinagogas
 Na aula 3 de Denominações, Rav Yosef mostra Sha'ul sempre no Shabat na sinagoga (Atos 13, 17, 18, 19), com "judeus e gregos" ouvindo, e confirma pelo próprio texto que, quando perseguia messiânicos, os açoitava "nas sinagogas" (Atos 22.19; 26.11) ([[kb-denominacoes-judaicas-aula-3-o-judaismo-messianico|Denominações judaicas, aula 3: o judaísmo messiânico, a religião de Yeshua nas sinagogas]]).
 
+## O talit de Sha'ul
+Os "lenços e aventais" levados do corpo de Sha'ul aos enfermos (Atos 19.11-12) são lidos pela Beit Shalom como o seu talit katan, e a capa deixada em Trôade (2 Timóteo 4.13) como o seu talit ([[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]).
+
 ## Relacionados
 
 [[Carta aos Romanos]] · [[Romanos 3.31]] · Romanos 7.12 · Romanos 11 · [[Oliveira de Romanos 11]] · [[Telos Nomou]] · [[Teologia da Substituição]] · [[Fariseus]] · [[Shaliah]] · [[Binyamin]] · [[Operação do Erro]] · [[Shimon Kefa]] · [[Ya'akov HaTzaddik]] · 1 Coríntios 15.51 · [[1 Tessalonicenses 4.15]] · [[Torá]]
@@ -96,3 +99,4 @@ Na aula 3 de Denominações, Rav Yosef mostra Sha'ul sempre no Shabat na sinagog
 - [[kb-solenidades-biblicas-aula-4-tempo-profetico-das-festas|Solenidades bíblicas, aula 4: o tempo profético das festas, quatro cumpridas na primeira vinda e três na volta do Mashiach]]
 - [[kb-solenidades-biblicas-aula-5-yom-kippur-e-o-mashiach|Solenidades bíblicas, aula 5: o Yom Kippur e o Mashiach, as festas de outono no Apocalipse, o jubileu e o abrir e fechar de olhos]]
 - [[kb-festas-shabat-aula-1-o-shabat-dado-a-adao-no-eden|Festas e celebrações, Shabat, aula 1: o Shabat dado a Adão no Éden, o trabalho antes do pecado e a sexta-feira da tentação]]
+- [[kb-bencaos-talit-aula-1-o-talit-e-os-tzitzit|Bênçãos e tradições, Talit, aula 1: o talit e os tzitzit, o manto de oração, as franjas dos mandamentos e a cura nas asas]]

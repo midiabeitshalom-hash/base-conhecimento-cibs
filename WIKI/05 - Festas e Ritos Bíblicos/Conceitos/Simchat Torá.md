@@ -35,9 +35,13 @@ Simchat Torá ensina que, mesmo quando terminamos de ler toda a Torá, devemos c
 
 É como terminar um livro amado e abrir na primeira página no mesmo minuto: não há intervalo entre fim e recomeço, porque a Torá nunca se esgota.
 
+## O fim e o recomeço do ciclo semanal
+No curso Bênçãos e Tradições, o ciclo das 54 porções vai "de Sucot a Sucot", e a virada exata é em Shemini Atzeret ou Simchat Torá: concluída a última porção, faz-se a alegria da Torá e o rolo volta ao início ([[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]).
+
 ## Relacionados
 
 [[Shemini Atzeret]] · [[Sucot]] · [[Torá]] · [[Hoshaná Rabá]] · [[Moshe Rabenu]] · [[Gênesis 1.1]]
 
 ## Aparece em
 - [[kb-festas-sucot-aula-1-o-que-e-sucot|Festas e celebrações, Sucot, aula 1: o que é Sucot, a sucá, as quatro espécies, os ushpizin e Simchat Torá]]
+- [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]

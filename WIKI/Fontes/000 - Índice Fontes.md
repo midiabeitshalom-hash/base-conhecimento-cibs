@@ -14,6 +14,7 @@ As obras e referências que a base cita: Targum, Mishná e Talmud, Midrash, mís
 
 ### Comentaristas e codificadores
 
+- [[Mishné Torá]]
 - [[Ramban]]
 - [[Rashi]]
 

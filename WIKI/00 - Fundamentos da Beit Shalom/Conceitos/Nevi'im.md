@@ -54,6 +54,9 @@ A ideia de que os Profetas valem só como "predições cumpridas" e podem ser de
 
 A Torá é a constituição; os Profetas são os advogados de D'us que leem a constituição diante do povo quando ele se desvia, e anunciam o que acontecerá se ele não voltar. Quem lê os Profetas sem a Torá não entende a acusação; quem lê a Torá sem os Profetas não vê a esperança.
 
+## Os Profetas na leitura semanal
+A cada porção da Torá lê-se uma Haftará, um trecho dos Profetas que faz alusão à Torá da semana. A leitura começou quando o povo judeu foi proibido de ler a Torá e continuou depois ([[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]).
+
 ## Relacionados
 
 [[Tanakh]] · [[Torá]] · [[Berit Hadashah]] · [[Profeta Isaías]] · [[Profeta Jeremias]] · [[Profeta Ezequiel]] · [[Profeta Oseias]] · [[Profeta Joel]] · [[Profeta Jonas]] · [[Profeta Zacarias]] · [[Profeta Elias]] · [[Profeta Samuel]] · [[Shaliah]]
@@ -64,3 +67,4 @@ A Torá é a constituição; os Profetas são os advogados de D'us que leem a co
 - [[kb-isso-estava-escondido-no-rio-jordao-imersao-messias|O que estava escondido no rio Jordão: a imersão do Messias e o novo nascimento]]
 - [[kb-o-verdadeiro-dia-da-ressurreicao-de-yeshua|O verdadeiro dia da ressurreição de Yeshua: o sinal de Jonas e os três dias e três noites]]
 - [[kb-pentecostes-nunca-foi-o-que-te-ensinaram|Pentecostes nunca foi o que te ensinaram: Shavuot, o Sinai e o derramar do Ruach]]
+- [[kb-bencaos-parashiot-aula-1-o-ciclo-semanal-de-leitura-da-tora|Bênçãos e tradições, Parashiot, aula 1: as porções semanais e o ciclo anual de leitura da Torá, dos Profetas e da Berit Hadashah]]
